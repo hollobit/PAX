@@ -1,7 +1,85 @@
 {
- "updated_at": "2026-11-28T06:45:55Z",
- "count": 1648,
+ "updated_at": "2026-11-28T22:35:22Z",
+ "count": 1655,
  "articles": [
+  {
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=490731",
+   "title": "케이사인-에이아이딥, 빛가람 에너지밸리 컨퍼런스서 생성형 AI 보안 솔루션 공개",
+   "outlet": "스페셜타임스",
+   "published": "2026-11-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-29",
+   "last_shared": "2026-11-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261128010009900",
+   "title": "강화군, AI 시대에 발맞춘 적극행정·규제개혁 교육 실시",
+   "outlet": "중도일보",
+   "published": "2026-11-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-29",
+   "last_shared": "2026-11-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202611271353259583",
+   "title": "푸틴 \"AI, 군사·안보 분야서 악용될 수도\"…독자 모델 육성",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-11-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-29",
+   "last_shared": "2026-11-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718986",
+   "title": "중국, 블록체인 디지털 신원 제도화…11개 부처 공동 규정 발표",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-11-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-29",
+   "last_shared": "2026-11-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718617",
+   "title": "공무원도 AI와 일한다…세계 각국 공공기관의 AI 혁신",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-11-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-29",
+   "last_shared": "2026-11-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217889",
+   "title": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\"",
+   "outlet": "AI타임스",
+   "published": "2026-11-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-29",
+   "last_shared": "2026-11-29",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://zdnet.co.kr/view?no=20261127175932",
    "title": "AI 격차가 삶의 격차로 이어질 수도…NIA, 법제도 개선 논의",
@@ -111,6 +189,19 @@
    "title": "행안부, AI·현장 대응력 갖춘 지방공무원 389명 배출 - 사회 | 기사",
    "outlet": "더팩트",
    "published": "2026-11-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-28",
+   "last_shared": "2026-11-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6869282_36967.html",
+   "title": "인터넷우체국도 털렸다‥\"하루치만 11만여 명\"",
+   "outlet": "MBC 뉴스",
+   "published": "2026-11-28",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-11-28",
