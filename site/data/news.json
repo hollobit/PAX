@@ -1,7 +1,98 @@
 {
- "updated_at": "2026-11-29T14:36:27Z",
- "count": 1656,
+ "updated_at": "2026-11-29T22:41:43Z",
+ "count": 1663,
  "articles": [
+  {
+   "url": "https://www.newsis.com/view/NISX20261130_0003887891",
+   "title": "AI 활용곡 '꿈꾸던 어른이 되었나요?', 지상파 음방 첫 1위 파란",
+   "outlet": "뉴시스",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202611291251269554",
+   "title": "AI 이제 '도구' 아닌 '행정 파트너'…지방정부 현장서 가능성 확인",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-11-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719016",
+   "title": "KT, '사장이지'에 AI 마케팅 서비스 출시…소상공인 지원 강화",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-11-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718346",
+   "title": "챗GPT, 12월부터 대화·작업 한도 통합 수순…유료 구독자 반발",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-11-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261129010011072",
+   "title": "“행정은 AI로, 데이터는 정책으로”…김포시, 내년 행정혁신 본격 추진",
+   "outlet": "아시아투데이",
+   "published": "2026-11-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=42932",
+   "title": "K-AI 얼라이언스, 회원사 100개·기업가치 100조원 생태계 구축 추진…고객 가치 중심 ‘AI 플라이휠’ 강화",
+   "outlet": "인공지능신문",
+   "published": "2026-11-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217912",
+   "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
+   "outlet": "AI타임스",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=490731",
    "title": "케이사인-에이아이딥, 빛가람 에너지밸리 컨퍼런스서 생성형 AI 보안 솔루션 공개",
