@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T23:36:47+09:00",
+ "updated_at": "2026-11-29T23:34:11+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -21039,6 +21039,58 @@
    "model_dependency": "없음(비LLM)",
    "id": "31e90bcf2b044132",
    "thumb_v": 1795876658
+  },
+  {
+   "collected_at": "2026-11-29",
+   "date": "2026-11-29",
+   "title": "목민지도 — KOSIS 통계로 전국 시군구를 지도에 펼치고 4년 임기를 운영해 보는 단체장 전략게임",
+   "org": "지방자치혁신연구원",
+   "summary": "국가통계포털(KOSIS) 공공 통계를 전국 시군구 지도에 옮겨, 지역별 지표를 살펴보고 한 곳을 골라 단체장으로서 4년 임기를 운영해 보는 웹 게임이다. 가입 없이 무료로 휴대폰에서도 쓸 수 있으며, 지역 통계를 정책 판단의 재료로 체험하게 해 지방행정 이해와 교육에 활용할 수 있다.",
+   "tags": [
+    "지방행정",
+    "공공데이터",
+    "통계시각화",
+    "게임"
+   ],
+   "case_class": "참고",
+   "link": "https://game.jachiai.kr",
+   "network_req": "인터넷 필수",
+   "model_dependency": "미상",
+   "runtime_env": "브라우저만",
+   "source": "kakao",
+   "org_type": "민간(참고)",
+   "task_category": "데이터·통계",
+   "id": "fc700f6d2e28ee86",
+   "thumb_v": 1795962974
+  },
+  {
+   "collected_at": "2026-11-29",
+   "date": "2026-11-29",
+   "title": "Antigravity CLI 원클릭 키트 — Google 코딩 에이전트 agy를 번호 메뉴로 설치·실행·진단·제거하는 Windows 한국어 도우미",
+   "org": "개발 커뮤니티",
+   "summary": "Google의 코딩 에이전트 CLI인 Antigravity(agy)를 Windows에서 번호 메뉴만으로 설치하고 실행·대화 이어가기·업데이트·진단·제거하며 모델과 플러그인 설정까지 관리하게 돕는 비공식 한국어 키트다. 시험판(0.9.0)으로 실제 설치·로그인은 아직 미검증이며, 제3자 도구 이용에 따른 약관 위험을 문서 첫머리에 고지한다.",
+   "tags": [
+    "Antigravity",
+    "Windows",
+    "설치자동화",
+    "바이브코딩"
+   ],
+   "models_used": [
+    "Antigravity CLI(agy)"
+   ],
+   "case_class": "커뮤니티",
+   "link": "https://github.com/sodam-ai/Antigravity-CLI_One-Click_Kit",
+   "network_req": "인터넷 필수",
+   "model_dependency": "없음(비LLM)",
+   "runtime_env": "설치 필요",
+   "source": "kakao",
+   "org_type": "커뮤니티",
+   "task_category": "공통·범용",
+   "id": "10a50b602cbd2cd6",
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "license_checked": "2026-11-29",
+   "thumb_v": 1795962977
   }
  ]
 }

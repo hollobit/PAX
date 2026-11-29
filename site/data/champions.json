@@ -766,6 +766,7 @@
    "category": "민간·커뮤니티",
    "category_basis": "affiliation",
    "cases": [
+    "10a50b602cbd2cd6",
     "f8ddabc49d7320d0",
     "51b26ea409d04d2c",
     "d1edbb124878c572",
@@ -775,7 +776,7 @@
     "f5f24469d5ca281f"
    ],
    "stats": {
-    "case_count": 7,
+    "case_count": 8,
     "top_ax": 2,
     "stars": 0
    }
@@ -8051,6 +8052,12 @@
    "title": "AI 문서 변환기 — 한글·워드·PDF 문서를 폴더째 AI가 읽는 자료로 바꾸고 공문서 서식 한글 파일까지 만드는 오프라인 프로그램",
    "org": "인레벨나인(INLEVEL9)",
    "url": "https://doc.inlevel9.com/"
+  },
+  {
+   "id": "fc700f6d2e28ee86",
+   "title": "목민지도 — KOSIS 통계로 전국 시군구를 지도에 펼치고 4년 임기를 운영해 보는 단체장 전략게임",
+   "org": "지방자치혁신연구원",
+   "url": "https://game.jachiai.kr"
   }
  ]
 }

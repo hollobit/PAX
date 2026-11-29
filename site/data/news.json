@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-28T22:35:22Z",
- "count": 1655,
+ "updated_at": "2026-11-29T14:36:27Z",
+ "count": 1656,
  "articles": [
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=490731",
@@ -72,6 +72,19 @@
    "title": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\"",
    "outlet": "AI타임스",
    "published": "2026-11-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-29",
+   "last_shared": "2026-11-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/658/0000162521?ntype=RANKING",
+   "title": "공공기관 냉·난방 실내온도 기준 2℃ 완화…난방 18℃→20℃",
+   "outlet": "네이버 뉴스",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-11-29",
