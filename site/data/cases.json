@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T23:34:11+09:00",
+ "updated_at": "2026-11-30T15:33:47+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -21116,6 +21116,59 @@
    "health_checked": "2026-11-30",
    "maintenance": "활발",
    "thumb_v": 1795962977
+  },
+  {
+   "org_type": "커뮤니티",
+   "model_dependency": "없음(비LLM)",
+   "tags": [
+    "Herdr",
+    "Claude Code",
+    "Windows",
+    "개발환경"
+   ],
+   "collected_at": "2026-11-30",
+   "org": "개발 커뮤니티",
+   "summary": "여러 터미널과 AI 코딩 도구를 한 창에서 쓰는 Herdr 앱 안에서 설정·단축키·테마를 조회하고, 쓰기 가능 여부를 점검한 뒤 강조색 6종 가운데 골라 새 테마 파일을 만드는 Windows용 한국어 모드다. 기존 설정과 단축키는 건드리지 않으며, 개발 중인 비공식 도구로 단축키 변경·플러그인 설치는 아직 지원하지 않는다.",
+   "task_category": "공통·범용",
+   "source": "kakao",
+   "date": "2026-11-30",
+   "case_class": "커뮤니티",
+   "title": "허더 커스터마이저 — Claude Code·Codex를 나란히 쓰는 Herdr 앱의 설정·단축키·테마를 보고 새 테마를 만드는 Windows 모드",
+   "link": "https://github.com/sodam-ai/SoDam-Herdr-Settings-Custom",
+   "network_req": "로컬 완결",
+   "runtime_env": "설치 필요",
+   "id": "4a566887db22c864",
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "license_checked": "2026-11-30",
+   "thumb_v": 1796020506
+  },
+  {
+   "org_type": "커뮤니티",
+   "model_dependency": "없음(비LLM)",
+   "tags": [
+    "AI에이전트",
+    "위임인증",
+    "민원",
+    "보안"
+   ],
+   "collected_at": "2026-11-30",
+   "org": "개발 커뮤니티",
+   "summary": "사람이 한 가지 일과 한 사이트, 유효 기간과 횟수를 적어 서명한 위임장을 AI 에이전트에 주면, 웹사이트가 발급자 조회 없이 서명·기간·횟수를 스스로 검증해 범위를 벗어난 요청을 반려하고 필요하면 그 과업만 철회하게 하는 라이브러리다. SD-JWT VC와 RFC 9421 웹 봇 인증 표준을 묶었으며, 가상 민원 창구에 음성으로 위임하는 데모를 제공한다. 실험용 0.2 버전이다.",
+   "task_category": "민원",
+   "source": "kakao",
+   "date": "2026-11-30",
+   "case_class": "커뮤니티",
+   "title": "task-mandate — AI 에이전트에 비밀번호 대신 일·기간·횟수를 정한 서명 위임장을 건네 사이트가 직접 검증하게 하는 오픈소스",
+   "link": "https://github.com/repairer5812/task-mandate",
+   "case_url": "https://task-mandate-demo.repairer5812.workers.dev/sim",
+   "network_req": "인터넷 필수",
+   "runtime_env": "설치 필요",
+   "id": "f87f9c3ac7d43222",
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "license_checked": "2026-11-30",
+   "thumb_v": 1796020509
   }
  ]
 }

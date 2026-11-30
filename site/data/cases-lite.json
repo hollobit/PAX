@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T23:34:11+09:00",
+ "updated_at": "2026-11-30T15:33:47+09:00",
  "cases": [
   {
    "id": "a2eaaf9f454da37f",
@@ -4619,6 +4619,18 @@
   {
    "id": "10a50b602cbd2cd6",
    "title": "Antigravity CLI 원클릭 키트 — Google 코딩 에이전트 agy를 번호 메뉴로 설치·실행·진단·제거하는 Windows 한국어 도우미",
+   "org": "개발 커뮤니티",
+   "org_type": "커뮤니티"
+  },
+  {
+   "id": "4a566887db22c864",
+   "title": "허더 커스터마이저 — Claude Code·Codex를 나란히 쓰는 Herdr 앱의 설정·단축키·테마를 보고 새 테마를 만드는 Windows 모드",
+   "org": "개발 커뮤니티",
+   "org_type": "커뮤니티"
+  },
+  {
+   "id": "f87f9c3ac7d43222",
+   "title": "task-mandate — AI 에이전트에 비밀번호 대신 일·기간·횟수를 정한 서명 위임장을 건네 사이트가 직접 검증하게 하는 오픈소스",
    "org": "개발 커뮤니티",
    "org_type": "커뮤니티"
   }

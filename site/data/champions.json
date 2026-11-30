@@ -1,5 +1,5 @@
 {
- "total": 263,
+ "total": 264,
  "champions": [
   {
    "id": "github:Yeachan-Heo",
@@ -594,6 +594,28 @@
    }
   },
   {
+   "id": "github:repairer5812",
+   "name": "Kyungchan Choi",
+   "accounts": [
+    {
+     "platform": "github",
+     "id": "repairer5812",
+     "url": "https://github.com/repairer5812"
+    }
+   ],
+   "affiliation": null,
+   "category": "민간·커뮤니티",
+   "category_basis": "cases",
+   "cases": [
+    "f87f9c3ac7d43222"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 1,
+    "stars": 0
+   }
+  },
+  {
    "id": "github:AgentBridge-Lab",
    "name": "LDH",
    "accounts": [
@@ -766,6 +788,7 @@
    "category": "민간·커뮤니티",
    "category_basis": "affiliation",
    "cases": [
+    "4a566887db22c864",
     "10a50b602cbd2cd6",
     "f8ddabc49d7320d0",
     "51b26ea409d04d2c",
@@ -776,7 +799,7 @@
     "f5f24469d5ca281f"
    ],
    "stats": {
-    "case_count": 8,
+    "case_count": 9,
     "top_ax": 2,
     "stars": 0
    }

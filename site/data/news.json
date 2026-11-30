@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-29T22:41:43Z",
- "count": 1663,
+ "updated_at": "2026-11-30T06:35:20Z",
+ "count": 1669,
  "articles": [
   {
    "url": "https://www.newsis.com/view/NISX20261130_0003887891",
@@ -84,6 +84,84 @@
    "url": "https://www.aitimes.com/news/articleView.html?idxno=217912",
    "title": "[AI 이슈트렌드] 조희대 탄핵 논란…젠슨 황 복귀에도 증시 출렁",
    "outlet": "AI타임스",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://v.daum.net/v/20261130110709027",
+   "title": "[속보]세종 한 중학교서 흉기 난동…외부인 피의자 검거",
+   "outlet": "Daum | 뉴시스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://share.google/ed4QaV7vFuqol9QBR",
+   "title": "‘스토킹 파면’ 전 세종교육청 직원, 중학교서 교직원 2명 찔러…행정실 직원 의식 회복",
+   "outlet": "조선일보",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://share.google/XsMBAKQIcZQseWIHs",
+   "title": "4년 일찍 승진하는 '일잘러'…인정받은 6급 공무원 96명",
+   "outlet": "SBS 뉴스",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://roboco.io/posts/github-agent-workflows-and-security",
+   "title": "바이브 코딩 시대의 공급망 안전 확보 전략",
+   "outlet": "ROBOCO",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://mbiz.heraldcorp.com/article/10953095",
+   "title": "중랑구, AI 대리전화 응대 기준 마련…“본인이 직접 연락해야”",
+   "outlet": "헤럴드경제",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.etoday.co.kr/news/view/2654280",
+   "title": "[단독] 쇼핑 대신하는 ‘피클’ 공습에…쿠팡, 외부 AI 차단 나섰다",
+   "outlet": "이투데이",
    "published": "2026-11-30",
    "kind": "기사",
    "shares": 1,
