@@ -1,7 +1,137 @@
 {
- "updated_at": "2026-11-30T14:34:40Z",
- "count": 1670,
+ "updated_at": "2026-11-30T22:34:18Z",
+ "count": 1680,
  "articles": [
+  {
+   "url": "https://www.ynamnews.co.kr/news/articleView.html?idxno=148714",
+   "title": "NIA, ‘AI·보안’ 두 날개 단 표준프레임워크 신규 버전 공개",
+   "outlet": "영남신문 | 경남·경북·영남지역 뉴스",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2498785",
+   "title": "출시 4년 맞은 챗GPT···질문·답변 넘어 업무 수행 도구로 진화",
+   "outlet": "이뉴스투데이",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719433",
+   "title": "구글, 검색→개인 지식 에이전트로 바꾼다",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiae.co.kr/article/2026113007295126066",
+   "title": "경기도인재개발원, 공직자 AI 교육 개편…실제 행정업무 활용에 초점",
+   "outlet": "아시아경제",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=42957",
+   "title": "텐센트, 전문가용 3D 생성 AI ‘하이3D 3.6’ 공개…게임·영화·3D 프린팅 제작 혁신",
+   "outlet": "인공지능신문",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=42949",
+   "title": "화학 자율실험실의 난제 AI로 푼다…화학연·KAIST, 미지 물질 원자구조 스스로 찾아내는 AI 개발",
+   "outlet": "인공지능신문",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217923",
+   "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
+   "outlet": "AI타임스",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-01-px-피클-AI-전화와-기관-민원-창구의-부담",
+   "title": "[공공AX 네트워크] 피클 AI 전화와 기관 민원 창구의 부담",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-01-px-AX-컨설팅보다-DX-선행-팀-단위-논쟁",
+   "title": "[공공AX 네트워크] 컨설팅보다 DX가 먼저라는 AX 논쟁",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-01-cross-제미나이로-옮겨-보는-세-방의-엇갈린-체감",
+   "title": "[3개 방 공통] 제미나이로 옮겨 보는 세 방의 엇갈린 체감",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.newsis.com/view/NISX20261130_0003887891",
    "title": "AI 활용곡 '꿈꾸던 어른이 되었나요?', 지상파 음방 첫 1위 파란",
