@@ -1,11 +1,24 @@
 {
- "updated_at": "2026-11-30T06:35:20Z",
- "count": 1669,
+ "updated_at": "2026-11-30T14:34:40Z",
+ "count": 1670,
  "articles": [
   {
    "url": "https://www.newsis.com/view/NISX20261130_0003887891",
    "title": "AI 활용곡 '꿈꾸던 어른이 되었나요?', 지상파 음방 첫 1위 파란",
    "outlet": "뉴시스",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-11-30",
+   "last_shared": "2026-11-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.hankyung.com/article/2026113001047",
+   "title": "[속보] 우체국 개인정보 유출 총 73만건…이름·주소·전화번호 등",
+   "outlet": "한국경제",
    "published": "2026-11-30",
    "kind": "기사",
    "shares": 1,
