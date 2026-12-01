@@ -1,13 +1,39 @@
 {
- "updated_at": "2026-12-01T14:34:04Z",
- "count": 170,
+ "updated_at": "2026-12-01T22:37:55Z",
+ "count": 172,
  "videos": [
+  {
+   "id": "T5r-KQJjvvE",
+   "title": "[6회차] AI 챔피언 공공 AI전환 사례_재난문자 자동번역 시스템",
+   "channel": "AI챔피언",
+   "url": "https://www.youtube.com/watch?v=T5r-KQJjvvE",
+   "thumb": "https://i.ytimg.com/vi/T5r-KQJjvvE/mqdefault.jpg",
+   "shares": 2,
+   "first_shared": "2026-11-29",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "mz3h_Fe0DY4",
    "title": "골목 숨길: 6G 기지국이 인파의 흔들림을 재서 골목 입구에서 먼저 막는다",
    "channel": "6G Vision Fest 2026",
    "url": "https://www.youtube.com/watch?v=mz3h_Fe0DY4",
    "thumb": "https://i.ytimg.com/vi/mz3h_Fe0DY4/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "WVe21W9arZk",
+   "title": "전화·예약 대신해 50일 만에 70만 유저. 대기업 차단과 비번 보안 논란에 직접 답했다 (피클 박채근 대표)",
+   "channel": "언더스탠딩 : 세상의 모든 지식",
+   "url": "https://www.youtube.com/watch?v=WVe21W9arZk",
+   "thumb": "https://i.ytimg.com/vi/WVe21W9arZk/mqdefault.jpg",
    "shares": 1,
    "first_shared": "2026-12-01",
    "last_shared": "2026-12-01",

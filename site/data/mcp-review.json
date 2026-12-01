@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-02",
  "summary": {
-  "total": 104,
+  "total": 105,
   "counts": {
-   "주의": 80,
+   "주의": 81,
    "양호": 14,
    "부분 검증": 9,
    "미검증": 1
@@ -2710,6 +2710,40 @@
     "data_flow": {
      "verdict": "해당 없음",
      "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    }
+   },
+   "dynamic": null,
+   "overall": "주의"
+  },
+  {
+   "case_id": "ba2f9208ab4182a8",
+   "title": "내규똑똑 — ALIO 공시 내규를 불러와 조회하고 개정안·신구조문대비표·심의 문서를 만드는 공공기관 범용 규정 제·개정 에이전트(웹·원격 MCP)",
+   "stars": null,
+   "checked_at": "2026-12-02",
+   "axes": {
+    "permission_surface": {
+     "verdict": "주의",
+     "note": "셸 실행 패턴 39건 — 도구 목적 대비 필요성 검토 권장"
+    },
+    "secrets": {
+     "verdict": "통과",
+     "note": "하드코딩 자격증명 패턴 없음"
+    },
+    "supply_chain": {
+     "verdict": "주의",
+     "note": "python 취약 의존성 6건"
+    },
+    "hygiene": {
+     "verdict": "주의",
+     "note": "라이선스 명시 없음"
+    },
+    "injection": {
+     "verdict": "통과",
+     "note": "외부 명령은 인자 목록으로만 호출(shell 미사용)하고 HWP 변환은 임시 디렉터리 고정 경로를 쓴다. 조회 결과로 공시 내규·법령 원문을 돌려주는 일반적 수준의 간접 주입 표면만 있다 (근거: hwp_convert.py:73, reg_agent.py:4620-4625)"
+    },
+    "data_flow": {
+     "verdict": "통과",
+     "note": "호출 대상은 국가법령정보센터·ALIO, 이용자가 AI 설정에서 고른 LLM(Gemini·OpenAI·Anthropic·OpenAI 호환), 운영자 저장소 이력용 GitHub API, 글꼴 CDN이다. 애널리틱스·텔레메트리 없음, 업로드는 토큰 보호 (근거: api_server.py:1052-1128, naegyu_server.py:126-127·3794-3835, index.html:23)"
     }
    },
    "dynamic": null,

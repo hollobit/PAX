@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T15:33:47+09:00",
+ "updated_at": "2026-12-02T07:34:56+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -21169,6 +21169,34 @@
    "license_source": "github",
    "license_checked": "2026-11-30",
    "thumb_v": 1796020509
+  },
+  {
+   "org": "공직 현장(개인 개발)",
+   "title": "내규똑똑 — ALIO 공시 내규를 불러와 조회하고 개정안·신구조문대비표·심의 문서를 만드는 공공기관 범용 규정 제·개정 에이전트(웹·원격 MCP)",
+   "tags": [
+    "내규",
+    "MCP",
+    "규정개정",
+    "공공기관공시"
+   ],
+   "org_type": "공직 개인",
+   "link": "https://www.threads.com/@sunsunn_777/post/DgaLqW5H3h9",
+   "date": "2026-12-01",
+   "collected_at": "2026-12-02",
+   "source": "threads",
+   "task_category": "감사·법무",
+   "summary": "기관을 고르면 ALIO에 공시된 현행 내규를 불러와 규정명·조문·문장으로 찾고 이전 판과 비교한다. 한 문장 지시로 개정안·개정문·신구조문대비표·심의 문서를 만들고, 전체 내규 건강검진과 법령 조회도 한다. 설치·로그인 없는 웹 화면과 인증 없는 원격 MCP 커넥터로 쓰며, AI 키를 넣으면 초안을 AI가 쓰고 키가 없어도 규칙 기반 점검은 된다.",
+   "network_req": "인터넷 필수",
+   "case_class": "개인 개발",
+   "model_dependency": "모델 중립(BYO)",
+   "mirror_url": "https://github.com/kimjs3176-prog/reg-agent",
+   "runtime_env": "브라우저만",
+   "case_url": "https://reg-agent.vercel.app/",
+   "id": "ba2f9208ab4182a8",
+   "license": "Other",
+   "license_source": "github",
+   "license_checked": "2026-12-02",
+   "thumb_v": 1796164666
   }
  ]
 }

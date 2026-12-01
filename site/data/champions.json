@@ -1,5 +1,5 @@
 {
- "total": 264,
+ "total": 265,
  "champions": [
   {
    "id": "github:Yeachan-Heo",
@@ -2470,6 +2470,28 @@
    "stats": {
     "case_count": 1,
     "top_ax": 1,
+    "stars": 0
+   }
+  },
+  {
+   "id": "threads:sunsunn_777",
+   "name": "sunsunn_777",
+   "accounts": [
+    {
+     "platform": "threads",
+     "id": "sunsunn_777",
+     "url": "https://www.threads.com/@sunsunn_777"
+    }
+   ],
+   "affiliation": null,
+   "category": "공직(소속 미상)",
+   "category_basis": "cases",
+   "cases": [
+    "ba2f9208ab4182a8"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 2,
     "stars": 0
    }
   },

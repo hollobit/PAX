@@ -1,7 +1,137 @@
 {
- "updated_at": "2026-12-01T14:34:07Z",
- "count": 1692,
+ "updated_at": "2026-12-01T22:37:57Z",
+ "count": 1702,
  "articles": [
+  {
+   "url": "https://zdnet.co.kr/view?no=20261202030025",
+   "title": "AWS, 자체 AI 칩 성능 10배로…엔비디아 GPU도 200만 개 늘린다",
+   "outlet": "zdnet.co.kr",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261201128600017",
+   "title": "피지컬AI부터 데이터센터까지…NIA, AI 핵심용어집 발간",
+   "outlet": "연합뉴스",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.news21tongsin.co.kr/news/311543",
+   "title": "광진구, AI 정책협의체 출범…구민 중심 행정 혁신 본격화",
+   "outlet": "뉴스21 통신",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243371",
+   "title": "[AWS 리인벤트] AI 에이전트가 ‘슈퍼유저’로…클라우드 다시 짜는 AWS",
+   "outlet": "아이티데일리",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719622",
+   "title": "정부, '모두의 AI' 15일 공개…李 대통령 \"데이터 제공 배당 검토\"",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
+   "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
+   "outlet": "AI타임스",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217979",
+   "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
+   "outlet": "AI타임스",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217969",
+   "title": "스페이스X, '커서' 브랜드 폐기...코딩 서비스 '그록 빌드'로 통합",
+   "outlet": "AI타임스",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217955",
+   "title": "챗GPT 출시 4주년...한국 '닷츠' 이용 세계 3위·'프로 요금제' 5위",
+   "outlet": "AI타임스",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.blog.naver.com/sam08103/224477500178",
+   "title": "요즘 뜨는 AI 비서 앱 비교, 부이(vooy) vs 피클(Pickle) 뭐가 다를까?",
+   "outlet": "네이버 블로그 | 리치킹덤의 스마트 라이프",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.ynamnews.co.kr/news/articleView.html?idxno=148714",
    "title": "NIA, ‘AI·보안’ 두 날개 단 표준프레임워크 신규 버전 공개",
