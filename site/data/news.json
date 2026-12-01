@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T22:34:18Z",
- "count": 1680,
+ "updated_at": "2026-12-01T06:34:48Z",
+ "count": 1684,
  "articles": [
   {
    "url": "https://www.ynamnews.co.kr/news/articleView.html?idxno=148714",
@@ -85,6 +85,58 @@
    "title": "중국도 AI 안전성 외부 검증…딥시크, 독립기관 평가 공개",
    "outlet": "AI타임스",
    "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://share.google/j8BR0EhGzFZXcnVtU",
+   "title": "KT, AI모델 '믿:음 K 3.0 Pro' 공개… B200 GPU 1장으로 구동",
+   "outlet": "테크수다",
+   "published": "2026-11-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "title": "Model deprecations",
+   "outlet": "Claude Platform Docs",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/003/0014354369",
+   "title": "의결서 쓰고 민원 답변 돕고…개인정보위 직원들, 직접 AI 개발",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.news.nate.com/view/20261201n11856?issue_sq=11540",
+   "title": "[단독] 서울시 공무원시험도 AI 부정행위?…95점 이상 고득점자 3배 : 네이트 뉴스",
+   "outlet": "모바일 네이트 뉴스",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-01",
