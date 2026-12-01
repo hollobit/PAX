@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-11-30T06:35:18Z",
- "count": 169,
+ "updated_at": "2026-12-01T14:34:04Z",
+ "count": 170,
  "videos": [
+  {
+   "id": "mz3h_Fe0DY4",
+   "title": "골목 숨길: 6G 기지국이 인파의 흔들림을 재서 골목 입구에서 먼저 막는다",
+   "channel": "6G Vision Fest 2026",
+   "url": "https://www.youtube.com/watch?v=mz3h_Fe0DY4",
+   "thumb": "https://i.ytimg.com/vi/mz3h_Fe0DY4/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "dFEkJoa4fuE",
    "title": "[기술보증기금] AI 기반 기업혁신성장보고서 K-BIGx ㅣ 기업정보의 기준을 업종에서 기술로",

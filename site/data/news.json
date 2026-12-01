@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T06:34:48Z",
- "count": 1684,
+ "updated_at": "2026-12-01T14:34:07Z",
+ "count": 1692,
  "articles": [
   {
    "url": "https://www.ynamnews.co.kr/news/articleView.html?idxno=148714",
@@ -33,6 +33,110 @@
    "title": "구글, 검색→개인 지식 에이전트로 바꾼다",
    "outlet": "디지털투데이 (DigitalToday)",
    "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.data.go.kr/data/15165664/fileData.do",
+   "title": "기후에너지환경부_하천정보관리_하천목록_20260916",
+   "outlet": "공공데이터포털",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.data.go.kr/data/15165046/fileData.do",
+   "title": "기후에너지환경부_하천정보관리_하천 공간정보_20260914",
+   "outlet": "공공데이터포털",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.data.go.kr/data/15139206/standard.do",
+   "title": "전국하천표준데이터",
+   "outlet": "공공데이터포털",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.data.go.kr/data/15125057/fileData.do",
+   "title": "국토교통부_도로(현황)_20250625",
+   "outlet": "공공데이터포털",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.data.go.kr/data/15122489/fileData.do",
+   "title": "국토교통부_국토관리사무소코드_20260908",
+   "outlet": "공공데이터포털",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.data.go.kr/data/15109110/openapi.do",
+   "title": "경상남도_급경사지 현황 정보서비스",
+   "outlet": "공공데이터포털",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.data.go.kr/data/15052291/fileData.do",
+   "title": "국토교통부_도로시설물 관리현황 데이터_20260918",
+   "outlet": "공공데이터포털",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-01",
+   "last_shared": "2026-12-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.data.go.kr/data/15017292/fileData.do",
+   "title": "국토안전관리원_공공시설물 안전관리부서현황_20251231",
+   "outlet": "공공데이터포털",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-01",
