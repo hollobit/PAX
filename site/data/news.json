@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-02T16:09:41Z",
- "count": 1707,
+ "updated_at": "2026-12-02T22:36:00Z",
+ "count": 1716,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261202174400061",
+   "title": "용인시, AI 활용 행정혁신으로 '지방자치콘텐츠대상' 수상",
+   "outlet": "연합뉴스",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612021412464941",
+   "title": "'경남지사 선거 딥페이크 의혹' 10명 재판행…2명 불기소",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719974",
+   "title": "앤트로픽 클로드, 애플워치에서도 쓴다…어떤 기능 지원하나",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218039",
+   "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+   "outlet": "AI타임스",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218036",
+   "title": "오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가",
+   "outlet": "AI타임스",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218031",
+   "title": "앤트로픽, 애플워치용 '클로드' 출시...오픈AI보다 앞서",
+   "outlet": "AI타임스",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218017",
+   "title": "엔비디아, 경쟁사 세레브라스와 손잡고 AI 추론 가속",
+   "outlet": "AI타임스",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218009",
+   "title": "S2W, 싱가포르 정부기관과 3년 재계약…수사 AI 에이전트 추가",
+   "outlet": "AI타임스",
+   "published": "2026-12-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.4th.kr/news/articleView.html?idxno=2123105",
+   "title": "관악구, AI 로봇·도로 관리로 스마트도시 도약",
+   "outlet": "포쓰저널",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-03",
+   "last_shared": "2026-12-03",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://zdnet.co.kr/view?no=20261202030025",
    "title": "AWS, 자체 AI 칩 성능 10배로…엔비디아 GPU도 200만 개 늘린다",
