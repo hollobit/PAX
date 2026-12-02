@@ -5,16 +5,16 @@
  "total_cases": 715,
  "total_champions": 265,
  "community": {
-  "members": 3018,
-  "kakao_week": 2769,
-  "kakao_total_observed": 82221,
+  "members": 3023,
+  "kakao_week": 2906,
+  "kakao_total_observed": 82358,
   "threads_observed": 500
  },
  "certified_champions": 5,
  "unattributed_cases": 217,
  "ax_distribution": {
-  "AI-Ready": 452,
-  "AI-Enabled": 226,
+  "AI-Ready": 453,
+  "AI-Enabled": 225,
   "AX 단계 외": 31,
   "AI-First": 5,
   "AI-Native 계획": 1
@@ -27,13 +27,13 @@
  },
  "model_dependency": {
   "미확인": 68,
-  "없음(비LLM)": 353,
+  "없음(비LLM)": 354,
   "해외 오픈웨이트(로컬)": 34,
   "혼합": 22,
   "해외 상용 API": 76,
   "모델 중립(BYO)": 112,
   "국산 독자모델": 8,
-  "미상": 41,
+  "미상": 40,
   "국산 오픈웨이트": 1
  },
  "model_stats": {
@@ -1065,7 +1065,7 @@
     "specified": 0
    },
    "없음(비LLM)": {
-    "n": 353,
+    "n": 354,
     "specified": 4
    },
    "해외 오픈웨이트(로컬)": {
@@ -1089,7 +1089,7 @@
     "specified": 7
    },
    "미상": {
-    "n": 41,
+    "n": 40,
     "specified": 1
    },
    "국산 오픈웨이트": {
@@ -2754,7 +2754,7 @@
   },
   {
    "id": "0d94258abac0b093",
-   "title": "바로업무(TaskCalendar) — 일정·메모·문서·업무 관리와 AI 업무 도우미를 갖춘 실무자용 Windows 앱",
+   "title": "바로업무(TaskCalendar) — 일정·메모·접수 문서·단위업무(HWPX 인수인계)를 한 창에서 관리하는 인터넷 통신 없는 실무자용 Windows 앱",
    "github": "https://github.com/wookoon2024/TaskCalendar",
    "gitlab": "https://gitlab.aigov.go.kr/westock/TaskCalendar"
   },

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-01T22:37:57Z",
- "count": 1702,
+ "updated_at": "2026-12-02T06:35:32Z",
+ "count": 1704,
  "articles": [
   {
    "url": "https://zdnet.co.kr/view?no=20261202030025",
@@ -68,6 +68,19 @@
    ]
   },
   {
+   "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "outlet": "CNBC",
+   "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.aitimes.com/news/articleView.html?idxno=217998",
    "title": "크래프톤, 자체 AI 인프라에 5000억 쏜다...데이터센터 자회사 설립",
    "outlet": "AI타임스",
@@ -111,6 +124,19 @@
    "title": "챗GPT 출시 4주년...한국 '닷츠' 이용 세계 3위·'프로 요금제' 5위",
    "outlet": "AI타임스",
    "published": "2026-12-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://v.daum.net/v/20261201134209628",
+   "title": "'모두의 AI' 15일 출시…李 대통령, 이용자 보상 '데이터 배당' 제안",
+   "outlet": "Daum | 뉴시스",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-02",
