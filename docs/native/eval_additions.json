@@ -18058,5 +18058,33 @@
   "rationale": "내규 조회·개정·제정·건강검진·법령 조회를 웹 화면과 원격 MCP 도구 묶음으로 제공하므로 S2·M2이고, 이용자가 고른 LLM으로 개정안 초안을 쓰므로 AI-Enabled다. 개정문·신구조문대비표·심의 문서까지 만들어 주지만 의결은 사람이 하므로 C2이며, 규정 문안이 공식 문서로 이어질 수 있어 R2로 둔다. 공개 저장소 코드와 운영 웹 화면 응답을 확인해 E1이다.",
   "resilience": "GitHub 공개(라이선스 명시 없음)·Vercel 운영, 테스트 다수 포함, ALIO 공시 기관이면 기관 무관하게 사용, 원격 MCP 인증 없음",
   "service_url": "https://reg-agent.vercel.app/"
+ },
+ {
+  "no": 718,
+  "id": "6323836b01331528",
+  "org": "공직 현장(개인 개발)",
+  "title": "SoDam RenderBoss — 건축·인테리어 이미지를 로컬 ComfyUI로 만들고 고치되 마스크 밖 원본 픽셀은 그대로 지키는 Claude Code 플러그인",
+  "ax_prev": "AI-Enabled",
+  "ax": "AI-Enabled",
+  "s": "S2",
+  "s_name": "Tool bundle",
+  "c": "C1",
+  "c_name": "결과 제공",
+  "m": "M2",
+  "m_name": "재사용형",
+  "native_scope": "해당 없음",
+  "scope": "Internal",
+  "mcp_role": "Unknown/None",
+  "gate": "상위 관문 미충족/해당 없음",
+  "feedback": "미확인",
+  "post_url": "",
+  "status": "Published tool",
+  "risk": "R1 낮음",
+  "human": "결과 이미지는 분리 검수자와 사람이 원본과 비교해 확인(마스크 안쪽·마스크 없는 편집은 눈으로 검수)",
+  "evidence": "E1 코드·도구 확인",
+  "confidence": "중간",
+  "rationale": "준비·실행·마무리 스크립트와 분리 검수 에이전트를 플러그인 하나로 묶어 S2이고, 로컬 오픈웨이트 이미지 모델로 결과물을 만들어 사람에게 넘기므로 C1·AI-Enabled다. 마스크 밖 픽셀을 원본으로 되돌려 형태 보존을 기계적으로 보장하고 원격 주소를 기본 차단한 처리가 근거이며, 특정 기관 업무에 매이지 않아 M2다. 공개 저장소 README·스크립트와 실측 표를 확인해 E1이다.",
+  "resilience": "GitHub 공개(Apache-2.0)·0.1.2, 자동 시험 135개, 고사양 GPU(약 22GB)·ComfyUI 별도 준비 필요, 소형 그래픽카드 미확인",
+  "service_url": ""
  }
 ]

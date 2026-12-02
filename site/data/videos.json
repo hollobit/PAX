@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-01T22:37:55Z",
- "count": 172,
+ "updated_at": "2026-12-02T16:09:39Z",
+ "count": 174,
  "videos": [
+  {
+   "id": "af2_JuUE79U",
+   "title": "\"챗GPT가 한국어만 비싸게 읽었다고?!\" 서울대가 한글만의 셈법을 꺼내 들자 실리콘밸리가 얼어붙은 소름 돋는 반전",
+   "channel": "지금들어봐",
+   "url": "https://www.youtube.com/watch?v=af2_JuUE79U",
+   "thumb": "https://i.ytimg.com/vi/af2_JuUE79U/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "Vtmf2yKQHjQ",
+   "title": "[뉴스 '꾹'] 남양주 40대 집 경찰 급출동..\"FBI 요청입니다 AI 쓰셨죠?\" (2026.12.02/MBC뉴스)",
+   "channel": "MBCNEWS",
+   "url": "https://www.youtube.com/watch?v=Vtmf2yKQHjQ",
+   "thumb": "https://i.ytimg.com/vi/Vtmf2yKQHjQ/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "T5r-KQJjvvE",
    "title": "[6회차] AI 챔피언 공공 AI전환 사례_재난문자 자동번역 시스템",

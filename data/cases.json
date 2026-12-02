@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T07:34:56+09:00",
+ "updated_at": "2026-12-03T01:06:54+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -20495,6 +20495,36 @@
    "license": "Other",
    "license_source": "github",
    "license_checked": "2026-12-02"
+  },
+  {
+   "network_req": "로컬 완결",
+   "model_dependency": "해외 오픈웨이트(로컬)",
+   "source": "kakao",
+   "case_class": "개인 개발",
+   "date": "2026-12-02",
+   "summary": "글로 설명하면 건축 이미지를 새로 만들고, 기존 건물 사진의 조명·재질·하늘을 바꾸되 마스크로 지정하지 않은 부분은 원본 픽셀로 되돌려 형태를 보존한다. 그림은 이 PC의 ComfyUI와 Qwen-Image 오픈웨이트 모델이 만들어 이미지 생성 API 키가 필요 없고, 기본은 로컬 주소만 허용한다. 만든 쪽과 분리된 읽기 전용 검수자가 원본과 결과를 비교하며, 고사양 그래픽카드가 필요하고 해상도는 보장하지 않는다고 한계를 밝혔다.",
+   "task_category": "시설·안전",
+   "models_used": [
+    "Qwen-Image-Edit-2511(GGUF 로컬)",
+    "Qwen-Image-2512(GGUF 로컬)"
+   ],
+   "runtime_env": "AI 도구 설정",
+   "title": "SoDam RenderBoss — 건축·인테리어 이미지를 로컬 ComfyUI로 만들고 고치되 마스크 밖 원본 픽셀은 그대로 지키는 Claude Code 플러그인",
+   "tags": [
+    "건축",
+    "이미지생성",
+    "ComfyUI",
+    "Claude Code 플러그인",
+    "로컬AI"
+   ],
+   "link": "https://github.com/sodam-ai/SoDam-RenderBoss",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "collected_at": "2026-12-03",
+   "id": "6323836b01331528",
+   "license": "Apache-2.0",
+   "license_source": "github",
+   "license_checked": "2026-12-03"
   }
  ]
 }

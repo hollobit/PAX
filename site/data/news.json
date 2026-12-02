@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-02T06:35:32Z",
- "count": 1704,
+ "updated_at": "2026-12-02T16:09:41Z",
+ "count": 1707,
  "articles": [
   {
    "url": "https://zdnet.co.kr/view?no=20261202030025",
@@ -136,6 +136,45 @@
    "url": "https://v.daum.net/v/20261201134209628",
    "title": "'모두의 AI' 15일 출시…李 대통령, 이용자 보상 '데이터 배당' 제안",
    "outlet": "Daum | 뉴시스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/660/0000122738?type=breakingnews&cds=news_edit",
+   "title": "\"1968년생 61세, 1973년생 65세까지 근무\"…與, '2037년 정년 65세' 로드맵 제시",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/030/0003492437",
+   "title": "메타 뮤즈, 이달 韓 상륙 …국내 AI 에이전트 시장 지각변동 예고",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-02",
+   "last_shared": "2026-12-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/016/0002730560?cds=news_media_pc",
+   "title": "“싼값에 너도나도 썼는데” 줄줄이 ‘한국 이용 금지’ 선언…국내 기업 ‘날벼락’",
+   "outlet": "네이버 뉴스",
    "published": "",
    "kind": "기사",
    "shares": 1,
