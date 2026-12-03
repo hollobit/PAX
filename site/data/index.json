@@ -2,26 +2,26 @@
  "generated_at": "2026-12-03",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 717,
+ "total_cases": 718,
  "total_champions": 265,
  "community": {
-  "members": 3045,
-  "kakao_week": 2395,
-  "kakao_total_observed": 82537,
+  "members": 3044,
+  "kakao_week": 2683,
+  "kakao_total_observed": 82825,
   "threads_observed": 500
  },
  "certified_champions": 5,
- "unattributed_cases": 218,
+ "unattributed_cases": 219,
  "ax_distribution": {
   "AI-Ready": 454,
-  "AI-Enabled": 226,
+  "AI-Enabled": 227,
   "AX 단계 외": 31,
   "AI-First": 5,
   "AI-Native 계획": 1
  },
  "c_axis_mean": 0.97,
  "p_distribution": {
-  "P0": 214,
+  "P0": 215,
   "P1": 474,
   "P2": 29
  },
@@ -30,7 +30,7 @@
   "없음(비LLM)": 355,
   "해외 오픈웨이트(로컬)": 35,
   "혼합": 22,
-  "해외 상용 API": 76,
+  "해외 상용 API": 77,
   "모델 중립(BYO)": 112,
   "국산 독자모델": 8,
   "미상": 40,
@@ -259,10 +259,11 @@
    },
    {
     "name": "GPT(OpenAI)",
-    "n": 22,
+    "n": 23,
     "variants": [
      "ChatGPT",
      "ChatGPT GPTs",
+     "ChatGPT 에이전트(Dots)",
      "ChatGPT(웹)",
      "ChatGPT(팀계정)",
      "ChatGPT/Claude/Codex(승인 문서 MCP 조회)",
@@ -374,6 +375,10 @@
      {
       "id": "e05c017b44b33a26",
       "title": "EBS AI이솦 — 생성형 AI 5종을 무료로 실습하고 대상별 AI 강좌·역량 진단·학습 챗봇을 제공하는 전 국민 AI 학습 플랫폼"
+     },
+     {
+      "id": "820698397e163f6b",
+      "title": "경기 반도체 뉴스 가든 — AI 에이전트가 매일 경기·성남 반도체·양자 소식을 조사해 팀 메일로 보내고 시·군 지도 사이트까지 갱신하는 동향 모니터링"
      }
     ],
     "domestic": false
@@ -1083,8 +1088,8 @@
     "specified": 19
    },
    "해외 상용 API": {
-    "n": 76,
-    "specified": 59
+    "n": 77,
+    "specified": 60
    },
    "모델 중립(BYO)": {
     "n": 112,
@@ -1677,7 +1682,7 @@
    },
    {
     "dep": "해외 상용 API",
-    "n": 76,
+    "n": 77,
     "families": [
      {
       "name": "Claude/Codex(상용 에이전트)",
@@ -1818,7 +1823,7 @@
      },
      {
       "name": "GPT(OpenAI)",
-      "n": 15,
+      "n": 16,
       "cases": [
        {
         "id": "6a2d1fa6e385ef2b",
@@ -1879,11 +1884,16 @@
        {
         "id": "f09b6852266e39b7",
         "title": "KRDS UI·UX 개선 스킬 — 정부 디자인 가이드 기준으로 웹·앱 화면을 진단·개선·검증하는 Codex 스킬"
+       },
+       {
+        "id": "820698397e163f6b",
+        "title": "경기 반도체 뉴스 가든 — AI 에이전트가 매일 경기·성남 반도체·양자 소식을 조사해 팀 메일로 보내고 시·군 지도 사이트까지 갱신하는 동향 모니터링"
        }
       ],
       "domestic": false,
       "variants": [
        "ChatGPT GPTs",
+       "ChatGPT 에이전트(Dots)",
        "ChatGPT(웹)",
        "ChatGPT(팀계정)",
        "GPT(OpenAI API)",
@@ -2300,8 +2310,8 @@
   ]
  },
  "domestic_model_rate": 0.063,
- "local_model_rate": 0.254,
- "model_known": 142,
+ "local_model_rate": 0.252,
+ "model_known": 143,
  "license_tagged": 505,
  "license_stated_rate": 0.513,
  "gitlab_cases": 322,
@@ -2310,7 +2320,7 @@
  "mcp_cases": 105,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 635,
+  "미확인": 636,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2318,7 +2328,7 @@
  },
  "unknown_rates": {
   "approval_gate": 1.0,
-  "feedback": 0.805
+  "feedback": 0.804
  },
  "maintenance_distribution": {
   "활발": 286,

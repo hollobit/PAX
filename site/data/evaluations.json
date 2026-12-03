@@ -1,6 +1,6 @@
 {
  "evaluated_at": "2026-12-03",
- "total": 717,
+ "total": 718,
  "cases": [
   {
    "no": 1,
@@ -23660,6 +23660,39 @@
    "tool_type": "웹 서비스",
    "audience": "G2C 공개",
    "p": "P1 산출물 생성(잠정)",
+   "approval_gate": "미확인",
+   "audit_log": "미확인"
+  },
+  {
+   "no": 720,
+   "id": "820698397e163f6b",
+   "org": "공직 현장(개인 개발)",
+   "title": "경기 반도체 뉴스 가든 — AI 에이전트가 매일 경기·성남 반도체·양자 소식을 조사해 팀 메일로 보내고 시·군 지도 사이트까지 갱신하는 동향 모니터링",
+   "ax_prev": "AI-Enabled",
+   "ax": "AI-Enabled",
+   "s": "S1",
+   "s_name": "Single tool",
+   "c": "C2",
+   "c_name": "부분 완결",
+   "m": "해당 없음",
+   "m_name": "비-MCP 사례",
+   "native_scope": "해당 없음",
+   "status": "Live service",
+   "scope": "Internal",
+   "mcp_role": "Unknown/None",
+   "risk": "R1 낮음",
+   "human": "선정 기사와 중요도 판단은 추정으로 표기, 팀원이 메일로 받아 활용",
+   "evidence": "E2 화면·서비스 확인",
+   "confidence": "중간",
+   "gate": "상위 관문 미충족/해당 없음",
+   "rationale": "AI 에이전트가 기사 조사·선별·메일 발송·사이트 갱신을 매일 정해진 시각에 반복하므로 AI-Enabled이고, 사람이 개입하지 않고 배포까지 끝내지만 대상이 동향 보고에 머물러 C2로 둔다. 사이트의 선정 기준(직전 발송 이후 우선, 중복 묶음, 최대 10건, 중요도 추정 표기)을 화면에서 확인해 E2이며, 팀 메일 수신은 작성자 진술이다.",
+   "feedback": "팀원·간부 일일 메일 수신(작성자 진술)",
+   "resilience": "미확인(ChatGPT 사이트·에이전트 예약 작업에 의존, 개인 계정 운영)",
+   "post_url": "",
+   "service_url": "https://gyeonggi-chip-garden.gnudas0923.chatgpt.site/",
+   "tool_type": "AI 스킬·에이전트",
+   "audience": "G2E 공직 내부",
+   "p": "P0 읽기 전용(잠정)",
    "approval_gate": "미확인",
    "audit_log": "미확인"
   }

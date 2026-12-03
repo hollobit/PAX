@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T07:35:16+09:00",
+ "updated_at": "2026-12-03T15:33:55+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -21252,6 +21252,34 @@
    "link": "https://www.threads.com/@orenge_doob/post/DgcQHXHEr5_",
    "id": "c24edf63e6398894",
    "thumb_v": 1796250950
+  },
+  {
+   "collected_at": "2026-12-03",
+   "network_req": "인터넷 필수",
+   "title": "경기 반도체 뉴스 가든 — AI 에이전트가 매일 경기·성남 반도체·양자 소식을 조사해 팀 메일로 보내고 시·군 지도 사이트까지 갱신하는 동향 모니터링",
+   "models_used": [
+    "ChatGPT 에이전트(Dots)"
+   ],
+   "org": "공직 현장(개인 개발)",
+   "task_category": "기획·정책",
+   "tags": [
+    "동향모니터링",
+    "반도체",
+    "뉴스클리핑",
+    "AI에이전트",
+    "자동메일"
+   ],
+   "date": "2026-12-03",
+   "link": "https://gyeonggi-chip-garden.gnudas0923.chatgpt.site/",
+   "org_type": "공직 개인",
+   "runtime_env": "브라우저만",
+   "model_dependency": "해외 상용 API",
+   "source": "kakao",
+   "case_class": "개인 개발",
+   "summary": "지자체 반도체 담당 부서의 실무자가 ChatGPT 에이전트에게 경기도·성남시 관련 반도체·양자기술 기사를 매일 조사시켜, 중요도 순 최대 10건을 아침마다 팀원과 간부에게 메일로 보내고 시·군별 지도 사이트도 함께 갱신하게 했다. 직전 발송 이후 새 기사를 우선하고 중복 보도는 하나로 묶으며, 중요도가 추정이라는 점과 수집의 한계를 사이트에 적었다.",
+   "region": "경기",
+   "id": "820698397e163f6b",
+   "thumb_v": 1796279740
   }
  ]
 }
