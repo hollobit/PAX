@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-02T22:36:00Z",
- "count": 1716,
+ "updated_at": "2026-12-03T22:35:28Z",
+ "count": 1724,
  "articles": [
+  {
+   "url": "https://www.newspim.com/news/view/20261203000866",
+   "title": "대전시교육청, AI 홍보 콘텐츠로 교육부장관 표창",
+   "outlet": "뉴스핌",
+   "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261203_0003893554",
+   "title": "챗GPT가 쇼핑 비서로…닷츠, 올리브영·무신사·컬리 등 8곳 연동",
+   "outlet": "뉴시스",
+   "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720256",
+   "title": "구글 '제미나이 4 라이브' 출시…실시간 영상 인식에 첫 음성 응답 0.39초",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018042",
+   "title": "메디인테크, ‘APDW 2026’서 AI 로봇 내시경 경쟁력 입증",
+   "outlet": "의학신문",
+   "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bloter.net/news/articleView.html?idxno=680378",
+   "title": "SK AX, CAIO 역할 고객사로 확대…FDE·피지컬AI 조직 신설",
+   "outlet": "블로터",
+   "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261203010001380",
+   "title": "외부 용역 없이 AI로 행정업무 자동화…남양주시 공무원들의 실험",
+   "outlet": "아시아투데이",
+   "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261203001653301",
+   "title": "제이씨지, 공공기관 AI 홍보 플랫폼 ‘MetaVX G’ 시범 서비스 공개",
+   "outlet": "아시아투데이",
+   "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43017",
+   "title": "HPE·AMD, 개방형 AI 인프라 협력 확대…초대형 모델 학습부터 에이전틱 AI 실행까지 분리 최적화",
+   "outlet": "인공지능신문",
+   "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261202174400061",
    "title": "용인시, AI 활용 행정혁신으로 '지방자치콘텐츠대상' 수상",
