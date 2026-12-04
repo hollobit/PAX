@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-04T14:35:22Z",
- "count": 1729,
+ "updated_at": "2026-12-04T22:35:16Z",
+ "count": 1738,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261204154800001",
+   "title": "정부24·코레일+에 AI 도입…韓총리 \"공공누리집 과감하게 정비\"",
+   "outlet": "연합뉴스",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091311",
+   "title": "과기부, '에이전틱 AI' 생태계 시동…'AI 에이전트 마켓플레이스'·'여행 특화 AI'  출시",
+   "outlet": "신아일보",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.nocutnews.co.kr/news/6617497",
+   "title": "[단독] 과기부 국회 증액 절반가량은 'AI 간판' 지역 예산",
+   "outlet": "노컷뉴스",
+   "published": "2026-12-05",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261204000307",
+   "title": "HBM 3사 검증 마친 인텔…AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43044",
+   "title": "\"AI가 기업 소프트웨어 보안 취약점 찾아내고 교차 검증\"…오픈AI·인튜이트, ‘나이트팔콘’ 오픈소스 공개",
+   "outlet": "인공지능신문",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43039",
+   "title": "한컴, AI 직원 채용해 회사 운영하는 ‘노마디안’…15일 미국 베타 출시",
+   "outlet": "인공지능신문",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218115",
+   "title": "메타, AI 기기 '뮤즈 참' 판매 기대 이상...후속 제품 개발 검토",
+   "outlet": "AI타임스",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218113",
+   "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
+   "outlet": "AI타임스",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218098",
+   "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
+   "outlet": "AI타임스",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.newspim.com/news/view/20261203000866",
    "title": "대전시교육청, AI 홍보 콘텐츠로 교육부장관 표창",
