@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T06:34:55Z",
- "count": 1727,
+ "updated_at": "2026-12-04T14:35:22Z",
+ "count": 1729,
  "articles": [
   {
    "url": "https://www.newspim.com/news/view/20261203000866",
@@ -20,6 +20,19 @@
    "title": "챗GPT가 쇼핑 비서로…닷츠, 올리브영·무신사·컬리 등 8곳 연동",
    "outlet": "뉴시스",
    "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.jachinews.kr/news/articleView.html?idxno=435",
+   "title": "AI 비서 닷츠 국내 상륙, 지자체 응대 기준은 중랑구 1곳",
+   "outlet": "지방자치혁신뉴스",
+   "published": "2026-12-04",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-04",
@@ -137,6 +150,19 @@
    "title": "Vulnerability-Lookup",
    "outlet": "db.gcve.eu",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://claude.com/ko/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "title": "Run Claude on premises via AWS AI Factories",
+   "outlet": "Claude",
+   "published": "2026-12-02",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-04",
