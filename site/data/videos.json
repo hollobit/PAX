@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-03T14:34:44Z",
- "count": 175,
+ "updated_at": "2026-12-04T06:34:51Z",
+ "count": 176,
  "videos": [
+  {
+   "id": "0BGtaIfgQxg",
+   "title": "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장",
+   "channel": "조코딩 JoCoding",
+   "url": "https://www.youtube.com/watch?v=0BGtaIfgQxg",
+   "thumb": "https://i.ytimg.com/vi/0BGtaIfgQxg/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "kbc_x8Nte-8",
    "title": "'민원 전화' AI가 대신 받는다..빠르고 정확하게 \"전달했습니다\" / SBS 12시뉴스",

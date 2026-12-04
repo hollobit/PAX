@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-03T22:35:28Z",
- "count": 1724,
+ "updated_at": "2026-12-04T06:34:55Z",
+ "count": 1727,
  "articles": [
   {
    "url": "https://www.newspim.com/news/view/20261203000866",
@@ -98,6 +98,45 @@
    "title": "HPE·AMD, 개방형 AI 인프라 협력 확대…초대형 모델 학습부터 에이전틱 AI 실행까지 분리 최적화",
    "outlet": "인공지능신문",
    "published": "2026-12-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://support.claude.com/ko/articles/14604842-%EC%82%AC%EC%9D%B4%EB%B2%84-%EA%B2%80%EC%A6%9D-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+   "title": "사이버 검증 프로그램 | Anthropic 지원 센터",
+   "outlet": "support.claude.com",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.hada.io/topic?id=36062",
+   "title": "인기 오픈웨이트 AI 모델에서 발견된 우려스러운 행동",
+   "outlet": "GeekNews",
+   "published": "2026-10-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-04",
+   "last_shared": "2026-12-04",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://db.gcve.eu/vuln/cve-2026-143808",
+   "title": "Vulnerability-Lookup",
+   "outlet": "db.gcve.eu",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-04",
