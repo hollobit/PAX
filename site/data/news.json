@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T22:35:16Z",
- "count": 1738,
+ "updated_at": "2026-12-05T06:35:49Z",
+ "count": 1742,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261204154800001",
@@ -46,6 +46,19 @@
    "title": "HBM 3사 검증 마친 인텔…AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
    "outlet": "미래를 보는 창 - 전자신문",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410370",
+   "title": "[모두의 AI①] 챗봇 넘어 ‘전 국민 1인 1 AI 에이전트’ 시대 열까",
+   "outlet": "테크월드",
+   "published": "2026-11-27",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-05",
@@ -111,6 +124,45 @@
    "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
    "outlet": "AI타임스",
    "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-05-px-모두의-AI-공개-앞두고-기대와-유료화-논쟁",
+   "title": "[공공AX 네트워크] 모두의 AI 공개 앞두고 갈린 기대와 유료화 의견",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-05",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-05-px-Qwen4-공개와-중국계-모델-기관-도입",
+   "title": "[공공AX 네트워크] Qwen4 공개 소식에 다시 불붙은 중국계 모델 논쟁",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-05",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-05-cross-피클-미니앱과-AI-비서를-써-본-세-방",
+   "title": "[3개 방 공통] 피클 미니앱과 AI 비서를 써 본 세 방의 체감",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-05",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-05",
