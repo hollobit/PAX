@@ -1,7 +1,85 @@
 {
- "updated_at": "2026-12-05T14:41:30Z",
- "count": 1743,
+ "updated_at": "2026-12-05T22:35:47Z",
+ "count": 1749,
  "articles": [
+  {
+   "url": "https://www.sijung.co.kr/news/articleView.html?idxno=442939",
+   "title": "금천구, 내년 AI정책실 신설…행정 대전환 나선다",
+   "outlet": "시정일보",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.news1.kr/society/education/6375794",
+   "title": "천재교과서, 대구 교장·교감 등 50명 대상 AI 교육 체험 운영",
+   "outlet": "뉴스1",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612050701057973",
+   "title": "[AI가 바꾸는 충남] ③ 산업 넘어 일상 된 'AI 기본사회' 온다",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-05",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261205000099",
+   "title": "네이버, AI탭에도 광고 넣는다…AI 수익화 박차",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720847",
+   "title": "\"오픈AI, 4분기 매출 목표 미달 우려\"…나스닥 선물 하락",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-05",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiae.co.kr/article/2026120408055541154",
+   "title": "라이드플럭스, 380억 규모 자율주행 국가 핵심과제 주관…E2E 기술 고도화",
+   "outlet": "아시아경제",
+   "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261204154800001",
    "title": "정부24·코레일+에 AI 도입…韓총리 \"공공누리집 과감하게 정비\"",
