@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T06:35:49Z",
- "count": 1742,
+ "updated_at": "2026-12-05T14:41:30Z",
+ "count": 1743,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261204154800001",
@@ -124,6 +124,19 @@
    "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
    "outlet": "AI타임스",
    "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-05",
+   "last_shared": "2026-12-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.kwnews.co.kr/article/20261205500016",
+   "title": "“AI로 수학 빼고 모두 1등급”…충남 고교 내신 부정행위 의혹 경찰 조사",
+   "outlet": "강원일보",
+   "published": "2026-12-05",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-05",

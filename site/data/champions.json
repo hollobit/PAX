@@ -1,5 +1,5 @@
 {
- "total": 265,
+ "total": 266,
  "champions": [
   {
    "id": "github:Yeachan-Heo",
@@ -1696,6 +1696,28 @@
    }
   },
   {
+   "id": "github:kimjs3176-prog",
+   "name": "kim jinseon",
+   "accounts": [
+    {
+     "platform": "github",
+     "id": "kimjs3176-prog",
+     "url": "https://github.com/kimjs3176-prog"
+    }
+   ],
+   "affiliation": null,
+   "category": "공직(소속 미상)",
+   "category_basis": "cases",
+   "cases": [
+    "32654e0ae8271ea1"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 2,
+    "stars": 0
+   }
+  },
+  {
    "id": "threads:kim.18041",
    "name": "kim.18041",
    "accounts": [
@@ -2488,10 +2510,11 @@
    "category": "공직(소속 미상)",
    "category_basis": "cases",
    "cases": [
-    "ba2f9208ab4182a8"
+    "ba2f9208ab4182a8",
+    "b70535db70debbab"
    ],
    "stats": {
-    "case_count": 1,
+    "case_count": 2,
     "top_ax": 2,
     "stars": 0
    }

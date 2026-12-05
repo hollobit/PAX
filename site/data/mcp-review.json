@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02",
+ "generated_at": "2026-12-05",
  "summary": {
-  "total": 105,
+  "total": 106,
   "counts": {
-   "주의": 81,
+   "주의": 82,
    "양호": 14,
    "부분 검증": 9,
    "미검증": 1
@@ -2744,6 +2744,40 @@
     "data_flow": {
      "verdict": "통과",
      "note": "호출 대상은 국가법령정보센터·ALIO, 이용자가 AI 설정에서 고른 LLM(Gemini·OpenAI·Anthropic·OpenAI 호환), 운영자 저장소 이력용 GitHub API, 글꼴 CDN이다. 애널리틱스·텔레메트리 없음, 업로드는 토큰 보호 (근거: api_server.py:1052-1128, naegyu_server.py:126-127·3794-3835, index.html:23)"
+    }
+   },
+   "dynamic": null,
+   "overall": "주의"
+  },
+  {
+   "case_id": "b70535db70debbab",
+   "title": "국유특허 업무 보조 MCP — 직무발명 신고·보상·처분과 실시료·연차료를 법령 조항 단위로 계산하고 근거 조문을 붙이는 원격 커넥터",
+   "stars": null,
+   "checked_at": "2026-12-05",
+   "axes": {
+    "permission_surface": {
+     "verdict": "주의",
+     "note": "셸 실행 패턴 12건 — 도구 목적 대비 필요성 검토 권장"
+    },
+    "secrets": {
+     "verdict": "통과",
+     "note": "하드코딩 자격증명 패턴 없음"
+    },
+    "supply_chain": {
+     "verdict": "통과",
+     "note": "알려진 High 이상 CVE 없음"
+    },
+    "hygiene": {
+     "verdict": "주의",
+     "note": "라이선스 명시 없음"
+    },
+    "injection": {
+     "verdict": "통과",
+     "note": "셸·eval 호출 없음, 파일 경로 파라미터 없음(번들 데이터만 고정 경로로 읽음), 외부 특허 응답은 HTML 태그를 걷어 필드로만 반환 (근거: src/patent_law_mcp/tools/patent_search.py:73, tools/document_parser.py:164)"
+    },
+    "data_flow": {
+     "verdict": "통과",
+     "note": "호출 대상은 국가법령정보센터·KIPRIS Plus·Google Patents로 README 설명과 일치, 텔레메트리 없음, 사용자 KIPRIS 키는 요청 헤더에서 그 요청에만 쓰고 기록하지 않음 (근거: src/patent_law_mcp/http_app.py:42-50, config.py:23)"
     }
    },
    "dynamic": null,

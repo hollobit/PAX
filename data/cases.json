@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T15:33:55+09:00",
+ "updated_at": "2026-12-05T23:38:53+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -14165,7 +14165,9 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-11-30",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "case_url": "https://ax-rosy-seven.vercel.app/",
+   "mirror_url": "https://github.com/kimjs3176-prog/AgriSea-Audit-Ontology"
   },
   {
    "network_req": "폐쇄망 가능",
@@ -20576,6 +20578,66 @@
    "summary": "지자체 반도체 담당 부서의 실무자가 ChatGPT 에이전트에게 경기도·성남시 관련 반도체·양자기술 기사를 매일 조사시켜, 중요도 순 최대 10건을 아침마다 팀원과 간부에게 메일로 보내고 시·군별 지도 사이트도 함께 갱신하게 했다. 직전 발송 이후 새 기사를 우선하고 중복 보도는 하나로 묶으며, 중요도가 추정이라는 점과 수집의 한계를 사이트에 적었다.",
    "region": "경기",
    "id": "820698397e163f6b"
+  },
+  {
+   "tags": [
+    "MCP",
+    "국유특허",
+    "직무발명",
+    "실시료",
+    "KIPRIS",
+    "법령근거"
+   ],
+   "summary": "국가 직무발명과 국유특허 실무를 돕는 원격 MCP 서버로, 신고·승계·보상·처분, 실시료 예정가격과 최소실시료, 연차료·존속기간 같은 권리 유지 기한을 시행규칙·고시 조항에 맞춰 계산하고 근거 조문과 원문 대조일을 함께 돌려준다. 로그인 없이 커넥터 주소만 등록해 쓰며 도구는 26개이고, 특허 조회는 키 없이 공개 검색을, 공식 검색은 각자의 KIPRIS Plus 키를 쓴다.",
+   "runtime_env": "MCP·CLI 설정",
+   "task_category": "감사·법무",
+   "org": "공직 현장(개인 개발)",
+   "case_class": "개인 개발",
+   "case_url": "https://patent-law-mcp.vercel.app/",
+   "title": "국유특허 업무 보조 MCP — 직무발명 신고·보상·처분과 실시료·연차료를 법령 조항 단위로 계산하고 근거 조문을 붙이는 원격 커넥터",
+   "link": "https://www.threads.com/@sunsunn_777/post/DgDGTX3n06m",
+   "source": "threads",
+   "collected_at": "2026-12-05",
+   "network_req": "인터넷 필수",
+   "date": "2026-11-23",
+   "org_type": "공직 개인",
+   "mirror_url": "https://github.com/kimjs3176-prog/patent-law-mcp",
+   "model_dependency": "모델 중립(BYO)",
+   "id": "b70535db70debbab",
+   "license": "명시 없음",
+   "license_source": "github",
+   "license_checked": "2026-12-05"
+  },
+  {
+   "collected_at": "2026-12-05",
+   "task_category": "기획·정책",
+   "summary": "국유특허 기술이전 홍보용 영상을 만드는 Claude Code 스킬로, 출원번호나 엑셀 목록을 받으면 특허 정보 API에서 명세서·청구항·도면을 모아 특허마다 기술 구조를 뽑고 10종 템플릿으로 한국어 나레이션·자막이 든 가로·세로 영상을 만든다. 도면 선을 따라 그리고 부호 위치에 표식을 찍으며, 수치·글자 수 검사와 발음·화면 검사로 확인할 장면만 알려 주고 수백 건도 일괄 제작한다.",
+   "link": "https://www.threads.com/@sunsunn_777/post/DfYK-khn9Ma",
+   "date": "2026-11-06",
+   "network_req": "인터넷 필수",
+   "case_class": "개인 개발",
+   "title": "특허 기술소개영상 스킬 — 출원번호나 엑셀 목록만 넣으면 명세서·청구항·도면을 모아 나레이션·자막이 든 소개 영상을 만드는 Claude Code 스킬",
+   "model_dependency": "해외 상용 API",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "case_url": "https://github.com/kimjs3176-prog/patent-video-skill",
+   "runtime_env": "AI 도구 설정",
+   "tags": [
+    "특허",
+    "기술이전",
+    "영상제작",
+    "ClaudeCode스킬",
+    "KIPRIS",
+    "나레이션"
+   ],
+   "source": "threads",
+   "models_used": [
+    "Claude Code"
+   ],
+   "id": "32654e0ae8271ea1",
+   "license": "명시 없음",
+   "license_source": "github",
+   "license_checked": "2026-12-05"
   }
  ]
 }

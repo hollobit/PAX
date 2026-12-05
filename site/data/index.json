@@ -2,27 +2,27 @@
  "generated_at": "2026-12-05",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 718,
- "total_champions": 265,
+ "total_cases": 720,
+ "total_champions": 266,
  "community": {
-  "members": 3110,
-  "kakao_week": 2357,
-  "kakao_total_observed": 83656,
+  "members": 3108,
+  "kakao_week": 2471,
+  "kakao_total_observed": 83770,
   "threads_observed": 500
  },
  "certified_champions": 5,
  "unattributed_cases": 219,
  "ax_distribution": {
-  "AI-Ready": 454,
-  "AI-Enabled": 227,
+  "AI-Ready": 455,
+  "AI-Enabled": 228,
   "AX 단계 외": 31,
   "AI-First": 5,
   "AI-Native 계획": 1
  },
  "c_axis_mean": 0.97,
  "p_distribution": {
-  "P0": 215,
-  "P1": 474,
+  "P0": 216,
+  "P1": 475,
   "P2": 29
  },
  "model_dependency": {
@@ -30,8 +30,8 @@
   "없음(비LLM)": 355,
   "해외 오픈웨이트(로컬)": 35,
   "혼합": 22,
-  "해외 상용 API": 77,
-  "모델 중립(BYO)": 112,
+  "해외 상용 API": 78,
+  "모델 중립(BYO)": 113,
   "국산 독자모델": 8,
   "미상": 40,
   "국산 오픈웨이트": 1
@@ -40,7 +40,7 @@
   "models_top": [
    {
     "name": "Claude/Codex(상용 에이전트)",
-    "n": 46,
+    "n": 47,
     "variants": [
      "Claude",
      "Claude Code",
@@ -253,6 +253,10 @@
      {
       "id": "d4b5ed871fb33911",
       "title": "voice-to-herdr — 휴대폰 Claude 음성 통화로 PC의 코딩 에이전트 상태를 듣고 지시하는 스킬·MCP 서버"
+     },
+     {
+      "id": "32654e0ae8271ea1",
+      "title": "특허 기술소개영상 스킬 — 출원번호나 엑셀 목록만 넣으면 명세서·청구항·도면을 모아 나레이션·자막이 든 소개 영상을 만드는 Claude Code 스킬"
      }
     ],
     "domestic": false
@@ -1088,11 +1092,11 @@
     "specified": 19
    },
    "해외 상용 API": {
-    "n": 77,
-    "specified": 60
+    "n": 78,
+    "specified": 61
    },
    "모델 중립(BYO)": {
-    "n": 112,
+    "n": 113,
     "specified": 14
    },
    "국산 독자모델": {
@@ -1682,11 +1686,11 @@
    },
    {
     "dep": "해외 상용 API",
-    "n": 77,
+    "n": 78,
     "families": [
      {
       "name": "Claude/Codex(상용 에이전트)",
-      "n": 29,
+      "n": 30,
       "cases": [
        {
         "id": "7acf5f25369c1401",
@@ -1803,6 +1807,10 @@
        {
         "id": "12682640496a9756",
         "title": "서울 구의회 의정 모니터링 — 25개 자치구의회 의원의 발의·구정질문·5분발언을 공식 기록으로 모아 원문과 잇는 시민 감시 사이트"
+       },
+       {
+        "id": "32654e0ae8271ea1",
+        "title": "특허 기술소개영상 스킬 — 출원번호나 엑셀 목록만 넣으면 명세서·청구항·도면을 모아 나레이션·자막이 든 소개 영상을 만드는 Claude Code 스킬"
        }
       ],
       "domestic": false,
@@ -2309,18 +2317,18 @@
    }
   ]
  },
- "domestic_model_rate": 0.063,
- "local_model_rate": 0.252,
- "model_known": 143,
- "license_tagged": 505,
- "license_stated_rate": 0.513,
+ "domestic_model_rate": 0.062,
+ "local_model_rate": 0.25,
+ "model_known": 144,
+ "license_tagged": 507,
+ "license_stated_rate": 0.511,
  "gitlab_cases": 322,
- "gitlab_mirror_pairs": 43,
- "gitlab_open_rate": 0.134,
- "mcp_cases": 105,
+ "gitlab_mirror_pairs": 44,
+ "gitlab_open_rate": 0.137,
+ "mcp_cases": 106,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 636,
+  "미확인": 638,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2429,12 +2437,12 @@
    ]
   },
   "github": {
-   "count": 207,
+   "count": 210,
    "starred": 200,
    "stars_sum": 963765,
    "maintenance": {
     "정체": 55,
-    "활발": 127,
+    "활발": 128,
     "방치": 19
    },
    "top": [
@@ -2522,7 +2530,7 @@
   }
  },
  "license_distribution": {
-  "명시 없음": 246,
+  "명시 없음": 248,
   "MIT": 165,
   "Apache-2.0": 47,
   "Other": 23,
@@ -2541,7 +2549,7 @@
  },
  "license_matrix": {
   "명시 없음": {
-   "github": 67,
+   "github": 69,
    "gitlab": 179
   },
   "MIT": {
@@ -2607,7 +2615,7 @@
  },
  "license_by_source": {
   "github": {
-   "total": 193,
+   "total": 195,
    "stated": 144
   },
   "github-pages": {
@@ -2620,12 +2628,12 @@
   }
  },
  "mcp_stats": {
-  "total": 105,
+  "total": 106,
   "official": 4,
   "unofficial": 56,
   "roles": {
    "Planned": 1,
-   "Server": 91,
+   "Server": 92,
    "Client/Host": 7,
    "Unknown/None": 6
   },
@@ -2633,7 +2641,7 @@
    "C0": 69,
    "C2": 12,
    "C3": 1,
-   "C1": 23
+   "C1": 24
   },
   "maintenance": {
    "정체": 30,
@@ -2875,6 +2883,12 @@
    "title": "법의 궤도 — 조문 하나에서 뻗어 나가는 법령 인용 관계를 입체 지도로 펼치는 탐색기",
    "github": "https://github.com/gschamisle/law-orbit",
    "gitlab": "https://gitlab.aigov.go.kr/gslee0819/law-orbit"
+  },
+  {
+   "id": "fbdee1f08c2ca185",
+   "title": "농해수위 국정감사 온톨로지 — 위원회 회의록을 발언·쟁점·이행약속 지식그래프로 엮어 국감 브리핑을 만드는 서비스",
+   "github": "https://github.com/kimjs3176-prog/AgriSea-Audit-Ontology",
+   "gitlab": "https://gitlab.aigov.go.kr/kimjs1408/kookgam-ax"
   },
   {
    "id": "471dabbd273eab34",
