@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T22:35:47Z",
- "count": 1749,
+ "updated_at": "2026-12-06T06:35:48Z",
+ "count": 1752,
  "articles": [
   {
    "url": "https://www.sijung.co.kr/news/articleView.html?idxno=442939",
@@ -21,6 +21,32 @@
    "outlet": "뉴스1",
    "published": "2026-12-04",
    "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=127770",
+   "title": "공무원이 직접 만든 ‘AI 법령 비서’ 시범 개시",
+   "outlet": "행정안전부",
+   "published": "",
+   "kind": "보도자료",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=121943",
+   "title": "민간 최신 AI, 행정망에서 보안 걱정 없이 활용해 'AI 행정시대' 활짝 연다",
+   "outlet": "행정안전부",
+   "published": "",
+   "kind": "보도자료",
    "shares": 1,
    "first_shared": "2026-12-06",
    "last_shared": "2026-12-06",
@@ -72,6 +98,19 @@
    "title": "라이드플럭스, 380억 규모 자율주행 국가 핵심과제 주관…E2E 기술 고도화",
    "outlet": "아시아경제",
    "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-06",
+   "title": "AI가 Figma 디자인 파일을 직접 고칠 수 있어요 · 2026-12-06 AI·개발 뉴스",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-06",
