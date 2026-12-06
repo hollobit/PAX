@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T06:35:48Z",
- "count": 1752,
+ "updated_at": "2026-12-06T14:34:26Z",
+ "count": 1756,
  "articles": [
   {
    "url": "https://www.sijung.co.kr/news/articleView.html?idxno=442939",
@@ -98,6 +98,58 @@
    "title": "라이드플럭스, 380억 규모 자율주행 국가 핵심과제 주관…E2E 기술 고도화",
    "outlet": "아시아경제",
    "published": "2026-12-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8731236",
+   "title": "[단독] ‘세계 AI 공동 대응’ 청문회, 서울서 첫 개최…‘서울 선언’ 채택 추진",
+   "outlet": "KBS 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://naver.me/GEd02ZiW",
+   "title": "공소청도 뚫렸다…직원 전용 사이트서 '1.4만명' 정보 유출",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/014/0005614962?sid=105",
+   "title": "공무원 3만3천명이 쓰는 '온AI'… 성과측정 없이 양에만 집중",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://luma.com/1j9tw0oj",
+   "title": "AutoRAG Agent 오픈소스 컨퍼런스 2026 · Luma",
+   "outlet": "luma.com",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-06",

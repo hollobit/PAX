@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-04T06:34:51Z",
- "count": 176,
+ "updated_at": "2026-12-06T14:34:24Z",
+ "count": 177,
  "videos": [
+  {
+   "id": "s7a1TCji1dU",
+   "title": "[한글자막] 브라우저에서 돌리는 젬마(Gemma) 4 RAG (구글 웹 AI 전문가 Jason)",
+   "channel": "PunkAI",
+   "url": "https://www.youtube.com/watch?v=s7a1TCji1dU",
+   "thumb": "https://i.ytimg.com/vi/s7a1TCji1dU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-06",
+   "last_shared": "2026-12-06",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "0BGtaIfgQxg",
    "title": "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장",
