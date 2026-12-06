@@ -24,7 +24,7 @@
    "runtime_env": "브라우저만",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식"
   },
   {
@@ -48,7 +48,7 @@
    "task_category": "문서·기안",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "mcp_official": true,
    "mcp_provider_agency": "서울특별시"
@@ -72,7 +72,7 @@
    "task_category": "회계·정산",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-08-03",
@@ -96,7 +96,7 @@
    "region": null,
    "task_category": "공통·범용",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 4,
    "stars_gitlab": 4,
@@ -125,7 +125,7 @@
    "task_category": "문서·기안",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 4,
    "stars_github": 4,
@@ -153,7 +153,7 @@
    "region": null,
    "task_category": "인사·복무",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 13,
    "stars_github": 13,
@@ -180,7 +180,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-06-22",
@@ -206,12 +206,12 @@
    "task_category": "문서·기안",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "deployment_env": "행정망",
-   "stars": 684,
+   "stars": 686,
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/Docufinder",
-   "stars_github": 684,
+   "stars_github": 686,
    "stars_gitlab": 13,
    "model_dependency": "혼합",
    "models_used": [
@@ -239,7 +239,7 @@
    "task_category": "감사·법무",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "mcp_official": false,
    "case_url": null
   },
@@ -270,7 +270,7 @@
    "task_category": "기획·정책",
    "runtime_env": "브라우저만",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "mirror_url": "https://gitlab.aigov.go.kr/hosung.seo/korea100_MOIS",
    "stars_gitlab": 5,
    "stars": 5,
@@ -318,7 +318,7 @@
    "region": "서울",
    "task_category": "회계·정산",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "model_dependency": "없음(비LLM)"
   },
@@ -342,7 +342,7 @@
    "task_category": "감사·법무",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "mcp_official": false,
    "case_url": "https://github.com/moon9239-lgtm/privacy-law-reader",
    "license": "MIT",
@@ -371,7 +371,7 @@
    "region": null,
    "task_category": "기획·정책",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -396,8 +396,8 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "방치",
+   "health_checked": "2026-12-07",
+   "maintenance": "활발",
    "stars": 44,
    "stars_github": 44,
    "model_dependency": "모델 중립(BYO)"
@@ -424,7 +424,7 @@
    "task_category": "공통·범용",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 27,
    "stars_github": 27,
@@ -455,7 +455,7 @@
    "task_category": "감사·법무",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "mcp_official": false,
    "case_url": "https://gitlab.aigov.go.kr/chrisryugj/lexdiff",
    "license": "BUSL-1.1",
@@ -483,7 +483,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "source": "kakao",
@@ -504,7 +504,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -530,7 +530,7 @@
    "task_category": "문서·기안",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "deployment_env": "행정망",
    "stars": 14,
@@ -557,7 +557,7 @@
    "task_category": "문서·기안",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -582,7 +582,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 10,
    "stars_github": 10,
@@ -607,7 +607,7 @@
    "task_category": "공통·범용",
    "runtime_env": "AI 도구 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "부서 공유",
    "model_dependency": "해외 상용 API",
    "models_used": [
@@ -632,7 +632,7 @@
    "region": null,
    "task_category": "회계·정산",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -658,7 +658,7 @@
    "task_category": "민원",
    "runtime_env": "AI 도구 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "해외 상용 API",
    "stars": 8,
@@ -690,7 +690,7 @@
    "task_category": "문서·기안",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
    "stars": 44,
@@ -726,7 +726,7 @@
    "task_category": "공통·범용",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -751,8 +751,8 @@
    "region": null,
    "task_category": "감사·법무",
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발",
+   "health_checked": "2026-12-07",
+   "maintenance": "정체",
    "stars": 41,
    "stars_github": 41,
    "model_dependency": "없음(비LLM)",
@@ -781,7 +781,7 @@
    "task_category": "공통·범용",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 51,
    "stars_github": 51,
@@ -815,7 +815,7 @@
    "task_category": "문서·기안",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 6,
@@ -842,7 +842,7 @@
    "task_category": "인사·복무",
    "runtime_env": "설치 필요",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -867,7 +867,7 @@
    "task_category": "인사·복무",
    "runtime_env": "AI 도구 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 6,
    "stars_github": 6,
@@ -900,7 +900,7 @@
    "task_category": "기획·정책",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -922,7 +922,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -945,7 +945,7 @@
    "task_category": "감사·법무",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -971,7 +971,7 @@
    "task_category": "계약·조달",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 3,
    "stars_github": 3,
@@ -996,7 +996,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -1018,7 +1018,7 @@
    "task_category": "공통·범용",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://www.threads.com/@gongpenclaw/post/DY7f9jPAend",
@@ -1043,7 +1043,7 @@
    "runtime_env": "AI 도구 설정",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "model_dependency": "혼합",
    "deployment_env": "행정망",
@@ -1073,7 +1073,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "mcp_official": false,
    "model_dependency": "없음(비LLM)"
   },
@@ -1098,7 +1098,7 @@
    "runtime_env": "서버 구축",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "부서 공유",
    "deployment_env": "행정망"
   },
@@ -1126,7 +1126,7 @@
    "task_category": "문서·기안",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "해외 오픈웨이트(로컬)",
    "stars": 12,
@@ -1160,7 +1160,7 @@
    "task_category": "감사·법무",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식"
   },
   {
@@ -1184,7 +1184,7 @@
    "runtime_env": "서버 구축",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "deployment_env": "행정망",
    "case_url": "https://gitlab.aigov.go.kr/Kminer2053/ax-playground-public",
    "license": "MIT",
@@ -1220,7 +1220,7 @@
    "task_category": "문서·기안",
    "network_req": "로컬 완결",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "혼합",
    "deployment_env": "로컬 PC",
@@ -1254,7 +1254,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식"
   },
   {
@@ -1280,11 +1280,11 @@
    "task_category": "데이터·통계",
    "runtime_env": "AI 도구 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "해외 상용 API",
-   "stars": 394,
-   "stars_github": 394,
+   "stars": 393,
+   "stars_github": 393,
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
    ]
@@ -1308,7 +1308,7 @@
    "region": null,
    "task_category": "데이터·통계",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -1330,7 +1330,7 @@
    "region": "서울",
    "task_category": "시설·안전",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)",
    "case_url": "https://crowd.pubax.org"
   },
@@ -1353,7 +1353,7 @@
    "region": "부산",
    "task_category": "데이터·통계",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -1375,7 +1375,7 @@
    "region": "제주",
    "task_category": "시설·안전",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -1400,10 +1400,10 @@
    "region": "서울",
    "task_category": "데이터·통계",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
-   "stars": 85,
-   "stars_github": 85,
+   "stars": 86,
+   "stars_github": 86,
    "case_url": "https://service.datahub.kr/projects/public-data-lens/",
    "runtime_env": "MCP·CLI 설정",
    "model_dependency": "모델 중립(BYO)"
@@ -1431,7 +1431,7 @@
    "task_category": "기획·정책",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공직 개인",
@@ -1456,7 +1456,7 @@
    "task_category": "회계·정산",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공직 개인",
@@ -1481,7 +1481,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공직 개인",
@@ -1506,7 +1506,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "국가 제도 구조도 프로젝트(제도100)를 온톨로지 형태로 탐색할 수 있게 만든 뷰어가 공유됐다. 제도 간 관계를 구조화된 지식 체계로 살펴볼 수 있어 제도 데이터의 기계 가독성을 높이는 시도다.",
@@ -1527,7 +1527,7 @@
    "region": null,
    "task_category": "기획·정책",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -1552,7 +1552,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 5,
    "stars_github": 5,
@@ -1586,7 +1586,7 @@
    "runtime_env": "MCP·CLI 설정",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "해외 오픈웨이트(로컬)",
    "deployment_env": "행정망",
@@ -1621,7 +1621,7 @@
    "region": "서울",
    "task_category": "시설·안전",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars_github": 4,
    "stars": 4,
@@ -1652,7 +1652,7 @@
    "task_category": "문서·기안",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 1,
    "stars_github": 1,
@@ -1678,7 +1678,7 @@
    "task_category": "공통·범용",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식"
   },
   {
@@ -1701,7 +1701,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "model_dependency": "모델 중립(BYO)",
    "mcp_official": true,
@@ -1729,7 +1729,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 4,
    "stars_github": 4
@@ -1762,11 +1762,11 @@
    "runtime_env": "설치 필요",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
-   "stars": 3169,
+   "stars": 3249,
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/kordoc",
-   "stars_github": 3169,
+   "stars_github": 3249,
    "stars_gitlab": 26,
    "model_dependency": "모델 중립(BYO)"
   },
@@ -1794,7 +1794,7 @@
    "task_category": "감사·법무",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "mcp_official": true,
    "mcp_provider_agency": "과학기술혁신본부"
@@ -1817,7 +1817,7 @@
    "region": null,
    "task_category": "기획·정책",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "source": "kakao",
@@ -1842,7 +1842,7 @@
    "region": null,
    "task_category": "시설·안전",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "transition_stage": "기관 공식",
    "stars": 5,
@@ -1868,7 +1868,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "source": "kakao",
@@ -1890,7 +1890,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "tags": [
@@ -1917,7 +1917,7 @@
    "network_req": "폐쇄망 가능",
    "cost_req": "무료",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "deployment_env": "행정망"
   },
   {
@@ -1946,11 +1946,11 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
-   "stars": 147,
-   "stars_github": 147,
+   "stars": 148,
+   "stars_github": 148,
    "model_dependency": "해외 오픈웨이트(로컬)",
    "models_used": [
     "Ollama 로컬 모델(Spring AI)",
@@ -2006,12 +2006,12 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "모델 중립(BYO)",
    "mcp_official": false,
-   "stars": 66,
-   "stars_github": 66,
+   "stars": 68,
+   "stars_github": 68,
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/korean-patent-mcp",
    "stars_gitlab": 2
   },
@@ -2042,11 +2042,11 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
-   "stars": 402,
-   "stars_github": 402,
+   "stars": 404,
+   "stars_github": 404,
    "model_dependency": "모델 중립(BYO)"
   },
   {
@@ -2069,7 +2069,7 @@
    "region": "울산",
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "model_dependency": "없음(비LLM)"
   },
@@ -2096,7 +2096,7 @@
    "region": "전북",
    "task_category": "인사·복무",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 5,
    "stars_gitlab": 5,
@@ -2130,7 +2130,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -2157,7 +2157,7 @@
    "runtime_env": "서버 구축",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식"
   },
   {
@@ -2180,7 +2180,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "case_url": "https://gitlab.aigov.go.kr/kimjs1408/patent-summary-wizard",
    "license": "명시 없음",
    "license_source": "gitlab",
@@ -2210,7 +2210,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-08-11",
@@ -2236,7 +2236,7 @@
    "task_category": "공통·범용",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-08-11",
@@ -2259,7 +2259,7 @@
    "task_category": "계약·조달",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -2286,7 +2286,7 @@
    "task_category": "기획·정책",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 4,
    "stars_github": 4,
@@ -2318,7 +2318,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-08-11",
@@ -2346,7 +2346,7 @@
    "runtime_env": "AI 도구 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 4,
    "stars_github": 4,
@@ -2377,7 +2377,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-07-21",
@@ -2401,7 +2401,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "mcp_official": true,
    "mcp_provider_agency": "광진구"
@@ -2428,7 +2428,7 @@
    "task_category": "감사·법무",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "deployment_env": "행정망"
   },
@@ -2456,7 +2456,7 @@
    "task_category": "시설·안전",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -2484,7 +2484,7 @@
    "network_req": "로컬 완결",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "해외 오픈웨이트(로컬)",
    "deployment_env": "로컬 PC",
@@ -2520,7 +2520,7 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 0,
@@ -2552,7 +2552,7 @@
    "task_category": "시설·안전",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "funding_source": "개인 사비",
    "mcp_official": false,
@@ -2586,7 +2586,7 @@
    "region": null,
    "task_category": "시설·안전",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 0,
    "stars_github": 0,
@@ -2620,13 +2620,13 @@
    "network_req": "폐쇄망 가능",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "deployment_env": "행정망",
    "mcp_official": false,
-   "stars": 2946,
+   "stars": 2972,
    "case_url": "https://gitlab.aigov.go.kr/chrisryugj/korean-law-mcp",
-   "stars_github": 2946,
+   "stars_github": 2972,
    "stars_gitlab": 19,
    "model_dependency": "모델 중립(BYO)"
   },
@@ -2656,7 +2656,7 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 135,
@@ -2687,7 +2687,7 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 74,
@@ -2718,7 +2718,7 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "model_dependency": "모델 중립(BYO)",
    "mcp_official": false,
@@ -2749,7 +2749,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
    "stars": 13,
@@ -2781,7 +2781,7 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 9,
@@ -2812,7 +2812,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 2,
@@ -2842,7 +2842,7 @@
    "task_category": "계약·조달",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 5,
@@ -2874,7 +2874,7 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 5,
@@ -2904,7 +2904,7 @@
    "task_category": "계약·조달",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 5,
@@ -2934,7 +2934,7 @@
    "task_category": "계약·조달",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 3,
@@ -2965,11 +2965,11 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
-   "stars": 190,
-   "stars_github": 190,
+   "stars": 196,
+   "stars_github": 196,
    "model_dependency": "모델 중립(BYO)"
   },
   {
@@ -2996,7 +2996,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 128,
@@ -3027,11 +3027,11 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
-   "stars": 128,
-   "stars_github": 128,
+   "stars": 130,
+   "stars_github": 130,
    "model_dependency": "모델 중립(BYO)",
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/korean-dart-mcp",
    "stars_gitlab": 1
@@ -3059,7 +3059,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 58,
@@ -3090,8 +3090,8 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발",
+   "health_checked": "2026-12-07",
+   "maintenance": "정체",
    "model_dependency": "모델 중립(BYO)",
    "mcp_official": false,
    "stars": 26,
@@ -3120,7 +3120,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 12,
@@ -3150,7 +3150,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 4,
@@ -3180,8 +3180,8 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발",
+   "health_checked": "2026-12-07",
+   "maintenance": "정체",
    "mcp_official": false,
    "stars": 2,
    "stars_github": 2,
@@ -3211,7 +3211,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 381,
@@ -3241,7 +3241,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 15,
@@ -3271,7 +3271,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
    "stars": 18,
@@ -3301,7 +3301,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
    "stars": 2,
@@ -3331,11 +3331,11 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
-   "stars": 1,
-   "stars_github": 1,
+   "stars": 2,
+   "stars_github": 2,
    "model_dependency": "모델 중립(BYO)"
   },
   {
@@ -3363,11 +3363,11 @@
    "runtime_env": "설치 필요",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
-   "stars": 8569,
-   "stars_github": 8569,
+   "stars": 8637,
+   "stars_github": 8637,
    "model_dependency": "해외 상용 API",
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
@@ -3396,11 +3396,11 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
-   "stars": 80,
-   "stars_github": 80,
+   "stars": 81,
+   "stars_github": 81,
    "model_dependency": "모델 중립(BYO)",
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/archhub-mcp",
    "stars_gitlab": 2
@@ -3428,7 +3428,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
    "stars": 27,
@@ -3458,7 +3458,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 12,
@@ -3489,11 +3489,11 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
-   "stars": 95,
-   "stars_github": 95,
+   "stars": 96,
+   "stars_github": 96,
    "model_dependency": "모델 중립(BYO)"
   },
   {
@@ -3519,8 +3519,8 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "방치",
+   "health_checked": "2026-12-07",
+   "maintenance": "활발",
    "mcp_official": false,
    "stars": 41,
    "stars_github": 41,
@@ -3549,7 +3549,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 0,
@@ -3579,7 +3579,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 6,
@@ -3609,7 +3609,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 3,
@@ -3643,7 +3643,7 @@
    "runtime_env": "AI 도구 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "해외 상용 API",
    "stars": 320,
@@ -3677,7 +3677,7 @@
    "task_category": "시설·안전",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 46,
    "stars_github": 46,
@@ -3707,7 +3707,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 1,
@@ -3737,7 +3737,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 2,
@@ -3768,7 +3768,7 @@
    "task_category": "문서·기안",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 30,
@@ -3802,11 +3802,11 @@
    "task_category": "감사·법무",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
-   "stars": 15,
-   "stars_github": 15,
+   "stars": 16,
+   "stars_github": 16,
    "model_dependency": "모델 중립(BYO)"
   },
   {
@@ -3833,7 +3833,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
    "stars": 0,
@@ -3864,11 +3864,11 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
-   "stars": 3,
-   "stars_github": 3,
+   "stars": 4,
+   "stars_github": 4,
    "model_dependency": "모델 중립(BYO)"
   },
   {
@@ -3895,7 +3895,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 0,
@@ -3926,7 +3926,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "mcp_official": false,
    "stars": 0,
@@ -3956,7 +3956,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 0,
@@ -3987,7 +3987,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 0,
@@ -4018,7 +4018,7 @@
    "task_category": "감사·법무",
    "runtime_env": "MCP·CLI 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mcp_official": false,
    "stars": 4,
@@ -4046,7 +4046,7 @@
    "task_category": "인사·복무",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-07-21",
@@ -4073,7 +4073,7 @@
    "task_category": "기획·정책",
    "cost_req": "무료",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 15,
    "stars_github": 15,
@@ -4107,7 +4107,7 @@
    "network_req": "로컬 완결",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "해외 오픈웨이트(로컬)",
    "deployment_env": "로컬 PC",
@@ -4138,7 +4138,7 @@
    "task_category": "감사·법무",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "model_dependency": "없음(비LLM)"
   },
@@ -4163,7 +4163,7 @@
    "task_category": "회계·정산",
    "runtime_env": "브라우저만",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "model_dependency": "없음(비LLM)"
   },
@@ -4188,7 +4188,7 @@
    "task_category": "문서·기안",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -4211,7 +4211,7 @@
    "region": "경기",
    "task_category": "감사·법무",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식"
   },
   {
@@ -4234,7 +4234,7 @@
    "region": null,
    "task_category": "데이터·통계",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -4261,7 +4261,7 @@
    "task_category": "문서·기안",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "해외 상용 API",
    "stars": 84,
@@ -4290,7 +4290,7 @@
    "region": null,
    "task_category": "감사·법무",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -4318,7 +4318,7 @@
    "runtime_env": "MCP·CLI 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
    "stars": 43,
@@ -4348,7 +4348,7 @@
    "region": null,
    "task_category": "기획·정책",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식"
   },
   {
@@ -4373,7 +4373,7 @@
    "runtime_env": "브라우저만",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "기관 공식",
    "deployment_env": "행정망",
    "model_dependency": "없음(비LLM)"
@@ -4402,7 +4402,7 @@
    "task_category": "공통·범용",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -4425,7 +4425,7 @@
    "region": null,
    "task_category": "데이터·통계",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "범정부 탑재"
   },
   {
@@ -4448,7 +4448,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "공직 커뮤니티",
@@ -4476,11 +4476,11 @@
    "runtime_env": "AI 도구 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "해외 상용 API",
-   "stars": 333,
-   "stars_github": 333,
+   "stars": 338,
+   "stars_github": 338,
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
    ]
@@ -4508,7 +4508,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 10,
    "stars_gitlab": 10,
@@ -4546,7 +4546,7 @@
    "task_category": "감사·법무",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "deployment_env": "폐쇄망",
    "stars": 11,
@@ -4577,7 +4577,7 @@
    "task_category": "회계·정산",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "transition_stage": "기관 공식",
    "stars": 12,
@@ -4608,7 +4608,7 @@
    "task_category": "문서·기안",
    "runtime_env": "AI 도구 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 10,
    "stars_gitlab": 10,
@@ -4641,7 +4641,7 @@
    "task_category": "문서·기안",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "해외 오픈웨이트(로컬)",
    "deployment_env": "행정망",
@@ -4675,7 +4675,7 @@
    "task_category": "시설·안전",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 8,
    "stars_gitlab": 8,
@@ -4707,7 +4707,7 @@
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 6,
    "stars_gitlab": 6,
@@ -4738,7 +4738,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "transition_stage": "기관 공식",
    "stars": 5,
@@ -4769,7 +4769,7 @@
    "runtime_env": "브라우저만",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "deployment_env": "행정망",
    "stars": 5,
@@ -4803,7 +4803,7 @@
    "region": null,
    "task_category": "감사·법무",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "transition_stage": "기관 공식",
    "stars": 3,
@@ -4835,7 +4835,7 @@
    "runtime_env": "AI 도구 설정",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "transition_stage": "기관 공식",
    "model_dependency": "해외 상용 API",
@@ -4869,7 +4869,7 @@
    "region": null,
    "task_category": "민원",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 4,
    "stars_gitlab": 4,
@@ -4901,11 +4901,11 @@
    "task_category": "문서·기안",
    "runtime_env": "AI 도구 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "해외 상용 API",
-   "stars": 374,
-   "stars_github": 374,
+   "stars": 380,
+   "stars_github": 380,
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
    ]
@@ -4935,7 +4935,7 @@
    "task_category": "시설·안전",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "case_url": "https://hollobit.github.io/grid-siting-lab/#siting-3d",
    "model_dependency": "없음(비LLM)"
   },
@@ -4963,7 +4963,7 @@
    "task_category": "감사·법무",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "transition_stage": "기관 공식",
    "model_dependency": "혼합",
@@ -4999,7 +4999,7 @@
    "runtime_env": "AI 도구 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "해외 상용 API",
    "stars": 9,
@@ -5033,7 +5033,7 @@
    "task_category": "문서·기안",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "transition_stage": "기관 공식",
    "model_dependency": "해외 오픈웨이트(로컬)",
@@ -5067,7 +5067,7 @@
    "task_category": "감사·법무",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "국산 독자모델",
    "models_used": [
     "schift-ko-pii(자체 학습)"
@@ -5098,7 +5098,7 @@
    "task_category": "기획·정책",
    "runtime_env": "브라우저만",
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -5125,7 +5125,7 @@
    "task_category": "문서·기안",
    "runtime_env": "AI 도구 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mcp_official": false,
    "stars": 5,
@@ -5156,7 +5156,7 @@
    "task_category": "시설·안전",
    "runtime_env": "AI 도구 설정",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "transition_stage": "부서 공유",
    "model_dependency": "해외 상용 API",
    "models_used": [
@@ -5185,7 +5185,7 @@
    "runtime_env": "AI 도구 설정",
    "cost_req": "무료",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "해외 상용 API",
    "models_used": [
     "Gemini GEM"
@@ -5215,7 +5215,7 @@
    "task_category": "데이터·통계",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "deployment_env": "폐쇄망",
    "stars": 3,
@@ -5246,7 +5246,7 @@
    "task_category": "민원",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 4,
    "stars_gitlab": 4,
@@ -5279,13 +5279,13 @@
    "task_category": "공통·범용",
    "runtime_env": "설치 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
-   "stars": 2,
+   "stars": 4,
    "stars_gitlab": 5,
    "model_dependency": "없음(비LLM)",
    "mirror_url": "https://github.com/wookoon2024/TaskCalendar",
-   "stars_github": 2,
+   "stars_github": 4,
    "network_req": "로컬 완결"
   },
   {
@@ -5313,7 +5313,7 @@
    "runtime_env": "설치 필요",
    "cost_req": "API 키 필요",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars": 2,
    "stars_gitlab": 2
@@ -5342,7 +5342,7 @@
    "task_category": "데이터·통계",
    "runtime_env": "브라우저만",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "stars": 2,
    "stars_gitlab": 2,
@@ -5373,7 +5373,7 @@
    "runtime_env": "브라우저만",
    "network_req": "폐쇄망 가능",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "deployment_env": "폐쇄망",
    "stars": 3,
@@ -5406,7 +5406,7 @@
    "model_dependency": "해외 상용 API",
    "stars": 55,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "stars_github": 55,
    "models_used": [
@@ -5437,11 +5437,11 @@
    "license_source": "github",
    "license_checked": "2026-08-20",
    "mcp_official": false,
-   "stars": 36,
+   "stars": 37,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
-   "stars_github": 36,
+   "stars_github": 37,
    "model_dependency": "모델 중립(BYO)"
   },
   {
@@ -5466,7 +5466,7 @@
    "id": "baebbc7b8aa4c952",
    "transition_stage": "기관 공식",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "화성특례시 AI스마트전략실",
@@ -5496,7 +5496,7 @@
    "stars_gitlab": 6,
    "stars": 6,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -5525,7 +5525,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "없음(비LLM)"
   },
@@ -5555,7 +5555,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "해외 상용 API",
    "models_used": [
@@ -5589,7 +5589,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -5618,7 +5618,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "model_dependency": "없음(비LLM)"
   },
@@ -5647,7 +5647,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "region": "전남"
   },
@@ -5677,7 +5677,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -5709,7 +5709,7 @@
    "stars_gitlab": 3,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "없음(비LLM)"
   },
@@ -5739,10 +5739,10 @@
    "license_source": "github",
    "license_checked": "2026-08-22",
    "region": "서울",
-   "stars_github": 106,
-   "stars": 106,
+   "stars_github": 108,
+   "stars": 108,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "model_dependency": "모델 중립(BYO)",
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/korean-stats-mcp",
@@ -5772,10 +5772,10 @@
    "license": "명시 없음",
    "license_source": "github",
    "license_checked": "2026-08-22",
-   "stars_github": 265,
-   "stars": 265,
+   "stars_github": 268,
+   "stars": 268,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치",
    "model_dependency": "없음(비LLM)"
   },
@@ -5802,7 +5802,7 @@
    "runtime_env": "MCP·CLI 설정",
    "id": "6c44153f6db7d61c",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "모델 중립(BYO)"
   },
   {
@@ -5827,7 +5827,7 @@
    "runtime_env": "MCP·CLI 설정",
    "id": "e6b6f2b13b9ea1aa",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "transition_stage": "기관 공식",
@@ -5851,7 +5851,7 @@
    "date": "2026-08-21",
    "id": "fe06420a5b17251f",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "tags": [
@@ -5877,7 +5877,7 @@
    "link": "https://ggc-lexdiff.vercel.app/",
    "id": "2808aea47c52b21c",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "커뮤니티",
@@ -5901,7 +5901,7 @@
    "title": "TechPartners — 싱가포르 공공데이터로 만든 연구협력 파트너 탐색 사이트",
    "id": "1488ff8944c8de22",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -5926,7 +5926,7 @@
    "title": "schift-ko-pii-v6 — 한국어 개인정보 검출·마스킹 경량 모델",
    "id": "dcba0f654467bdc9",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "국산 독자모델",
    "models_used": [
     "schift-ko-pii-v6(자체 학습)",
@@ -5963,7 +5963,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -5995,7 +5995,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -6020,7 +6020,7 @@
    "task_category": "데이터·통계",
    "id": "d9d7249fcb949e9a",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-08-25",
@@ -6045,7 +6045,7 @@
    "org": "LX 한국국토정보공사(AI 챔피언 해커톤 결선)",
    "id": "0de42ad232a72d2c",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "mirror_url": "https://gitlab.aigov.go.kr/lx/dongdongs",
    "stars_gitlab": 3,
    "stars": 3,
@@ -6076,7 +6076,7 @@
    "org": "행정안전부(운영지원 NIA)",
    "id": "1e20470325db3ee6",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-08-25",
@@ -6103,11 +6103,11 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-08-25",
-   "stars_github": 2016,
-   "stars": 2016,
+   "stars_github": 2029,
+   "stars": 2029,
    "maintenance": "활발",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "model_dependency": "없음(비LLM)"
   },
   {
@@ -6139,7 +6139,7 @@
    "stars_github": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6164,7 +6164,7 @@
    "transition_stage": "개인 사용",
    "id": "4559d150e4eddb0a",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "AI 도구 설정",
@@ -6193,10 +6193,10 @@
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
    ],
-   "stars_github": 326,
-   "stars": 326,
+   "stars_github": 334,
+   "stars": 334,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6223,7 +6223,7 @@
    "transition_stage": "개인 사용",
    "id": "4ccc2c692aed50aa",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "license": "명시 없음",
    "license_source": "gitlab",
    "license_checked": "2026-09-18",
@@ -6254,7 +6254,7 @@
    "title": "IP-AX 글로벌 뉴스 아카이브 — 해외 IP·AI 뉴스 자동 수집·분기 AI 리포트",
    "id": "cd965d88ba23849c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "브라우저만",
@@ -6279,7 +6279,7 @@
    "title": "IP-AX Law Monitor — 입법 동향을 감시하고 검토의견 초안까지 쓰는 법령 에이전트",
    "id": "cc9ad59a95da1241",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "브라우저만",
@@ -6304,7 +6304,7 @@
    "title": "지식재산처 지원사업 한눈에 — 분야별 조망과 AI 매칭 상담",
    "id": "36b1148d2ee2caea",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "기초지자체",
@@ -6328,7 +6328,7 @@
    "id": "4f5ffee21b8bc19c",
    "model_dependency": "없음(비LLM)",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "커뮤니티",
@@ -6353,7 +6353,7 @@
    "runtime_env": "브라우저만",
    "id": "32eccfe07448d060",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "민간(참고)",
@@ -6377,7 +6377,7 @@
    "runtime_env": "브라우저만",
    "id": "a6cf409b9ccc336c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "AI 커뮤니티(개인 개발)",
@@ -6401,7 +6401,7 @@
    ],
    "id": "9e0778df3c0ad630",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "브라우저만",
@@ -6425,7 +6425,7 @@
    "task_category": "민원",
    "id": "11f22180ed7f62b8",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "title": "vibecode-checker — AI 생성 코드를 공공 보안 기준으로 점검하는 1차 보안 린터",
@@ -6456,7 +6456,7 @@
    "stars_github": 13,
    "stars": 13,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6489,7 +6489,7 @@
    "stars_github": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6519,10 +6519,10 @@
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
    ],
-   "stars_github": 145020,
-   "stars": 145020,
+   "stars_github": 160069,
+   "stars": 160069,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6552,10 +6552,10 @@
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
    ],
-   "stars_github": 39296,
-   "stars": 39296,
+   "stars_github": 39828,
+   "stars": 39828,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6582,10 +6582,10 @@
    "license_source": "github",
    "license_checked": "2026-08-28",
    "model_dependency": "없음(비LLM)",
-   "stars_github": 11387,
-   "stars": 11387,
+   "stars_github": 11437,
+   "stars": 11437,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6615,10 +6615,10 @@
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
    ],
-   "stars_github": 101435,
-   "stars": 101435,
+   "stars_github": 104508,
+   "stars": 104508,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6647,7 +6647,7 @@
    "stars_gitlab": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -6680,7 +6680,7 @@
    "stars_gitlab": 9,
    "stars": 9,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6711,7 +6711,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -6736,7 +6736,7 @@
    "summary": "늘봄학교 운영 사업의 2026년 본예산·추가경정예산 현황과 2027년 편성을 실시간 클라우드 동시 협업으로 작성하는 대시보드. 세부사업 추가·저장과 Excel(xlsx/xls)·한셀(cell)·인쇄/PDF 내보내기를 지원해 교육행정 예산 편성의 취합·병합 반복을 줄인다. 한셀 내보내기까지 갖춘 점이 교육행정 실무 환경(한컴 오피스)을 정확히 겨냥한다.",
    "id": "2863151971658b11",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "models_used": [
@@ -6770,7 +6770,7 @@
    "stars_github": 6,
    "stars": 6,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/ai-survey-insight",
    "stars_gitlab": 1
@@ -6803,7 +6803,7 @@
    "stars_github": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체",
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/attendance-checker",
    "stars_gitlab": 1
@@ -6837,10 +6837,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-08-30",
-   "stars_github": 51,
-   "stars": 51,
+   "stars_github": 52,
+   "stars": 52,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6848,7 +6848,7 @@
    "title": "Capptivo — 오픈소스 화면 녹화·자동 줌 도구(온디바이스 자막)",
    "model_dependency": "없음(비LLM)",
    "collected_at": "2026-08-29",
-   "stars_github": 1193,
+   "stars_github": 1198,
    "org_type": "해외(참고)",
    "case_class": "참고",
    "date": "2026-08-29",
@@ -6865,9 +6865,9 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-08-29",
-   "stars": 1193,
+   "stars": 1198,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -6889,7 +6889,7 @@
    "id": "d74a4f0d2a187720",
    "model_dependency": "미상",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "NCS 데이터를 온톨로지로 재구성(개념 53만·관계 323만)해 직무기술서 작성, 구조화 면접 질문 설계, 교육훈련 추천을 지원하는 원격 HTTP MCP 서버. ChatGPT 플러그인·Claude 커넥터로 연결하며 SQLite 경량화로 Vercel에 배포됐다. 규정 MCP 생성기·NCScope를 만든 개발자의 인사조직 분야 연작으로, 전처리에 1개월이 걸린 온톨로지 DB를 공개 테스트 중이다.",
@@ -6919,7 +6919,7 @@
    "stars_github": 13,
    "stars": 13,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/hrmcp",
    "stars_gitlab": 1
@@ -6946,7 +6946,7 @@
    "case_class": "커뮤니티",
    "id": "29a4620d8090789b",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "법제처가 실제 의견을 낸 조례 사안 16건을 정답지로 삼아, 사무용 PC급 환경에서 HyperCLOVA X SEED 1.5B·Kanana 2.1B·Mi:dm 2.0 Mini 2.3B(Q4 양자화)에게 상위법령 저촉 여부를 각 3회씩 판정시킨 실측. 세 모델 모두 정답지에 못 미쳤고 실패 양상이 제각각이며, 3회 응답 일치율이 최고 69%·최저 19%로 일관성이 핵심 병목으로 확인됐다. 내부망 무료 배치 후보 체급의 경량 모델을 법령 판단에 검증 계층 없이 쓸 수 없다는 결론으로, 정답지 구성과 측정 방법은 공개 예정이다.",
@@ -6997,7 +6997,7 @@
    "date": "2026-08-30",
    "id": "4ef5fe3f290f3df3",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "설치 필요",
@@ -7026,7 +7026,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7056,10 +7056,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-09-01",
-   "stars_github": 232,
-   "stars": 232,
+   "stars_github": 234,
+   "stars": 234,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7085,10 +7085,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-09-01",
-   "stars_github": 3585,
-   "stars": 3585,
+   "stars_github": 3595,
+   "stars": 3595,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "popularity": 3255
   },
@@ -7116,7 +7116,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7144,7 +7144,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7171,7 +7171,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7199,7 +7199,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7230,7 +7230,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7257,7 +7257,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7285,7 +7285,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7312,7 +7312,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7339,7 +7339,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7367,7 +7367,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7394,7 +7394,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7422,7 +7422,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7450,7 +7450,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7479,7 +7479,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7506,7 +7506,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7535,7 +7535,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7563,7 +7563,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7591,7 +7591,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7619,7 +7619,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7647,7 +7647,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7675,7 +7675,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7702,7 +7702,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7730,7 +7730,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7758,7 +7758,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7786,7 +7786,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7814,7 +7814,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7841,7 +7841,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7869,7 +7869,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7896,7 +7896,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7924,7 +7924,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -7951,7 +7951,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -7978,7 +7978,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8010,7 +8010,7 @@
    "stars_github": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8035,7 +8035,7 @@
    "source": "threads",
    "id": "c39ae1dfd84a207a",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-09-03",
@@ -8057,7 +8057,7 @@
    "org": "공직 현장(개인 개발)",
    "id": "fd81aa1b889ada2e",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-09-03",
@@ -8079,7 +8079,7 @@
    "org": "공직 커뮤니티",
    "id": "b6b0a466c74ec485",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-09-03",
@@ -8102,7 +8102,7 @@
    "org": "공직 현장(개인 개발)",
    "id": "636db1bb955d73ae",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-09-03",
@@ -8125,7 +8125,7 @@
    "org": "공직 현장(개인 개발)",
    "id": "73bb12bf461ceb4c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-09-04",
@@ -8147,7 +8147,7 @@
    "org": "공직 현장(개인 개발)",
    "id": "9ba78e3c1e469185",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "case_url": "https://public-private-innovation-dashboard.vercel.app/"
   },
   {
@@ -8174,7 +8174,7 @@
    "stars_gitlab": 4,
    "stars": 18,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "case_url": "https://daeung79.github.io/ReportAI/",
    "mirror_url": "https://github.com/DaeUng79/ReportAI",
@@ -8207,7 +8207,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8235,7 +8235,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8263,7 +8263,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mirror_url": "https://github.com/beaver21c/kihasa-indicator-new"
   },
@@ -8289,7 +8289,7 @@
    "runtime_env": "브라우저만",
    "id": "ef389de4efadc258",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "license": "명시 없음",
    "license_source": "gitlab",
    "license_checked": "2026-09-28",
@@ -8322,7 +8322,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8349,7 +8349,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8377,7 +8377,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8404,7 +8404,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -8432,7 +8432,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8462,7 +8462,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -8490,7 +8490,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8518,7 +8518,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8545,7 +8545,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8573,7 +8573,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8601,7 +8601,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -8629,7 +8629,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -8657,7 +8657,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8686,7 +8686,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8714,7 +8714,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8743,7 +8743,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -8770,7 +8770,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8797,7 +8797,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8825,7 +8825,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8852,7 +8852,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8880,7 +8880,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8908,7 +8908,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8935,7 +8935,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8963,7 +8963,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -8990,7 +8990,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9018,7 +9018,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9046,7 +9046,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9074,7 +9074,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9102,7 +9102,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9131,7 +9131,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9162,7 +9162,7 @@
    "stars_gitlab": 1,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9190,7 +9190,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9218,7 +9218,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9246,7 +9246,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9274,7 +9274,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9303,7 +9303,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9330,7 +9330,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9357,7 +9357,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9385,7 +9385,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9413,7 +9413,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9441,7 +9441,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9468,7 +9468,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9498,7 +9498,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9527,7 +9527,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9557,7 +9557,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9583,7 +9583,7 @@
    "summary": "한컴오피스 설치 없이 크롬 브라우저에서 HWP 문서를 열람하고 수정하는 확장 프로그램. 공공기관 문서를 받아 보는 시민과 학부모, macOS·리눅스 사용자처럼 한글 파일 앞에서 막히던 사람들을 겨냥했고 MIT 라이선스로 무료 배포된다. 웹스토어 평점 4.9에 330여 개 평가가 쌓여 한글 문서 접근성의 실수요를 보여준다.",
    "id": "2ebfec74844ad120",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "개인 개발",
@@ -9611,7 +9611,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9640,7 +9640,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9668,7 +9668,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9696,7 +9696,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9725,7 +9725,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9754,7 +9754,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9783,7 +9783,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9811,7 +9811,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9840,7 +9840,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -9867,7 +9867,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9894,7 +9894,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9921,7 +9921,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9949,7 +9949,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -9977,7 +9977,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10005,7 +10005,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10034,7 +10034,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10063,7 +10063,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10091,7 +10091,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10118,7 +10118,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10145,7 +10145,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10173,7 +10173,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10201,7 +10201,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10229,7 +10229,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10256,7 +10256,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10285,7 +10285,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10314,7 +10314,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10343,7 +10343,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10370,7 +10370,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10398,7 +10398,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "case_url": "https://altarry-prog.github.io/chaekiji/",
    "mirror_url": "https://gitlab.aigov.go.kr/altarry/chaekiji-1014"
@@ -10428,7 +10428,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10456,7 +10456,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10485,7 +10485,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10513,7 +10513,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10541,7 +10541,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10569,7 +10569,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10598,7 +10598,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10627,7 +10627,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10654,7 +10654,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10683,7 +10683,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10711,7 +10711,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -10736,7 +10736,7 @@
    "network_req": "인터넷 필수",
    "id": "8c461c4901e30775",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "network_req": "인터넷 필수",
@@ -10763,7 +10763,7 @@
    "license_source": "github-pages",
    "license_checked": "2026-09-09",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "브라우저만",
@@ -10787,7 +10787,7 @@
    "case_class": "참고",
    "id": "9e0d7d42f0a21b44",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "지방재정365 공개 API로 전국 243개 지자체의 세부사업 46만여 건을 매일 아침 8시에 받아 예산현액 대비 집행률과 일별 지출, 전년 동기 대비를 지자체·분야·세부사업 단위로 보여주는 비공식 페이지다. 집행률이 교부·발주 시기에 좌우되는 값이라는 이유로 순위표와 부진 표기를 의도적으로 배제하고, 기준이 다른 회계와 기금을 합치지 않는 설계 원칙을 공개했다.",
@@ -10811,7 +10811,7 @@
    "task_category": "회계·정산",
    "id": "017deb488964980d",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "models_used": [
@@ -10839,7 +10839,7 @@
    "task_category": "시설·안전",
    "id": "fcfac85b15998dee",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "적산 프로그램이 넘긴 학교시설 설계내역서 엑셀 여섯 시트를 브라우저에서 그대로 열고, 일위대가 호표와 단가를 고치면 내역서·집계표·원가계산서까지 다시 계산하는 도구다. 표준 일위대가(건축·기계설비·토목)를 넣은 단독 HTML 본이 따로 있어 외부 접속이 막힌 업무망에서도 파일 하나로 쓴다. 공사 내용을 문장으로 적으면 맞는 호표를 골라 주는 도우미는 올라마나 LM 스튜디오로 띄운 로컬 모델에만 묻고 바깥으로 나가는 통신이 없다.",
@@ -10869,8 +10869,8 @@
    "stars_github": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발"
+   "health_checked": "2026-12-07",
+   "maintenance": "정체"
   },
   {
    "summary": "담당 중인 시설사업의 설계도면을 생성형 AI로 3차원 모델로 바꿔 기업 입주 현황과 주차장 실제 동선, 인근 건물까지 재현한 실무 적용기다. 수작업으로 오래 걸리던 모델링을 짧은 시간에 대체해 부서 내부 검토 자료로 썼다. 도면을 다루는 공공 시설·토목 업무에서 2차원 산출물을 곧바로 3차원 검토로 넘기는 사용법을 보여 준다.",
@@ -10895,7 +10895,7 @@
    "title": "설계도면을 3차원으로 — 공공 시설사업 검토에 생성형 3D 모델링 적용",
    "id": "a3b9afb1d17d15a0",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "collected_at": "2026-09-11",
@@ -10924,7 +10924,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10954,7 +10954,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -10983,7 +10983,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11013,7 +11013,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11041,7 +11041,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11072,7 +11072,7 @@
    "stars_gitlab": 1,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11102,7 +11102,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11133,7 +11133,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11164,7 +11164,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11192,7 +11192,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11221,7 +11221,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11251,7 +11251,7 @@
    "stars_gitlab": 1,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11284,7 +11284,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11317,7 +11317,7 @@
    "stars_gitlab": 2,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11345,7 +11345,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11377,7 +11377,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11405,7 +11405,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11435,7 +11435,7 @@
    "stars_gitlab": 1,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11464,7 +11464,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11494,7 +11494,7 @@
    "stars_github": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "방치"
   },
   {
@@ -11519,7 +11519,7 @@
    "summary": "외부 상용 서비스에 기대지 않고 도가 직접 세운 생성형 AI 업무 시스템으로, 민감한 행정정보를 내부에서 처리하면서 보고서 작성과 업무편람 질의응답 등 서른 가지 남짓한 기능을 제공한다. 운영 석 달 만에 누적 이용 십만 건을 넘고 이용자가 삼천 명을 웃돌아 본청은 대부분 직원이 쓰는 단계에 이르렀다. 모바일 접근과 전용 앱을 더해 자리와 시간 제약을 줄였고, 천 명 넘게 교육을 마친 뒤 산하 공공기관까지 적용을 넓히는 중이다.",
    "id": "55f606c2835337ba",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "브라우저만",
@@ -11543,7 +11543,7 @@
    "title": "신재생 계통 지도 — 변전소 여유용량·사업성 분석·AI 투자 보고서(민간 참고)",
    "id": "c7cb2ef18a794314",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "source": "kakao",
@@ -11572,7 +11572,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11602,7 +11602,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11627,7 +11627,7 @@
    "org": "경기도의회(공직 개인 개발)",
    "id": "dd784289395c2afb",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "network_req": "로컬 완결",
@@ -11662,7 +11662,7 @@
    "stars_github": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11697,7 +11697,7 @@
    "stars_github": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11733,7 +11733,7 @@
    "stars_github": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11762,7 +11762,7 @@
    "transition_stage": "개인 사용",
    "id": "96added28c5e4ec7",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "커뮤니티",
@@ -11795,7 +11795,7 @@
    "stars_github": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11827,10 +11827,10 @@
    "license": "Other",
    "license_source": "github",
    "license_checked": "2026-09-15",
-   "stars_github": 67463,
-   "stars": 67463,
+   "stars_github": 68321,
+   "stars": 68321,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11860,7 +11860,7 @@
    "stars_github": 9,
    "stars": 9,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -11885,7 +11885,7 @@
    "link": "https://www.newsis.com/view/NISX20260904_0003776405",
    "id": "e57919fda43f59c0",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "tags": [
@@ -11916,7 +11916,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -11940,7 +11940,7 @@
    "runtime_env": "브라우저만",
    "id": "a1b13e28060a59fd",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "tags": [
@@ -11964,7 +11964,7 @@
    "region": "충남",
    "id": "a5cfce33ba2fe7ba",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "tags": [
@@ -11987,7 +11987,7 @@
    "runtime_env": "브라우저만",
    "id": "b1ef2ba8bb30f689",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "tags": [
@@ -12010,7 +12010,7 @@
    "runtime_env": "브라우저만",
    "id": "c7f23951a3543a28",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "서울 중구(개인 개발)",
@@ -12042,7 +12042,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12075,7 +12075,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12108,7 +12108,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12141,7 +12141,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12173,7 +12173,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12205,7 +12205,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12236,7 +12236,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12269,7 +12269,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12302,7 +12302,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12335,7 +12335,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12368,7 +12368,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12401,7 +12401,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12434,7 +12434,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12467,7 +12467,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12500,7 +12500,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12532,7 +12532,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12565,7 +12565,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12600,7 +12600,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12634,7 +12634,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12668,7 +12668,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12705,8 +12705,8 @@
    "stars_gitlab": 1,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발"
+   "health_checked": "2026-12-07",
+   "maintenance": "정체"
   },
   {
    "org": "국제방송교류재단(개인 개발)",
@@ -12736,7 +12736,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12769,7 +12769,7 @@
    "stars_gitlab": 2,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -12801,7 +12801,7 @@
    "stars_gitlab": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12833,7 +12833,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12864,7 +12864,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12895,7 +12895,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12929,7 +12929,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12960,7 +12960,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -12992,7 +12992,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13028,7 +13028,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13059,7 +13059,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13090,7 +13090,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13125,7 +13125,7 @@
    "stars_gitlab": 2,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -13158,7 +13158,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13193,7 +13193,7 @@
    "stars_gitlab": 6,
    "stars": 6,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13226,7 +13226,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13257,7 +13257,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13291,7 +13291,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13326,7 +13326,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -13359,7 +13359,7 @@
    "stars_github": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13387,7 +13387,7 @@
    "date": "2026-09-19",
    "id": "a64a56c7a88a4da0",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "collected_at": "2026-09-20",
@@ -13418,7 +13418,7 @@
    "stars_github": 15,
    "stars": 15,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13453,7 +13453,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -13486,7 +13486,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13516,10 +13516,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-09-21",
-   "stars_github": 2711,
-   "stars": 2711,
+   "stars_github": 2715,
+   "stars": 2715,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13553,7 +13553,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": false,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13585,7 +13585,7 @@
    "stars_github": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -13617,7 +13617,7 @@
    "case_class": "참고",
    "id": "8a47740d405286c4",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "title": "서울 자치구 조례 정합성 지도 — 본청과 25개 구 조례의 법률 인용을 현행 조문과 대조해 지도로",
@@ -13648,7 +13648,7 @@
    "org": "지방자치혁신연구원",
    "id": "133d7e9c594456be",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공직 개인",
@@ -13682,7 +13682,7 @@
    "stars_github": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -13715,7 +13715,7 @@
    "stars_github": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mirror_url": "https://gitlab.aigov.go.kr/gslee0819/law-orbit",
    "stars_gitlab": 5
@@ -13749,7 +13749,7 @@
    "stars_github": 25,
    "stars": 25,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -13777,7 +13777,7 @@
    "id": "de85358ecf364f0a",
    "case_url": "https://integrated-care-national-dashboard.xgfox54.chatgpt.site/welfare100",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "mirror_url": "https://gitlab.aigov.go.kr/memory365/integrated-care-dashboard",
    "license": "명시 없음",
    "license_source": "gitlab",
@@ -13810,7 +13810,7 @@
    "collected_at": "2026-09-23",
    "id": "e83a543b442722be",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "커뮤니티",
@@ -13838,10 +13838,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-09-24",
-   "stars_github": 3128,
-   "stars": 3128,
+   "stars_github": 3151,
+   "stars": 3151,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13869,7 +13869,7 @@
    "task_category": "시설·안전",
    "id": "939022c0f2b66a12",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공직 개인",
@@ -13900,7 +13900,7 @@
    "stars_github": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -13930,7 +13930,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -13956,7 +13956,7 @@
    ],
    "id": "113e9caee50e73cc",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-09-26",
@@ -13984,10 +13984,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-09-26",
-   "stars_github": 23,
-   "stars": 23,
+   "stars_github": 25,
+   "stars": 25,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14013,7 +14013,7 @@
    "org_type": "민간(참고)",
    "id": "1cabc8c7aa0e47ab",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "source": "kakao",
@@ -14037,7 +14037,7 @@
    "date": "2026-09-27",
    "id": "24d1c3a77cd2322f",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "models_used": [
@@ -14068,7 +14068,7 @@
    "stars_github": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -14098,7 +14098,7 @@
    "stars_gitlab": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14131,7 +14131,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14162,12 +14162,13 @@
    "license_source": "gitlab",
    "license_checked": "2026-09-28",
    "stars_gitlab": 1,
-   "stars": 1,
+   "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "case_url": "https://ax-rosy-seven.vercel.app/",
-   "mirror_url": "https://github.com/kimjs3176-prog/AgriSea-Audit-Ontology"
+   "mirror_url": "https://github.com/kimjs3176-prog/AgriSea-Audit-Ontology",
+   "stars_github": 0
   },
   {
    "network_req": "폐쇄망 가능",
@@ -14196,7 +14197,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14229,7 +14230,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14259,7 +14260,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14286,7 +14287,7 @@
    "case_class": "기관 공식",
    "id": "e90a4c090605bf28",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "강릉시 홍보 채널 개설에 맞춰 부서가 만든 픽셀 보드게임 시안으로, 주사위를 굴려 명소 스탬프와 축제 이벤트를 모으고 강릉 퀴즈를 풀며 최대 4명이 겨룬다. 저작권과 게임물 심의 부담으로 정식 배포는 보류됐으며 HTML 단일 파일로 내려받아 실행한다.",
@@ -14310,7 +14311,7 @@
    "case_class": "기관 공식",
    "id": "8d7130819201e068",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "title": "공직자 법인카드 식당 맛집 지도 — 정치자금·법인카드 식대 지출을 식당별로 모은 지도",
@@ -14334,7 +14335,7 @@
    "date": "2026-09-29",
    "id": "607426b96a1fcac7",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "collected_at": "2026-09-30",
@@ -14359,7 +14360,7 @@
    "date": "2026-09-30",
    "id": "a30371a307e1fe08",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "title": "경성부일필매지형명세도(1929) 중첩 지도 — 1929년 필지 단위 고지도를 오늘의 서울 지도에 겹쳐 보는 웹 지도",
@@ -14383,7 +14384,7 @@
    ],
    "id": "ba667d971c4606c1",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-10-01",
@@ -14406,7 +14407,7 @@
    "source": "kakao",
    "id": "deb5c815ab40823d",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://gitlab.aigov.go.kr/minhoon/phoenix",
@@ -14434,7 +14435,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14464,7 +14465,7 @@
    "stars_gitlab": 7,
    "stars": 7,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14495,7 +14496,7 @@
    "stars_gitlab": 12,
    "stars": 33,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "mirror_url": "https://github.com/haijun93/hwp-auto-docfit",
    "stars_github": 33
@@ -14522,7 +14523,7 @@
    "case_class": "개인 개발",
    "id": "014c4c76225d191b",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "어느 기관 소관인지 몰라도 시민이 필요한 일을 문장으로 물으면 연방정부 공식 사이트만을 근거로 간단한 답과 원문 링크를 돌려준다. 미국 연방조달청이 운영하고 대통령 행정명령으로 만든 디자인 조직이 설계했으며, 계정·광고 없이 무료로 쓰고 영어·프랑스어·스페인어를 지원한다. 2027년 2단계에서 대화 안에서 신청·등록·진행 조회까지 넓힐 계획이다.",
@@ -14546,7 +14547,7 @@
    "network_req": "인터넷 필수",
    "id": "dcaff2b0be06da36",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "커뮤니티",
@@ -14575,8 +14576,8 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발"
+   "health_checked": "2026-12-07",
+   "maintenance": "정체"
   },
   {
    "case_class": "개인 개발",
@@ -14599,7 +14600,7 @@
    "org": "공직 현장(개인 개발)",
    "id": "e47fbcb8c74b20f9",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공직 개인",
@@ -14628,8 +14629,8 @@
    "stars_github": 7,
    "stars": 7,
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발"
+   "health_checked": "2026-12-07",
+   "maintenance": "정체"
   },
   {
    "org_type": "기초지자체",
@@ -14654,7 +14655,7 @@
    "model_dependency": "모델 중립(BYO)",
    "id": "f3a52d723e115ae6",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "network_req": "로컬 완결",
@@ -14680,10 +14681,10 @@
    "license": "명시 없음",
    "license_source": "github",
    "license_checked": "2026-10-04",
-   "stars_github": 2,
-   "stars": 2,
+   "stars_github": 3,
+   "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "region": "경북",
    "mirror_url": "https://gitlab.aigov.go.kr/lsh5739/sangju-estimate-public",
@@ -14712,7 +14713,7 @@
    "link": "https://www.threads.com/@byossam/post/DeLp5I7AqRA",
    "id": "33d54dde6e9408b2",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "참고",
@@ -14738,10 +14739,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-10-08",
-   "stars_github": 26,
-   "stars": 26,
+   "stars_github": 27,
+   "stars": 27,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14772,10 +14773,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-10-09",
-   "stars_github": 13,
-   "stars": 13,
+   "stars_github": 14,
+   "stars": 14,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14802,10 +14803,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-10-09",
-   "stars_github": 102,
-   "stars": 102,
+   "stars_github": 103,
+   "stars": 103,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14835,7 +14836,7 @@
    "stars_gitlab": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14867,7 +14868,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14897,7 +14898,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14926,7 +14927,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14956,7 +14957,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -14986,7 +14987,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15019,7 +15020,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15049,7 +15050,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15079,7 +15080,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15109,7 +15110,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15138,7 +15139,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15168,7 +15169,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15197,7 +15198,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15220,7 +15221,7 @@
    "date": "2026-10-09",
    "id": "5f90a904962efa87",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "title": "딴짓하는 류주임 포트폴리오 — 공공 도메인 오픈소스 21개를 3D 마을로 둘러보는 소개 페이지",
@@ -15244,7 +15245,7 @@
    "region": "서울",
    "id": "dcd1547e5f7b4c96",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "병무청",
@@ -15273,7 +15274,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15307,7 +15308,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15337,7 +15338,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15362,7 +15363,7 @@
    "date": "2026-10-12",
    "id": "266b6ba96ddeb013",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "collected_at": "2026-10-13",
@@ -15391,7 +15392,7 @@
    "stars_github": 49,
    "stars": 49,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15430,7 +15431,7 @@
    "stars_github": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15454,7 +15455,7 @@
    "date": "2026-10-05",
    "id": "2d2f81f276fb15b2",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "의사당(민간 서비스)",
@@ -15477,7 +15478,7 @@
    "date": "2026-10-07",
    "id": "c3c52f45be65d625",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "리얼시그널(민간 개발)",
@@ -15500,7 +15501,7 @@
    "date": "2026-10-10",
    "id": "1f8ea7889dc5f4c7",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "로보코(ROBOCO)",
@@ -15523,7 +15524,7 @@
    "date": "2026-10-12",
    "id": "61371ceebe108e25",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "AI 리터러시 저자(개인)",
@@ -15546,7 +15547,7 @@
    "date": "2026-10-11",
    "id": "88863c4494592d4c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "rea 개발자(해외)",
@@ -15571,10 +15572,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-10-13",
-   "stars_github": 483273,
-   "stars": 483273,
+   "stars_github": 491378,
+   "stars": 491378,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15601,7 +15602,7 @@
    "date": "2026-09-20",
    "id": "f6683d8732c2c718",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -15627,7 +15628,7 @@
    "license_source": "github-pages",
    "license_checked": "2026-10-13",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "CL4R1T4S(해외)",
@@ -15652,10 +15653,10 @@
    "license": "AGPL-3.0",
    "license_source": "github",
    "license_checked": "2026-10-13",
-   "stars_github": 53882,
-   "stars": 53882,
+   "stars_github": 53995,
+   "stars": 53995,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15688,7 +15689,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15717,7 +15718,7 @@
    "stars_github": 221,
    "stars": 221,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15743,10 +15744,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-10-13",
-   "stars_github": 137,
-   "stars": 137,
+   "stars_github": 139,
+   "stars": 139,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15772,10 +15773,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-10-13",
-   "stars_github": 1679,
-   "stars": 1679,
+   "stars_github": 1689,
+   "stars": 1689,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15804,7 +15805,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -15829,7 +15830,7 @@
    "date": "2026-08-22",
    "id": "2b7922fe7f55d14f",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "제주 해녀 물때 지도(개인 개발)",
@@ -15853,7 +15854,7 @@
    "date": "2026-08-09",
    "id": "f870fa3eea02f3b5",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -15879,7 +15880,7 @@
    "license_source": "github-pages",
    "license_checked": "2026-10-13",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -15905,7 +15906,7 @@
    "license_source": "github-pages",
    "license_checked": "2026-10-13",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "founder-map(개인 개발)",
@@ -15928,7 +15929,7 @@
    "date": "2026-08-22",
    "id": "d28842d5f8d22f46",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "tofuwiki(개인)",
@@ -15951,7 +15952,7 @@
    "date": "2026-08-27",
    "id": "c5b61f9452a6dace",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "Conference Radar(개인)",
@@ -15974,7 +15975,7 @@
    "date": "2026-09-07",
    "id": "0ce058ca3e5f6b8e",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "아이잘한다(개인 운영)",
@@ -15998,7 +15999,7 @@
    "date": "2026-09-29",
    "id": "d336605f60d34a35",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "AI 리터러시 저자(개인)",
@@ -16021,7 +16022,7 @@
    "date": "2026-09-29",
    "id": "0aa015e33c5c458a",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "병법36계 지식그래프(개인)",
@@ -16047,7 +16048,7 @@
    "license_source": "github-pages",
    "license_checked": "2026-10-13",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -16076,7 +16077,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16100,7 +16101,7 @@
    "date": "2026-09-18",
    "id": "3f26354850c72f7e",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -16124,7 +16125,7 @@
    "date": "2026-09-24",
    "id": "0669018df25c133c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "개인 개발",
@@ -16148,7 +16149,7 @@
    "task_category": "데이터·통계",
    "id": "5727d0aa073a26c5",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "포항시 전산직 공무원들이 별도 개발 예산 없이 초과근무·출장 정산 자동화, 노트북 예약 관리, AI 질문 코칭, 온메일 주소록 관리, 초과근무 시간 알리미를 직접 만들어 쓰고, 개발 경험을 나누는 자발적 연구모임을 꾸렸다. 월 2회 특강·실습·공동 프로젝트를 이어 가며 보안을 고려한 포항형 생성형 AI 시스템 구축도 검토한다.",
@@ -16172,7 +16173,7 @@
    "model_dependency": "미상",
    "id": "889a6a09e68b20cd",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "공직자와 커뮤니티가 공유한 공공 AX 사례 557건을 AI·에이전트·보안 패턴 문헌과 겹쳐 읽고, 되풀이되는 구조를 업무 컴포넌트·제어 흐름·공통 서비스·운영·보안·상호작용·서비스 블록 부품 91종과 안티패턴 16종으로 정리한 웹북이다. 가상 기초자치단체를 따라가며 조립 절차와 서비스 유형별 템플릿, 사례 케이스북을 제공한다.",
@@ -16198,7 +16199,7 @@
    "license_source": "github-pages",
    "license_checked": "2026-10-15",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "브라우저만",
@@ -16221,7 +16222,7 @@
    "case_class": "참고",
    "id": "1a7253f56971ef14",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "폴리랭커(민간 개발)",
@@ -16245,7 +16246,7 @@
    "task_category": "기획·정책",
    "id": "972d8e29171b8304",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "경상남도가 여러 기관에 흩어진 복지정보를 모아 도민 맞춤형 서비스를 안내하는 AI 기반 통합복지플랫폼을 개통했다. 복지 개별사업 5,600여 종과 법령·매뉴얼을 학습한 AI 상담에 복지서비스 찾기·온라인 신청·주변 시설 찾기·위기상황 도움요청을 더했고, 5개월 시범운영으로 답변 정확도와 사투리 음성 인식을 개선했다.",
@@ -16270,7 +16271,7 @@
    "case_url": "https://www.yna.co.kr/view/AKR20261015102500052",
    "id": "58b7e67e212ad842",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "collected_at": "2026-10-16",
@@ -16303,7 +16304,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16334,7 +16335,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16358,7 +16359,7 @@
    "date": "2026-10-16",
    "id": "e3fd62cab55e2ef3",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://deepsea.roontams.app/",
@@ -16383,7 +16384,7 @@
    "model_dependency": "미상",
    "id": "ec86026537b966df",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://algoland-village.netlify.app/",
@@ -16409,7 +16410,7 @@
    "model_dependency": "미상",
    "id": "bd8dca54dbbdfc2c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://jusobanyeong-map.vercel.app/",
@@ -16434,7 +16435,7 @@
    "model_dependency": "없음(비LLM)",
    "id": "dc3547b8fcd3cd44",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "커뮤니티",
@@ -16464,10 +16465,10 @@
    "license": "Apache-2.0",
    "license_source": "github",
    "license_checked": "2026-10-17",
-   "stars_github": 29,
-   "stars": 29,
+   "stars_github": 30,
+   "stars": 30,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16494,7 +16495,7 @@
    "model_dependency": "없음(비LLM)",
    "id": "a5d67576fce94f77",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-10-18",
@@ -16519,7 +16520,7 @@
    "model_dependency": "없음(비LLM)",
    "id": "cb3550a3a4ae9c87",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "교통 당국과 시 정부가 공개한 도로·항만 카메라 22만여 대를 출처와 함께 모으고, 항공기(ADS-B)·선박(AIS) 위치, 사진으로 검증된 분쟁 사건, 발전소·공항·해저케이블 같은 기반시설을 3D 지구본 한 장에 겹쳐 보여 주는 해외 서비스다. 지도 데이터에 자연어로 묻는 AI 기능이 있으나 쓰는 모델은 밝히지 않았다. 공개 데이터를 한 화면 상황판으로 엮는 방식의 참고 사례다.",
@@ -16544,7 +16545,7 @@
    "org_type": "해외(참고)",
    "id": "4024556e05efa0f2",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "2023년부터 2026년까지 국내 대형 산불 14건을 골라, 정지궤도 천리안 위성의 10분 간격 탐지와 극궤도 위성 열점, 재분석 바람·습도, 산림청 기록과 보도를 한 시간축에 맞춰 불의 선두가 언제 어디로 얼마나 빨리 번졌는지 재생해 보여 준다. 확산 방향이 바람과 맞았는지, 열점이 닿은 읍면동의 고령 인구가 얼마인지도 함께 보여 주되, 실제 피해·대피 규모가 아님을 밝히고 있다.",
@@ -16569,7 +16570,7 @@
    "org_type": "민간(참고)",
    "id": "00a76ce677e60556",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "코딩을 모르는 치과의사가 다듬은 프롬프트 한 번을 코딩 에이전트에 넣어 사람 개입 없이 약 1시간 45분 만에 만든 원내 업무 웹 서비스다. 공지·인수인계, 재고와 발주서, 근무표·연차, 공문·회의록, 장비 점검 기록을 다루고 원내 매뉴얼을 근거로 답한다. 환자 정보 칸을 아예 두지 않고 AI로 보내기 전 주민번호·전화번호를 가리며, 쓴 프롬프트와 제작 과정을 모두 공개해 작은 기관이 내부 행정 도구를 직접 만드는 참고가 된다.",
@@ -16602,7 +16603,7 @@
    "stars_github": 35,
    "stars": 35,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16631,10 +16632,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-10-18",
-   "stars_github": 16595,
-   "stars": 16595,
+   "stars_github": 16817,
+   "stars": 16817,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16667,7 +16668,7 @@
    "stars_github": 62,
    "stars": 62,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "license": "Other",
    "license_source": "github",
@@ -16696,7 +16697,7 @@
    "case_url": "https://amnotyoung.github.io/github-onboarding/index.html",
    "id": "88b1fcdaf4e7a6dc",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "license": "명시 없음",
    "license_source": "github-pages",
    "license_checked": "2026-10-20"
@@ -16726,11 +16727,11 @@
    "org": "공직 커뮤니티",
    "case_url": "https://gongnyang.github.io/awesome-ai-motion/",
    "id": "3241bc9ff9f0fa16",
-   "stars_github": 392,
-   "stars": 392,
+   "stars_github": 404,
+   "stars": 404,
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발",
+   "health_checked": "2026-12-07",
+   "maintenance": "정체",
    "license": "Other",
    "license_source": "github",
    "license_checked": "2026-10-20"
@@ -16758,10 +16759,10 @@
    "org": "공직 커뮤니티",
    "case_url": "https://scrolline-v2-hub.vercel.app/",
    "id": "3c88a43775f80a67",
-   "stars_github": 114,
-   "stars": 114,
+   "stars_github": 125,
+   "stars": 125,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발",
    "license": "MIT",
    "license_source": "github",
@@ -16790,7 +16791,7 @@
    "case_url": "https://yanerdstation.kr/",
    "id": "6e6b420ced413c95",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-10-16",
@@ -16820,7 +16821,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16850,7 +16851,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16882,7 +16883,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -16912,11 +16913,11 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-10-20",
-   "stars_github": 382,
-   "stars": 382,
+   "stars_github": 394,
+   "stars": 394,
    "link_ok": true,
-   "health_checked": "2026-11-30",
-   "maintenance": "활발"
+   "health_checked": "2026-12-07",
+   "maintenance": "정체"
   },
   {
    "link": "https://atlas.app.yebni.cc/",
@@ -16940,7 +16941,7 @@
    ],
    "id": "9c0ea96f760469e0",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "source": "kakao",
@@ -16964,7 +16965,7 @@
    "org": "공직 현장(개인 개발)",
    "id": "c7af06d4ecc6fb4f",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "source": "kakao",
@@ -16994,7 +16995,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17025,10 +17026,10 @@
    "license": "Apache-2.0",
    "license_source": "github",
    "license_checked": "2026-10-21",
-   "stars_github": 957,
-   "stars": 957,
+   "stars_github": 1002,
+   "stars": 1002,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17057,7 +17058,7 @@
    "license_source": "github-pages",
    "license_checked": "2026-10-22",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-10-17",
@@ -17087,7 +17088,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17118,7 +17119,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17149,7 +17150,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17179,7 +17180,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17209,7 +17210,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17239,7 +17240,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17269,7 +17270,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17299,7 +17300,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17329,7 +17330,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17363,7 +17364,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17393,7 +17394,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17423,7 +17424,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17453,7 +17454,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17486,7 +17487,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17518,7 +17519,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17553,7 +17554,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17583,7 +17584,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17615,7 +17616,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17649,7 +17650,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17680,7 +17681,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17709,7 +17710,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17738,7 +17739,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17768,7 +17769,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17801,7 +17802,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17835,7 +17836,7 @@
    "stars_gitlab": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -17860,7 +17861,7 @@
    "network_req": "인터넷 필수",
    "id": "cea1df717b6d57f2",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "case_url": "https://gitlab.aigov.go.kr/publicpeasant/public-gitlab-discover",
    "license": "명시 없음",
    "license_source": "gitlab",
@@ -17891,7 +17892,7 @@
    "task_category": "데이터·통계",
    "id": "eaf3071da29965e9",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "브라우저만",
@@ -17919,7 +17920,7 @@
    ],
    "id": "31d885ce7241ceae",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "tags": [
@@ -17944,7 +17945,7 @@
    "date": "2026-10-25",
    "id": "81a87483a0a544cc",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -17969,7 +17970,7 @@
    "date": "2026-10-26",
    "id": "9dd8005f0663ddf2",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18002,7 +18003,7 @@
    "stars_github": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18034,7 +18035,7 @@
    "stars_gitlab": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18062,7 +18063,7 @@
    "task_category": "공통·범용",
    "id": "94b5f173ebc5880e",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "설치 필요",
@@ -18093,7 +18094,7 @@
    "stars_github": 17,
    "stars": 17,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18123,7 +18124,7 @@
    "stars_github": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18146,7 +18147,7 @@
    "link": "https://spot.roboco.io/",
    "id": "40018d46befd2fc7",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18172,10 +18173,10 @@
    "license": "Apache-2.0",
    "license_source": "github",
    "license_checked": "2026-11-01",
-   "stars_github": 6,
-   "stars": 6,
+   "stars_github": 7,
+   "stars": 7,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18204,7 +18205,7 @@
    "stars_github": 10,
    "stars": 10,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18231,10 +18232,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-11-01",
-   "stars_github": 319,
-   "stars": 319,
+   "stars_github": 321,
+   "stars": 321,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18257,7 +18258,7 @@
    "link": "https://jotso.net/",
    "id": "265623a14349eca5",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18279,7 +18280,7 @@
    "link": "https://waitduck.com/",
    "id": "07f6eaa6c37e6aa9",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18300,7 +18301,7 @@
    "link": "https://sansa-online-temple.vercel.app",
    "id": "0c321cefed2dcd57",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18321,7 +18322,7 @@
    "link": "https://inpeace.eric-6a5.workers.dev",
    "id": "1ce5938c6e0b7f75",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18342,7 +18343,7 @@
    "link": "https://saebyeok-church.pages.dev/",
    "id": "c152dfe0be805d2c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18363,7 +18364,7 @@
    "link": "https://online-tangwang.vercel.app",
    "id": "0983eb0e0ed31c05",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18385,7 +18386,7 @@
    "link": "https://saunagoyo.com/",
    "id": "9d2c722732fd13c1",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18406,7 +18407,7 @@
    "link": "https://yoga.meditation-kr.workers.dev",
    "id": "526d16c6daad640c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18427,7 +18428,7 @@
    "link": "https://soom.khclabs.com/halloween",
    "id": "c42dd9073b8fcbe4",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18448,7 +18449,7 @@
    "link": "https://hangang-night.onrender.com/",
    "id": "0d4aced0cbd1ed50",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18469,7 +18470,7 @@
    "link": "https://online-retreat.onlycjyj77.workers.dev/",
    "id": "f2754e68055096cd",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18490,7 +18491,7 @@
    "link": "https://swimpick.co.kr/mulmeong",
    "id": "ef674b5f7644b2ea",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18512,7 +18513,7 @@
    "link": "https://minwon-survival.xgfox54.workers.dev/",
    "id": "7b7cf8e12be3ed29",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18534,7 +18535,7 @@
    "link": "https://bulmung.bulmung.workers.dev/",
    "id": "4e491441c1b21cf3",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18556,7 +18557,7 @@
    "link": "https://opencrab.sh/library",
    "id": "5e3e89d557d85cff",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18577,7 +18578,7 @@
    "link": "https://metamoa.com",
    "id": "69c2c646bc69528b",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18599,7 +18600,7 @@
    "link": "https://kimbap-undonghoe.seadr22.workers.dev/",
    "id": "02010bd90bd1121c",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "model_dependency": "없음(비LLM)",
@@ -18620,7 +18621,7 @@
    "link": "https://gogofish.netlify.app/",
    "id": "e8bd2bdebe69c149",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "date": "2026-10-26",
@@ -18650,7 +18651,7 @@
    "stars_gitlab": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18684,7 +18685,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18714,7 +18715,7 @@
    "stars_gitlab": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18745,7 +18746,7 @@
    "stars_gitlab": 2,
    "stars": 2,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18779,7 +18780,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18810,7 +18811,7 @@
    "stars_gitlab": 1,
    "stars": 1,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18833,7 +18834,7 @@
    "model_dependency": "없음(비LLM)",
    "id": "f0ce4971839455c2",
    "link_ok": false,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_url": "https://github.com/irize87/immediatelylaw",
@@ -18866,7 +18867,7 @@
    "stars_gitlab": 1,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18897,7 +18898,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18919,7 +18920,7 @@
    "org_type": "민간(참고)",
    "id": "c4ace9b214cb7e93",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://tour.soundbunker.earth/v2/",
@@ -18943,7 +18944,7 @@
    "task_category": "공통·범용",
    "id": "1351e802411f02bc",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://bumpinto.world/",
@@ -18973,7 +18974,7 @@
    "stars_github": 13,
    "stars": 13,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -18996,7 +18997,7 @@
    "task_category": "공통·범용",
    "id": "5a4582317f1e4566",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "task_category": "기획·정책",
@@ -19025,7 +19026,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19049,7 +19050,7 @@
    "region": "경북",
    "id": "ae55a8cbe3ba525d",
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "case_url": "https://github.com/lsh573928-rgb/suui-gyeyak-hando",
    "license": "Other",
    "license_source": "github",
@@ -19081,10 +19082,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-11-06",
-   "stars_github": 40,
-   "stars": 40,
+   "stars_github": 41,
+   "stars": 41,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19110,7 +19111,7 @@
    "org": "전남광주통합특별시 종합건설본부",
    "id": "3365ad1c388fbfb5",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "task_category": "기획·정책",
@@ -19137,7 +19138,7 @@
    "license_source": "github-pages",
    "license_checked": "2026-11-06",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "task_category": "기획·정책",
@@ -19161,7 +19162,7 @@
    "org": "부산광역시 동구",
    "id": "1f75b5f6ee493094",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "task_category": "공통·범용",
@@ -19182,7 +19183,7 @@
    "org": "민간 개발자(제작자 미확인)",
    "id": "ca7d56107e909a73",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "기관 공식",
@@ -19207,7 +19208,7 @@
    "region": "세종",
    "id": "eb5ee7387c2f1e64",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "건물 구조가 원형이라 길을 찾기 어렵다는 민원이 잦자 캠퍼스 시설 관리 실무자가 직접 만든 3D 안내 페이지다. 층별 평면과 호실, 승강기 경로를 보여 주는 실내 길찾기를 1차 목표로, 공사·보수 구간을 모델 위에 표시해 담당자마다 따로 알리던 공사 정보를 한곳에 모으려 한다. 관리자용으로 호실·조경·시설물을 객체 단위로 관리하는 기능도 만들고 있다.",
@@ -19231,7 +19232,7 @@
    "org_type": "공직 개인",
    "id": "493d2358489b5db0",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "runtime_env": "브라우저만",
@@ -19253,7 +19254,7 @@
    "org": "개인 제작자(소속 미확인)",
    "id": "2367fcd2149d5ef7",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "기관마다 게시판과 파일 형식이 제각각인 업무추진비 공개 자료를 모아 결제 장소를 실제 식당 위치와 맞춘 웹 지도다. 202개 기관의 2019년 이후 결제 기록 약 18만 건과 장소 2만여 곳을 지역·기관·연도·직위별로 검색하고, 여러 기관이 여러 해 찾은 곳을 테마로 골라 볼 수 있다. 분기 또는 반기마다 새 공개분을 반영하는 시험 공개판이다.",
@@ -19281,7 +19282,7 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-09",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "임상도와 행정 경계를 겹쳐 소나무·잣나무·곰솔 분포 면적을 구하고, 청도군 QR 방제 기록을 나무 단위로 합쳐 아직 방제되지 않은 나무를 우선순위별로 뽑는다. 가까운 대상목을 작업지점으로 묶어 등급·이행기한·방제방법을 담은 방제명령 대장과 한글(hwpx) 명령서를 만들고, 경주시·청도군 분포를 지도에서 확인할 수 있다.",
@@ -19308,7 +19309,7 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-09",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "사업계획서에서 기능목록과 AI 과업 초안을 뽑는 일은 Claude·ChatGPT가 하고, FP 개발비·AI 커스터마이징비·클라우드비 계산과 규칙 검토·엑셀 산출은 서버가 맡는 원격 MCP다. 금액을 LLM이 직접 계산하지 않아 같은 입력과 기준 버전이면 같은 결과가 나온다. 공식 대가산정을 대신하지 않는 예산 기획용 추정 초안이다.",
@@ -19336,7 +19337,7 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-09",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "회원마다 Claude Code·Codex와 스킬·MCP가 갖춰진 개발환경, 원격 접속, 정적 페이지·서버 앱 공개, 전용 PostgreSQL, HWP 포함 문서 변환, 자동화, 파일 공유를 서버 한 대에 설치하는 셀프호스팅 인프라다. 서비스 이름과 도메인은 설치할 때 정하며 MIT 라이선스 베타로 공개됐다.",
@@ -19367,7 +19368,7 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-09",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "기관 공식",
@@ -19391,7 +19392,7 @@
    ],
    "id": "e2de86c1a4b36a0f",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "title": "페달의 달인 — 서울경찰청 착한운전 캠페인을 알리는 현장 교통안전 교육용 체험 게임",
@@ -19415,7 +19416,7 @@
    "id": "26674b8e3aa8edbf",
    "model_dependency": "없음(비LLM)",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "title": "코레일 영수증 정리 — 여러 장의 기차표 영수증 PDF를 올리면 환불된 표를 빼고 날짜·시간순으로 묶어 주는 정산 도구",
@@ -19438,7 +19439,7 @@
    "id": "b770faa82c2fee98",
    "model_dependency": "없음(비LLM)",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -19471,7 +19472,7 @@
    "stars_github": 27,
    "stars": 27,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19507,7 +19508,7 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-11",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://github.com/sodam-ai/SoDam-Herdr-Session-Keeper",
@@ -19540,7 +19541,7 @@
    "stars_github": 6,
    "stars": 6,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19574,7 +19575,7 @@
    "stars_github": 10,
    "stars": 10,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19604,10 +19605,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-11-13",
-   "stars_github": 83,
-   "stars": 83,
+   "stars_github": 87,
+   "stars": 87,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -19630,7 +19631,7 @@
    "date": "2026-11-13",
    "id": "264023a1635ac774",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공직 개인",
@@ -19657,10 +19658,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-11-22",
-   "stars_github": 89,
-   "stars": 89,
+   "stars_github": 93,
+   "stars": 93,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19691,7 +19692,7 @@
    "stars_github": 3,
    "stars": 3,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19721,7 +19722,7 @@
    "stars_github": 5,
    "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19751,7 +19752,7 @@
    "stars_github": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19775,7 +19776,7 @@
    "collected_at": "2026-11-22",
    "id": "0276d0b677fdcd44",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공직 개인",
@@ -19819,7 +19820,7 @@
    "id": "dfa5885b8d62ba5e",
    "mirror_url": "https://11st.solodev.co.kr/sites/1",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "중앙행정기관",
@@ -19844,7 +19845,7 @@
    "id": "c05a4d4021071174",
    "mirror_url": "https://11st.solodev.co.kr/sites/4",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "광역지자체",
@@ -19868,7 +19869,7 @@
    "id": "7a7be8056a74e19f",
    "mirror_url": "https://11st.solodev.co.kr/sites/5",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공공기관",
@@ -19891,7 +19892,7 @@
    "collected_at": "2026-11-22",
    "id": "e9eb0b205bad8a8d",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공공기관",
@@ -19914,7 +19915,7 @@
    "id": "613cec9c37fce726",
    "mirror_url": "https://11st.solodev.co.kr/sites/9",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "기초지자체",
@@ -19946,7 +19947,7 @@
    "stars_github": 0,
    "stars": 0,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -19971,7 +19972,7 @@
    "id": "b8db2a4d184bdfac",
    "mirror_url": "https://11st.solodev.co.kr/sites/12",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공공기관",
@@ -19995,7 +19996,7 @@
    "id": "78b3ebe5da279fd3",
    "mirror_url": "https://11st.solodev.co.kr/sites/13",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공공기관",
@@ -20019,7 +20020,7 @@
    "collected_at": "2026-11-22",
    "id": "4aa809b2807b6117",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "공공기관",
@@ -20043,7 +20044,7 @@
    "id": "44ba7455a7cf34f0",
    "mirror_url": "https://11st.solodev.co.kr/sites/16",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "참고",
@@ -20070,10 +20071,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-11-22",
-   "stars_github": 6845,
-   "stars": 6845,
+   "stars_github": 6940,
+   "stars": 6940,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -20096,7 +20097,7 @@
    "date": "2026-11-16",
    "id": "389dc91337134255",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "참고",
@@ -20119,7 +20120,7 @@
    "date": "2026-10-24",
    "id": "0abb12bfef010f42",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "case_class": "참고",
@@ -20154,7 +20155,7 @@
    "stars_github": 4,
    "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -20179,7 +20180,7 @@
    "date": "2026-11-03",
    "id": "316b53b8bc6c21fb",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "서울 25개 구의회 홈페이지의 의안정보·회의록·영상과 선관위·행안부·지방재정365 공개 자료를 모아 9·10대 구의원의 조례 발의와 처리 결과, 구정질문, 5분 자유발언을 같은 기준으로 정리하고 모든 기록에 원문 링크를 붙였다. 약 110만 건의 의안·발언을 의원·주제·동 이름으로 찾을 수 있고, 공개 제목이 없는 발언은 첫머리를 Claude로 요약해 AI 요약으로 표시한다. 건수만 보여 주고 순위나 합산 점수는 매기지 않는다.",
@@ -20209,7 +20210,7 @@
    "case_class": "참고",
    "id": "12682640496a9756",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "link": "https://www.ebsai.co.kr/",
@@ -20241,7 +20242,7 @@
    "summary": "EBS가 2018년부터 운영하던 소프트웨어 교육 플랫폼을 AI 교육 중심으로 개편해 정식 개설했다. 실습 환경에 해외 상용 모델과 국산 모델 5종을 연동해 하루 일정량까지 무료로 써 보게 하고, 유아부터 시니어까지 6개 대상군별 단계형 강좌와 AI 역량 진단, 학습 자료를 찾아 답하는 챗봇을 함께 제공한다. 과기정통부 예산으로 구축했다.",
    "id": "e05c017b44b33a26",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "org_type": "커뮤니티",
@@ -20269,10 +20270,10 @@
    "license": "Apache-2.0",
    "license_source": "github",
    "license_checked": "2026-11-27",
-   "stars_github": 154,
-   "stars": 154,
+   "stars_github": 173,
+   "stars": 173,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "정체"
   },
   {
@@ -20302,10 +20303,10 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-11-27",
-   "stars_github": 2,
-   "stars": 2,
+   "stars_github": 4,
+   "stars": 4,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -20334,7 +20335,7 @@
    "summary": "법제처가 국가법령정보 공동활용 누리집에서 공개한 공식 원격 MCP 서버로, 커넥터 주소 하나로 별도 로그인·인증키 없이 연결한다. 상황 설명으로 관련 조문 찾기, 조문을 항·호·목까지 원문과 출처 링크로 가져오기, 별표·서식과 벌칙·과태료 조회, 기준일 시행 조문, 신구법 비교, 조례 위임·정비 점검, AI 답변의 인용 조문 검증 등 읽기 전용 도구 24개를 제공한다. 오픈톡에서는 시험 사용 후 토큰 소모와 없는 법령 질의 처리에 대한 개선 의견도 나왔다.",
    "id": "bb062289686909f2",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "summary": "한글·워드·엑셀·PDF 문서를 폴더째 넣으면 ChatGPT·Claude에 넘기기 좋은 Markdown·JSON으로 한꺼번에 바꾸고, hwp·hwpx·docx·PDF 형식 변환, 스캔 글자 인식, 개인정보 가리기, 공문서 표기 검수, AI 초안의 기안문 서식 한글 파일 만들기까지 한다. 인터넷 없이 PC 안에서만 동작해 폐쇄망에서도 쓴다. 공공기관 프로젝트 중 만든 무료 도구로 국회사무처·한국도로공사 등에서 쓰인다고 공개됐다.",
@@ -20361,7 +20362,7 @@
    "model_dependency": "없음(비LLM)",
    "id": "31e90bcf2b044132",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "collected_at": "2026-11-29",
@@ -20385,7 +20386,7 @@
    "task_category": "데이터·통계",
    "id": "fc700f6d2e28ee86",
    "link_ok": true,
-   "health_checked": "2026-11-30"
+   "health_checked": "2026-12-07"
   },
   {
    "collected_at": "2026-11-29",
@@ -20414,10 +20415,10 @@
    "license": "Apache-2.0",
    "license_source": "github",
    "license_checked": "2026-11-29",
-   "stars_github": 4,
-   "stars": 4,
+   "stars_github": 5,
+   "stars": 5,
    "link_ok": true,
-   "health_checked": "2026-11-30",
+   "health_checked": "2026-12-07",
    "maintenance": "활발"
   },
   {
@@ -20443,7 +20444,12 @@
    "id": "4a566887db22c864",
    "license": "Apache-2.0",
    "license_source": "github",
-   "license_checked": "2026-11-30"
+   "license_checked": "2026-11-30",
+   "stars_github": 1,
+   "stars": 1,
+   "link_ok": true,
+   "health_checked": "2026-12-07",
+   "maintenance": "활발"
   },
   {
    "org_type": "커뮤니티",
@@ -20469,7 +20475,12 @@
    "id": "f87f9c3ac7d43222",
    "license": "Apache-2.0",
    "license_source": "github",
-   "license_checked": "2026-11-30"
+   "license_checked": "2026-11-30",
+   "stars_github": 1,
+   "stars": 1,
+   "link_ok": true,
+   "health_checked": "2026-12-07",
+   "maintenance": "활발"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -20496,7 +20507,12 @@
    "id": "ba2f9208ab4182a8",
    "license": "Other",
    "license_source": "github",
-   "license_checked": "2026-12-02"
+   "license_checked": "2026-12-02",
+   "stars_github": 7,
+   "stars": 7,
+   "link_ok": true,
+   "health_checked": "2026-12-07",
+   "maintenance": "활발"
   },
   {
    "network_req": "로컬 완결",
@@ -20526,7 +20542,12 @@
    "id": "6323836b01331528",
    "license": "Apache-2.0",
    "license_source": "github",
-   "license_checked": "2026-12-03"
+   "license_checked": "2026-12-03",
+   "stars_github": 7,
+   "stars": 7,
+   "link_ok": true,
+   "health_checked": "2026-12-07",
+   "maintenance": "활발"
   },
   {
    "tags": [
@@ -20550,7 +20571,9 @@
    "collected_at": "2026-12-03",
    "runtime_env": "브라우저만",
    "link": "https://www.threads.com/@orenge_doob/post/DgcQHXHEr5_",
-   "id": "c24edf63e6398894"
+   "id": "c24edf63e6398894",
+   "link_ok": true,
+   "health_checked": "2026-12-07"
   },
   {
    "collected_at": "2026-12-03",
@@ -20577,7 +20600,9 @@
    "case_class": "개인 개발",
    "summary": "지자체 반도체 담당 부서의 실무자가 ChatGPT 에이전트에게 경기도·성남시 관련 반도체·양자기술 기사를 매일 조사시켜, 중요도 순 최대 10건을 아침마다 팀원과 간부에게 메일로 보내고 시·군별 지도 사이트도 함께 갱신하게 했다. 직전 발송 이후 새 기사를 우선하고 중복 보도는 하나로 묶으며, 중요도가 추정이라는 점과 수집의 한계를 사이트에 적었다.",
    "region": "경기",
-   "id": "820698397e163f6b"
+   "id": "820698397e163f6b",
+   "link_ok": true,
+   "health_checked": "2026-12-07"
   },
   {
    "tags": [
@@ -20606,7 +20631,12 @@
    "id": "b70535db70debbab",
    "license": "명시 없음",
    "license_source": "github",
-   "license_checked": "2026-12-05"
+   "license_checked": "2026-12-05",
+   "stars_github": 2,
+   "stars": 2,
+   "link_ok": true,
+   "health_checked": "2026-12-07",
+   "maintenance": "활발"
   },
   {
    "collected_at": "2026-12-05",
@@ -20637,7 +20667,12 @@
    "id": "32654e0ae8271ea1",
    "license": "명시 없음",
    "license_source": "github",
-   "license_checked": "2026-12-05"
+   "license_checked": "2026-12-05",
+   "stars_github": 1,
+   "stars": 1,
+   "link_ok": true,
+   "health_checked": "2026-12-07",
+   "maintenance": "활발"
   }
  ]
 }

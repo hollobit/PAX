@@ -1,7 +1,98 @@
 {
- "updated_at": "2026-12-06T14:34:26Z",
- "count": 1756,
+ "updated_at": "2026-12-06T22:44:29Z",
+ "count": 1763,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261204158800530",
+   "title": "행안부, 재난안전 AI 해커톤…대피 사각지대 발굴 서비스 대상",
+   "outlet": "연합뉴스",
+   "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=494722",
+   "title": "AI에 100달러 맡겨 사업한 美 직장인, 10개월 만에 4억원대 매출…4월 이후 7개월 연속 감소",
+   "outlet": "스페셜타임스",
+   "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.hani.co.kr/arti/opinion/column/1290724.html",
+   "title": "AI 에이전트 쇼핑 시대 성큼 [뉴노멀-실리콘밸리]",
+   "outlet": "한겨레",
+   "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.hani.co.kr/arti/economy/it/1290704.html",
+   "title": "유튜브, ‘완전 AI 음악’은 구독료 수익 안 준다",
+   "outlet": "한겨레",
+   "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612061201593018",
+   "title": "행안부·세계은행, 개도국 위한 'AI 부트캠프' 개최",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261206010002194",
+   "title": "AI 활용 사이버공격 고도화…정부, 보안 데이터 확보 나서",
+   "outlet": "아시아투데이",
+   "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+   "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+   "outlet": "AI타임스",
+   "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.sijung.co.kr/news/articleView.html?idxno=442939",
    "title": "금천구, 내년 AI정책실 신설…행정 대전환 나선다",

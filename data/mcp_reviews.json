@@ -29,7 +29,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -65,7 +65,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -101,7 +101,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -137,7 +137,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -157,7 +157,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 7건"
+     "note": "High 이상 CVE 8건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -173,7 +173,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -209,7 +209,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -229,7 +229,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 3건"
+     "note": "High 이상 CVE 4건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -245,7 +245,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -281,7 +281,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -317,7 +317,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -353,7 +353,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -389,7 +389,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -425,7 +425,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -444,8 +444,8 @@
      "note": "하드코딩 자격증명 패턴 없음"
     },
     "supply_chain": {
-     "verdict": "통과",
-     "note": "알려진 High 이상 CVE 없음"
+     "verdict": "주의",
+     "note": "High 이상 CVE 1건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -461,7 +461,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -497,7 +497,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -533,7 +533,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -569,7 +569,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -605,7 +605,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -625,7 +625,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 5건"
+     "note": "High 이상 CVE 6건"
     },
     "hygiene": {
      "verdict": "주의",
@@ -641,7 +641,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -677,7 +677,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -713,7 +713,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -749,7 +749,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -785,7 +785,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -805,7 +805,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 19건"
+     "note": "High 이상 CVE 22건"
     },
     "hygiene": {
      "verdict": "주의",
@@ -821,7 +821,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -857,7 +857,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -893,7 +893,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -929,7 +929,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -965,7 +965,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1001,7 +1001,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1021,7 +1021,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 7건"
+     "note": "High 이상 CVE 8건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1037,7 +1037,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1057,7 +1057,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 11건"
+     "note": "High 이상 CVE 12건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1073,7 +1073,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1109,7 +1109,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1128,8 +1128,8 @@
      "note": "하드코딩 자격증명 패턴 없음"
     },
     "supply_chain": {
-     "verdict": "통과",
-     "note": "알려진 High 이상 CVE 없음"
+     "verdict": "주의",
+     "note": "High 이상 CVE 1건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1145,7 +1145,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1165,7 +1165,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 14건"
+     "note": "High 이상 CVE 15건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1181,7 +1181,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1217,7 +1217,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1253,7 +1253,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1289,7 +1289,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1325,7 +1325,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1361,7 +1361,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1381,7 +1381,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 8건"
+     "note": "High 이상 CVE 9건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1397,7 +1397,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1433,7 +1433,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1469,7 +1469,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1505,7 +1505,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1541,7 +1541,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1577,7 +1577,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1616,7 +1616,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1636,7 +1636,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 16건"
+     "note": "High 이상 CVE 17건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1652,7 +1652,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1688,7 +1688,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1708,7 +1708,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 6건"
+     "note": "High 이상 CVE 7건"
     },
     "hygiene": {
      "verdict": "주의",
@@ -1724,7 +1724,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1744,7 +1744,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 15건"
+     "note": "High 이상 CVE 16건"
     },
     "hygiene": {
      "verdict": "주의",
@@ -1760,7 +1760,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1796,7 +1796,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1816,7 +1816,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 7건"
+     "note": "High 이상 CVE 8건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1832,7 +1832,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1852,7 +1852,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 6건"
+     "note": "High 이상 CVE 7건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1868,7 +1868,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1888,7 +1888,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 4건"
+     "note": "High 이상 CVE 5건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1904,7 +1904,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1940,7 +1940,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -1959,8 +1959,8 @@
      "note": "하드코딩 자격증명 패턴 없음"
     },
     "supply_chain": {
-     "verdict": "통과",
-     "note": "알려진 High 이상 CVE 없음"
+     "verdict": "주의",
+     "note": "High 이상 CVE 1건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -1976,7 +1976,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2012,7 +2012,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2048,7 +2048,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2068,7 +2068,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 16건"
+     "note": "High 이상 CVE 17건"
     },
     "hygiene": {
      "verdict": "주의",
@@ -2084,7 +2084,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2120,7 +2120,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2156,7 +2156,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2176,7 +2176,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 13건"
+     "note": "High 이상 CVE 14건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -2192,7 +2192,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2228,7 +2228,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2248,7 +2248,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 5건"
+     "note": "High 이상 CVE 6건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -2264,7 +2264,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2300,7 +2300,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2336,7 +2336,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2372,7 +2372,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2408,7 +2408,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2444,7 +2444,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2487,7 +2487,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2523,7 +2523,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2538,7 +2538,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2573,7 +2573,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2609,7 +2609,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2645,7 +2645,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2681,7 +2681,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2717,7 +2717,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2741,7 +2741,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2768,7 +2768,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2795,7 +2795,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2830,7 +2830,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2865,7 +2865,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2901,7 +2901,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -2936,7 +2936,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2972,7 +2972,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -2992,7 +2992,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 13건"
+     "note": "High 이상 CVE 14건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -3008,7 +3008,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -3044,7 +3044,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -3060,7 +3060,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3087,7 +3087,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3122,7 +3122,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3158,7 +3158,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3194,7 +3194,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3230,7 +3230,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3258,7 +3258,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3277,7 +3277,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 2건"
+     "note": "High 이상 CVE 3건"
     },
     "hygiene": {
      "verdict": "주의",
@@ -3293,7 +3293,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3308,7 +3308,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3327,7 +3327,7 @@
     },
     "supply_chain": {
      "verdict": "주의",
-     "note": "High 이상 CVE 6건"
+     "note": "High 이상 CVE 10건"
     },
     "hygiene": {
      "verdict": "통과",
@@ -3343,7 +3343,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3378,7 +3378,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",
@@ -3414,7 +3414,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3449,7 +3449,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3484,7 +3484,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3502,8 +3502,8 @@
      "note": "하드코딩 자격증명 패턴 없음"
     },
     "supply_chain": {
-     "verdict": "통과",
-     "note": "알려진 High 이상 CVE 없음"
+     "verdict": "주의",
+     "note": "High 이상 CVE 1건"
     },
     "hygiene": {
      "verdict": "주의",
@@ -3519,7 +3519,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3554,7 +3554,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3589,7 +3589,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3624,7 +3624,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-11-30",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3659,7 +3659,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-12-02",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
@@ -3694,7 +3694,7 @@
     }
    },
    "disclosure": null,
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "tools": {
     "npm": "11.20.0",
     "pip_audit": "2.9.0",

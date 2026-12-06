@@ -141,3 +141,14 @@ def test_http_status_counts_not_acceptable_as_alive(monkeypatch):
                         type("P", (), {"stdout": "405" if "-I" in extra else "406"})())
     assert ch.alive(ch.http_status("https://a.example/mcp"))
     assert not ch.alive(404) and not ch.alive(0) and ch.alive(301)
+
+
+def test_http_status_counts_cloudflare_challenge_as_alive(monkeypatch):
+    # chatgpt.site 등 Cloudflare 뒤 사이트는 자동 요청에 403 + cf-mitigated: challenge(봇 확인 화면)를 준다 —
+    # 사이트는 살아 있다(2026-12-07 주간 점검 오탐 17건). 확인 화면이 없는 403은 여전히 끊김.
+    monkeypatch.setattr(ch, "curl", lambda url, *extra, **kw:
+                        type("P", (), {"stdout": "403|challenge"})())
+    assert ch.alive(ch.http_status("https://a.chatgpt.site/"))
+    monkeypatch.setattr(ch, "curl", lambda url, *extra, **kw:
+                        type("P", (), {"stdout": "403|"})())
+    assert not ch.alive(ch.http_status("https://b.vercel.app/"))

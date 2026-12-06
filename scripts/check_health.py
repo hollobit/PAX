@@ -28,22 +28,34 @@ LINK_TIMEOUT_S, LINK_RETRIES = 10, 1
 
 
 # 406(Not Acceptable)은 서버가 응답했다는 뜻 — MCP 엔드포인트는 SSE Accept 없는 요청에 406을 준다.
-ALIVE_EXTRA = {406}
+# CF_CHALLENGE는 내부 표식: Cloudflare가 자동 요청에 봇 확인 화면(403 + cf-mitigated: challenge)을 준 경우 —
+# 사람이 브라우저로 열면 열리는 살아 있는 사이트다(chatgpt.site 등, 2026-12-07 주간 점검 오탐 17건).
+CF_CHALLENGE = 1403
+ALIVE_EXTRA = {406, CF_CHALLENGE}
 
 
 def alive(code: int) -> bool:
     return 200 <= code < 400 or code in ALIVE_EXTRA
 
 
+def parse_status(out: str) -> int:
+    """curl -w 출력 "코드|cf-mitigated 값"을 상태 코드로. Cloudflare 봇 확인 화면이면 CF_CHALLENGE."""
+    code_s, _, mitigated = out.strip().partition("|")
+    try:
+        code = int(code_s or 0)
+    except ValueError:
+        return 0
+    if code == 403 and mitigated.strip().lower() == "challenge":
+        return CF_CHALLENGE
+    return code
+
+
 def http_status(url: str) -> int:
     code = 0
     for method in (["-I"], []):  # HEAD 먼저, 성공이 아니면 GET — HEAD에만 404를 주는 서버가 있다(2026-11-23)
-        r = curl(url, "-o", "/dev/null", "-w", "%{http_code}", *method,
+        r = curl(url, "-o", "/dev/null", "-w", "%{http_code}|%header{cf-mitigated}", *method,
                  timeout=LINK_TIMEOUT_S, retries=LINK_RETRIES)
-        try:
-            code = int(r.stdout or 0) if r else 0
-        except ValueError:
-            code = 0
+        code = parse_status((r.stdout or "") if r else "")
         if alive(code):
             return code
     return code
