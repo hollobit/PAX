@@ -788,6 +788,7 @@
    "category": "민간·커뮤니티",
    "category_basis": "affiliation",
    "cases": [
+    "584e917ca99a188e",
     "6323836b01331528",
     "4a566887db22c864",
     "10a50b602cbd2cd6",
@@ -800,7 +801,7 @@
     "f5f24469d5ca281f"
    ],
    "stats": {
-    "case_count": 10,
+    "case_count": 11,
     "top_ax": 2,
     "stars": 0
    }

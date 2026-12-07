@@ -1,7 +1,98 @@
 {
- "updated_at": "2026-12-07T14:34:46Z",
- "count": 1766,
+ "updated_at": "2026-12-07T22:36:40Z",
+ "count": 1773,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261207128700002",
+   "title": "공공기관 'AI 커닝' 막는다…채용시험 응시자 전원 금속탐지",
+   "outlet": "연합뉴스",
+   "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.sentv.co.kr/article/view/sentv202612070081",
+   "title": "남동구, 민원·도시계획에 AI 접목…행정 혁신",
+   "outlet": "(주) 서울경제티브이",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.news1.kr/it-science/internet-platform/6378787",
+   "title": "정부, OECD AI 컴퓨트 협력 사업 첫 정책 대화",
+   "outlet": "뉴스1",
+   "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612071456480753",
+   "title": "동아ST, 의료 AI '도우'와 독점판매 계약…디지털 헬스케어 확대",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218186",
+   "title": "LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축",
+   "outlet": "AI타임스",
+   "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218180",
+   "title": "구글, '제미나이 4 네온'으로 기업 시장 약진...안티그래비티 500만명",
+   "outlet": "AI타임스",
+   "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218165",
+   "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단",
+   "outlet": "AI타임스",
+   "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261204158800530",
    "title": "행안부, 재난안전 AI 해커톤…대피 사각지대 발굴 서비스 대상",

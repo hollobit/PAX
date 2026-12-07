@@ -18198,5 +18198,33 @@
   "rationale": "Claude Code가 특허 명세서에서 기술 구조를 뽑아 장면을 설계하고, 수집·도면 추출·나레이션·렌더·검사 스크립트가 묶여 있어 AI-Enabled·S2다. 출원번호만으로 완성 영상까지 만들지만 품질 확인은 사람이 하므로 C2이고, 홍보 영상이라 위험은 낮다. 공개 저장소의 README와 스크립트를 확인해 E1이다.",
   "resilience": "GitHub 공개(라이선스 명시 없음), KIPRIS 키 없이도 동작, 무료 TTS 기본",
   "service_url": ""
+ },
+ {
+  "no": 723,
+  "id": "584e917ca99a188e",
+  "org": "개발 커뮤니티",
+  "title": "소담 에이전트 데스크탑 스킬 — AI가 Windows 프로그램을 조작할 때 지킬 안전 규칙을 담은 Claude Code·Codex 스킬",
+  "ax_prev": "AI-Ready",
+  "ax": "AI-Ready",
+  "s": "S1",
+  "s_name": "Single tool",
+  "c": "C1",
+  "c_name": "결과 제공",
+  "m": "해당 없음",
+  "m_name": "비-MCP 사례",
+  "native_scope": "해당 없음",
+  "status": "Published tool",
+  "scope": "External",
+  "mcp_role": "Unknown/None",
+  "risk": "R1 낮음",
+  "human": "전송·삭제·덮어쓰기 전 사람이 확인",
+  "evidence": "E1 코드·도구 확인",
+  "confidence": "중간",
+  "gate": "상위 관문 미충족/해당 없음",
+  "rationale": "agent-desktop으로 Windows 앱을 조작하는 AI에게 안전 규칙·함정·실측값을 알려 주는 문서형 스킬이라 S1·C1이다. 자체 LLM 호출이 없고 사용자의 AI 도구에 얹는 안내서라 AI-Ready이며, 화면 조작 도구에 덧붙는 만큼 R1로 두었다. 같은 개발자의 소담 패밀리(f5f24469) 계열 커뮤니티 산출물이며 README를 확인했다.",
+  "feedback": "미확인",
+  "resilience": "GitHub 공개(Apache-2.0), 한국어·영어 문서",
+  "post_url": "",
+  "service_url": "https://github.com/sodam-ai/SoDam-Agent-Desktop-Skills"
  }
 ]
