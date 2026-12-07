@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-07T06:35:26Z",
- "count": 1764,
+ "updated_at": "2026-12-07T14:34:46Z",
+ "count": 1766,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261204158800530",
@@ -20,6 +20,19 @@
    "title": "AI에 100달러 맡겨 사업한 美 직장인, 10개월 만에 4억원대 매출…4월 이후 7개월 연속 감소",
    "outlet": "스페셜타임스",
    "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.news21tongsin.co.kr/news/312270",
+   "title": "한국공항공사, ‘제1회 대한민국 공공 AI 진단(NPAI)‘ 서비스 부문 대상 수상",
+   "outlet": "뉴스21 통신",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-07",
@@ -98,6 +111,19 @@
    "title": "AI 시대의 패치 관리, 공격자의 일정에 맞춰야 한다",
    "outlet": "ROBOCO",
    "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/138/0002251277?sid=105",
+   "title": "[단독] 사람 대신 전화하는 AI…‘010’ 빗장 풀리나",
+   "outlet": "네이버 뉴스",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-07",
