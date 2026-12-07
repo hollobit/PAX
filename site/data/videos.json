@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-06T14:34:24Z",
- "count": 177,
+ "updated_at": "2026-12-07T06:35:23Z",
+ "count": 178,
  "videos": [
+  {
+   "id": "NFUm9arSCT0",
+   "title": "연면적 17,000㎡ 도면을 AI에게 줬더니, 3D랑 물량산출 까지",
+   "channel": "건설 도면AI 이야기",
+   "url": "https://www.youtube.com/watch?v=NFUm9arSCT0",
+   "thumb": "https://i.ytimg.com/vi/NFUm9arSCT0/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "s7a1TCji1dU",
    "title": "[한글자막] 브라우저에서 돌리는 젬마(Gemma) 4 RAG (구글 웹 AI 전문가 Jason)",

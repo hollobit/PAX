@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-06T22:44:29Z",
- "count": 1763,
+ "updated_at": "2026-12-07T06:35:26Z",
+ "count": 1764,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261204158800530",
@@ -85,6 +85,19 @@
    "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
    "outlet": "AI타임스",
    "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-07",
+   "last_shared": "2026-12-07",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://roboco.io/posts/attackers-clock",
+   "title": "AI 시대의 패치 관리, 공격자의 일정에 맞춰야 한다",
+   "outlet": "ROBOCO",
+   "published": "2026-12-07",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-07",
