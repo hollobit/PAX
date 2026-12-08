@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-07T22:36:40Z",
- "count": 1773,
+ "updated_at": "2026-12-08T06:34:48Z",
+ "count": 1777,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261207155000003?input=copy",
+   "title": "수출대기업 보안인력, IT인력의 10% 미만…\"전방위 대응해야\"",
+   "outlet": "연합뉴스",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261207128700002",
    "title": "공공기관 'AI 커닝' 막는다…채용시험 응시자 전원 금속탐지",
@@ -33,6 +46,19 @@
    "title": "정부, OECD AI 컴퓨트 협력 사업 첫 정책 대화",
    "outlet": "뉴스1",
    "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3775215",
+   "title": "중랑구, 직원 투표로 AI 업무도구 10종 선정…내년 1월 보급",
+   "outlet": "국제뉴스",
+   "published": "2026-12-08",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-08",
@@ -85,6 +111,32 @@
    "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단",
    "outlet": "AI타임스",
    "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/mnews/article/092/0002448673?rc=N&ntype=RANKING&sid=001",
+   "title": "구글, 제미나이 코딩 모델 API 가격 2배 인상…개발자 비용 부담 가중",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-08",
+   "title": "서울시 옛 정책 자료까지 찾아주는 AI 백과 문 열어요 · 2026-12-08 AI·개발 뉴스",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-08",
