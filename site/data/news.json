@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-08T06:34:48Z",
- "count": 1777,
+ "updated_at": "2026-12-08T14:34:34Z",
+ "count": 1780,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261207155000003?input=copy",
@@ -42,6 +42,32 @@
    ]
   },
   {
+   "url": "https://www.policetv.co.kr/news/articleView.html?idxno=67748",
+   "title": "중소형 병·의원 대상 랜섬웨어(NightSpire) 감염 확산…보안 권고문 배포",
+   "outlet": "폴리스TV",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261208_0003900279",
+   "title": "[속보]NHN페이코, 해킹으로 개인회원 570만명·가맹점회원 36만명 정보 유출",
+   "outlet": "뉴시스",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.news1.kr/it-science/internet-platform/6378787",
    "title": "정부, OECD AI 컴퓨트 협력 사업 첫 정책 대화",
    "outlet": "뉴스1",
@@ -72,6 +98,19 @@
    "title": "동아ST, 의료 AI '도우'와 독점판매 계약…디지털 헬스케어 확대",
    "outlet": "파이낸셜뉴스",
    "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-08",
+   "last_shared": "2026-12-08",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fmkorea.com/best/10637706567",
+   "title": "[속보] 삼성증권, 계좌 '비밀번호'까지 털렸다 ... 보안사고 '비상'",
+   "outlet": "에펨코리아",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-08",
