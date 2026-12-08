@@ -1,7 +1,176 @@
 {
- "updated_at": "2026-12-08T14:34:34Z",
- "count": 1780,
+ "updated_at": "2026-12-08T22:35:02Z",
+ "count": 1793,
  "articles": [
+  {
+   "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204527",
+   "title": "[해설] 구글 ‘제미나이 4 라이브’ 공개…무료 음성 대화부터 화상회의 통역까지",
+   "outlet": "아웃소싱타임스",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.dt.co.kr/article/12099548",
+   "title": "“K-콘텐츠·AI 키우려면 국내 플랫폼 역차별 풀어야”… 국회서 규제 전환 논의",
+   "outlet": "디지털타임스",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2653",
+   "title": "메가존클라우드, LLM 분담형 AI로 기업 도입 단가 낮춘다",
+   "outlet": "동행일보",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=364733",
+   "title": "증평군, 군민참여 20분 생활권 구축 아이디어 수렴",
+   "outlet": "충청리뷰",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003069",
+   "title": "김포시, AI·빅데이터 기반 행정혁신…통합 데이터 플랫폼 구축",
+   "outlet": "아시아투데이",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43082",
+   "title": "AMD, 피지컬 AI 생태계 본격 확대…로봇 시뮬레이션 전문기업 '로보텍AI' 인수",
+   "outlet": "인공지능신문",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218206",
+   "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입",
+   "outlet": "AI타임스",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-09-px-행정망-AI-도입은-무료-PoC부터",
+   "title": "[공공AX 네트워크] 행정망 AI 도입은 무료 PoC부터",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-09-px-AI-결과물-보안-검토가-전산-담당에-몰린-현장",
+   "title": "[공공AX 네트워크] AI 결과물 보안 검토가 전산 담당에 몰린 현장",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-09-cross-비개발자의-코드-학습과-AI-시대-기본기",
+   "title": "[더배러·공공AX 네트워크] AI가 코드를 짜도 남는 기본기",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-09-cross-백도어-실험과-잇단-유출-소식에-커진-보안-불안",
+   "title": "[공공AX 네트워크·에이전트코리아] 백도어 실험과 잇단 유출 소식에 커진 보안 불안",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-09-cross-모델과-구독을-다시-고르는-세-방",
+   "title": "[3개 방 공통] 모델과 구독을 다시 고르는 세 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-09-cross-로컬-모델-램-양자화-악성코드-고민",
+   "title": "[3개 방 공통] 로컬 모델 앞에서 램·양자화·악성코드를 따진 세 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261207155000003?input=copy",
    "title": "수출대기업 보안인력, IT인력의 10% 미만…\"전방위 대응해야\"",
