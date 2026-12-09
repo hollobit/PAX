@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T06:36:10Z",
- "count": 1797,
+ "updated_at": "2026-12-09T14:34:41Z",
+ "count": 1799,
  "articles": [
   {
    "url": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500309",
@@ -81,6 +81,19 @@
    ]
   },
   {
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147808",
+   "title": "NHN두레이 이어 NHN클라우드 해킹... 엔비디아 GPU 드라이버 취약점 때문",
+   "outlet": "보안뉴스",
+   "published": "2026-12-07",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261208010003069",
    "title": "김포시, AI·빅데이터 기반 행정혁신…통합 데이터 플랫폼 구축",
    "outlet": "아시아투데이",
@@ -111,6 +124,19 @@
    "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입",
    "outlet": "AI타임스",
    "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://naver.me/FuNDqFed",
+   "title": "[단독] 공공기관 2차이전 내주 발표…먼저 옮기면 이주비용 지원",
+   "outlet": "네이버 뉴스",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-09",

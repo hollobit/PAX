@@ -1,13 +1,52 @@
 {
- "updated_at": "2026-12-09T06:36:08Z",
- "count": 179,
+ "updated_at": "2026-12-09T14:34:40Z",
+ "count": 182,
  "videos": [
+  {
+   "id": "uE7ewuoxClw",
+   "title": "中 마비 환자, 뇌 칩으로 휠체어 조정…뉴럴링크와 기술 경쟁 [뉴스9]",
+   "channel": "뉴스TVCHOSUN",
+   "url": "https://www.youtube.com/watch?v=uE7ewuoxClw",
+   "thumb": "https://i.ytimg.com/vi/uE7ewuoxClw/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "aOrZbgBFU6o",
    "title": "한글 서식만 올리면 온라인 신청서 완성 | 신청ON 사용 안내",
    "channel": "게으른개미",
    "url": "https://www.youtube.com/watch?v=aOrZbgBFU6o",
    "thumb": "https://i.ytimg.com/vi/aOrZbgBFU6o/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "YVfmMxaH4dM",
+   "title": "What Telepathic Robot Arm Control Feels Like | Neuralink",
+   "channel": "Neuralink",
+   "url": "https://www.youtube.com/watch?v=YVfmMxaH4dM",
+   "thumb": "https://i.ytimg.com/vi/YVfmMxaH4dM/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "CuSiov8ZSZE",
+   "title": "안경 쓰더니 '돌변' 청산유수.. 이건 약과, 차원이 달라진다 [뉴스.zip/MBC뉴스]",
+   "channel": "MBCNEWS",
+   "url": "https://www.youtube.com/watch?v=CuSiov8ZSZE",
+   "thumb": "https://i.ytimg.com/vi/CuSiov8ZSZE/mqdefault.jpg",
    "shares": 1,
    "first_shared": "2026-12-09",
    "last_shared": "2026-12-09",
