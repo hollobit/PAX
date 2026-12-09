@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-07T06:35:23Z",
- "count": 178,
+ "updated_at": "2026-12-09T06:36:08Z",
+ "count": 179,
  "videos": [
+  {
+   "id": "aOrZbgBFU6o",
+   "title": "한글 서식만 올리면 온라인 신청서 완성 | 신청ON 사용 안내",
+   "channel": "게으른개미",
+   "url": "https://www.youtube.com/watch?v=aOrZbgBFU6o",
+   "thumb": "https://i.ytimg.com/vi/aOrZbgBFU6o/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "NFUm9arSCT0",
    "title": "연면적 17,000㎡ 도면을 AI에게 줬더니, 3D랑 물량산출 까지",

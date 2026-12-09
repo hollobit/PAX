@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-08T22:35:02Z",
- "count": 1793,
+ "updated_at": "2026-12-09T06:36:10Z",
+ "count": 1797,
  "articles": [
+  {
+   "url": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500309",
+   "title": "중2 논문, KCI 학술지 게재 파장…“AI 줘도 이 정도 못 쓴다”",
+   "outlet": "서울신문",
+   "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204527",
    "title": "[해설] 구글 ‘제미나이 4 라이브’ 공개…무료 음성 대화부터 화상회의 통역까지",
@@ -33,6 +46,19 @@
    "title": "메가존클라우드, LLM 분담형 AI로 기업 도입 단가 낮춘다",
    "outlet": "동행일보",
    "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/08/KUUZE22F65CWVIGFNAF3QZ4VLM",
+   "title": "AI 신인류 ’19세 고졸‘, AI로 세계적 학회 논문",
+   "outlet": "조선일보",
+   "published": "2026-12-07",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-09",
@@ -85,6 +111,32 @@
    "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입",
    "outlet": "AI타임스",
    "published": "2026-12-08",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://console.upstage.ai/docs/models/solar-mini-4-5",
+   "title": "Solar Mini 4.5",
+   "outlet": "Upstage Console",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-09",
+   "last_shared": "2026-12-09",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-09",
+   "title": "구글 새 이미지 AI, 완성한 그림을 층별로 나눠줘요 · 2026-12-09 AI·개발 뉴스",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-09",
