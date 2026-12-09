@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-09T14:34:41Z",
- "count": 1799,
+ "updated_at": "2026-12-09T22:34:08Z",
+ "count": 1808,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/PYH20261209204300013",
+   "title": "AI행정혁신 우수공직자와 함께한 한성숙 총리",
+   "outlet": "연합뉴스",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261210005300091",
+   "title": "구글도 AI에이전트 본격화…'제미나이 에이전트'·'미니' 출시",
+   "outlet": "연합뉴스",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66570",
+   "title": "오픈AI, 정기현 신임 한국 대표 선임",
+   "outlet": "디일렉(THE ELEC)",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.seoul.co.kr/news/society/2026/12/09/20261209500113",
+   "title": "속초시, ‘AI 행정’으로 바꾼다…“일하는 방식 변화”",
+   "outlet": "서울신문",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612091507247957",
+   "title": "인스웨이브, KOTRA 日 지자체 AX 파트너십 밋업 참가",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721599",
+   "title": "오픈AI, 챗GPT 닷츠에 '닷메일' 도입…업무 지시부터 답장까지",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43118",
+   "title": "\"AI가 찾아내는 보안 취약점, 기존 대응 속도로는 부족하다\"…오픈AI, 중대 취약점 공동 대응 방안 공개",
+   "outlet": "인공지능신문",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43116",
+   "title": "이미지 속 원하는 부분만 바꾸고 나머지는 그대로…구글, 차세대 이미지 AI ‘나노 바나나 3’ 공개",
+   "outlet": "인공지능신문",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218240",
+   "title": "삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수",
+   "outlet": "AI타임스",
+   "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.seoul.co.kr/news/society/2026/12/08/20261208500309",
    "title": "중2 논문, KCI 학술지 게재 파장…“AI 줘도 이 정도 못 쓴다”",
