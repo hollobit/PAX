@@ -1,5 +1,5 @@
 {
- "total": 266,
+ "total": 267,
  "champions": [
   {
    "id": "github:Yeachan-Heo",
@@ -471,6 +471,28 @@
    "stats": {
     "case_count": 1,
     "top_ax": 1,
+    "stars": 0
+   }
+  },
+  {
+   "id": "github:chohangul91-hash",
+   "name": "Johg",
+   "accounts": [
+    {
+     "platform": "github",
+     "id": "chohangul91-hash",
+     "url": "https://github.com/chohangul91-hash"
+    }
+   ],
+   "affiliation": null,
+   "category": "공직(소속 미상)",
+   "category_basis": "cases",
+   "cases": [
+    "3656be444980ddb5"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 2,
     "stars": 0
    }
   },

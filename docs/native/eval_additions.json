@@ -18282,5 +18282,33 @@
   "rationale": "소방업무 AI 활용 사례와 학습 자료를 분류·검색·읽기 코스로 제공하는 지식 아카이브라 S1·C1이다. 자체 LLM 호출 없이 사례 공유로 현장의 AI 도입을 돕는 커뮤니티 산출물이라 AI-Ready·R0이며, 운영 중인 사이트에서 자료 125건과 주제별 코스를 확인했다.",
   "resilience": "동호회 운영 공개 사이트, 정기모임과 연동",
   "service_url": "https://119gpt.app"
+ },
+ {
+  "no": 726,
+  "id": "3656be444980ddb5",
+  "org": "공공기관 조사관(개인 개발)",
+  "title": "kr-investigator-skills — 신고서 쟁점 정리부터 문답조서·진술 대조표·보고서까지 돕는 조사·감사 실무용 한국어 AI 스킬과 폐쇄망 검증 도구",
+  "ax_prev": "AI-Enabled",
+  "ax": "AI-Enabled",
+  "s": "S2",
+  "s_name": "Tool bundle",
+  "c": "C2",
+  "c_name": "부분 완결",
+  "m": "해당 없음",
+  "m_name": "비-MCP 사례",
+  "native_scope": "해당 없음",
+  "status": "Published tool",
+  "scope": "Internal",
+  "mcp_role": "Unknown/None",
+  "risk": "R2 보통",
+  "human": "H2 Human-in-the-loop",
+  "evidence": "E1 코드·도구 확인",
+  "confidence": "중간",
+  "gate": "상위 관문 미충족/해당 없음",
+  "rationale": "신고서 정리·문답조서 설계·진술 대조 보고서·규정 검증의 스킬 4종과 질문 점검·줄 번호·규정 검색 스크립트가 묶여 있어 AI-Enabled·S2다. 보고서 초안까지 만들지만 결론 전 조사관 판단을 필수 체크포인트로 두므로 C2·H2이고, 개인정보가 담긴 사건 기록을 다루는 조사 업무라 R2로 두었다. 공개 저장소의 README·스킬·테스트를 확인해 E1이다.",
+  "feedback": "미확인",
+  "resilience": "GitHub 공개(MIT), 외부 의존성 없음, 폐쇄망·로컬 LLM 사용 안내",
+  "post_url": "",
+  "service_url": "https://github.com/chohangul91-hash/kr-investigator-skills"
  }
 ]
