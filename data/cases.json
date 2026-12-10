@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:35:24+09:00",
+ "updated_at": "2026-12-11T07:35:08+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -20773,6 +20773,32 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-12-10"
+  },
+  {
+   "source": "kakao",
+   "org_type": "커뮤니티",
+   "tags": [
+    "법령",
+    "형식검증",
+    "Lean",
+    "데이터분석"
+   ],
+   "case_url": "https://github.com/codebbakgosu/krlaw",
+   "case_class": "커뮤니티",
+   "summary": "현행 법률 전체의 조문 인용을 컴퓨터로 훑어 이미 삭제된 조문을 가리키거나 바뀐 법 이름·오타가 남은 곳을 찾고, 사람과 AI가 원문과 한 건씩 대조해 확실·개연 등급으로 나눈다. 삭제 조문 인용 같은 사실은 정리 증명기 Lean 4로 원문 데이터에서 기계적으로 확인하며, 확실 등급 684건을 검색·필터 사이트로 공개한다. 법률 자문이 아닌 실험으로, 법제 정비와 법령 품질 점검의 참고 자료가 된다.",
+   "title": "KrLaw — 현행 법률 1,732건을 훑어 삭제 조문 인용·낡은 법명·오타를 찾고 Lean 4로 검증하는 법률 고장 지도",
+   "network_req": "인터넷 필수",
+   "collected_at": "2026-12-11",
+   "date": "2026-12-10",
+   "task_category": "감사·법무",
+   "model_dependency": "없음(비LLM)",
+   "org": "오픈소스 개발자",
+   "runtime_env": "브라우저만",
+   "link": "https://codebbakgosu.github.io/krlaw/",
+   "id": "b73a79bf63c21e76",
+   "license": "MIT",
+   "license_source": "github",
+   "license_checked": "2026-12-11"
   }
  ]
 }

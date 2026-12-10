@@ -1,18 +1,14 @@
 {
- "generated_at": "2026-12-10",
+ "generated_at": "2026-12-11",
  "note": "카카오 수치는 수집 아카이브 기반 관측치(공백 구간 과소 집계), Threads는 태그 검색 관측 누적",
  "kakao": {
-  "today": 687,
-  "week": 2981,
-  "month": 13897,
-  "total": 85951,
-  "observed_days": 128
+  "today": 30,
+  "week": 2536,
+  "month": 13318,
+  "total": 86013,
+  "observed_days": 129
  },
  "kakao_recent": [
-  [
-   "2026-11-20",
-   551
-  ],
   [
    "2026-11-21",
    216
@@ -91,19 +87,19 @@
   ],
   [
    "2026-12-10",
-   687
+   719
+  ],
+  [
+   "2026-12-11",
+   30
   ]
  ],
  "members": {
   "latest": 3144,
-  "latest_date": "2026-12-10",
+  "latest_date": "2026-12-11",
   "first": 1205,
   "first_date": "2026-08-22",
   "series": [
-   [
-    "2026-11-04",
-    2786
-   ],
    [
     "2026-11-05",
     2797
@@ -219,6 +215,10 @@
    [
     "2026-12-10",
     3144
+   ],
+   [
+    "2026-12-11",
+    3144
    ]
   ]
  },
@@ -227,768 +227,774 @@
    "date": "2026-08-03",
    "joins": 35,
    "leaves": 9,
-   "cumulative": 594
+   "cumulative": 593
   },
   {
    "date": "2026-08-04",
    "joins": 10,
    "leaves": 3,
-   "cumulative": 601
+   "cumulative": 600
   },
   {
    "date": "2026-08-05",
    "joins": 9,
    "leaves": 5,
-   "cumulative": 605
+   "cumulative": 604
   },
   {
    "date": "2026-08-06",
    "joins": 25,
    "leaves": 10,
-   "cumulative": 620
+   "cumulative": 619
   },
   {
    "date": "2026-08-07",
    "joins": 65,
    "leaves": 12,
-   "cumulative": 673
+   "cumulative": 672
   },
   {
    "date": "2026-08-08",
    "joins": 14,
    "leaves": 1,
-   "cumulative": 686
+   "cumulative": 685
   },
   {
    "date": "2026-08-09",
    "joins": 141,
    "leaves": 25,
-   "cumulative": 802
+   "cumulative": 801
   },
   {
    "date": "2026-08-10",
    "joins": 70,
    "leaves": 17,
-   "cumulative": 855
+   "cumulative": 854
   },
   {
    "date": "2026-08-11",
    "joins": 29,
    "leaves": 14,
-   "cumulative": 870
+   "cumulative": 869
   },
   {
    "date": "2026-08-12",
    "joins": 206,
    "leaves": 32,
-   "cumulative": 1044
+   "cumulative": 1043
   },
   {
    "date": "2026-08-13",
    "joins": 48,
    "leaves": 14,
-   "cumulative": 1078
+   "cumulative": 1077
   },
   {
    "date": "2026-08-14",
    "joins": 26,
    "leaves": 9,
-   "cumulative": 1095
+   "cumulative": 1094
   },
   {
    "date": "2026-08-15",
    "joins": 16,
    "leaves": 6,
-   "cumulative": 1105
+   "cumulative": 1104
   },
   {
    "date": "2026-08-16",
    "joins": 27,
    "leaves": 7,
-   "cumulative": 1125
+   "cumulative": 1124
   },
   {
    "date": "2026-08-17",
    "joins": 16,
    "leaves": 4,
-   "cumulative": 1137
+   "cumulative": 1136
   },
   {
    "date": "2026-08-18",
    "joins": 20,
    "leaves": 7,
-   "cumulative": 1150
+   "cumulative": 1149
   },
   {
    "date": "2026-08-19",
    "joins": 30,
    "leaves": 7,
-   "cumulative": 1173
+   "cumulative": 1172
   },
   {
    "date": "2026-08-20",
    "joins": 20,
    "leaves": 10,
-   "cumulative": 1183
+   "cumulative": 1182
   },
   {
    "date": "2026-08-21",
    "joins": 17,
    "leaves": 9,
-   "cumulative": 1191
+   "cumulative": 1190
   },
   {
    "date": "2026-08-22",
    "joins": 25,
    "leaves": 5,
-   "cumulative": 1211
+   "cumulative": 1210
   },
   {
    "date": "2026-08-23",
    "joins": 33,
    "leaves": 9,
-   "cumulative": 1235
+   "cumulative": 1234
   },
   {
    "date": "2026-08-24",
    "joins": 29,
    "leaves": 7,
-   "cumulative": 1257
+   "cumulative": 1256
   },
   {
    "date": "2026-08-25",
    "joins": 73,
    "leaves": 24,
-   "cumulative": 1306
+   "cumulative": 1305
   },
   {
    "date": "2026-08-26",
    "joins": 79,
    "leaves": 14,
-   "cumulative": 1371
+   "cumulative": 1370
   },
   {
    "date": "2026-08-27",
    "joins": 39,
    "leaves": 18,
-   "cumulative": 1392
+   "cumulative": 1391
   },
   {
    "date": "2026-08-28",
    "joins": 55,
    "leaves": 22,
-   "cumulative": 1425
+   "cumulative": 1424
   },
   {
    "date": "2026-08-29",
    "joins": 4,
    "leaves": 1,
-   "cumulative": 1428
+   "cumulative": 1427
   },
   {
    "date": "2026-08-30",
    "joins": 12,
    "leaves": 5,
-   "cumulative": 1435
+   "cumulative": 1434
   },
   {
    "date": "2026-08-31",
    "joins": 22,
    "leaves": 12,
-   "cumulative": 1445
+   "cumulative": 1444
   },
   {
    "date": "2026-09-01",
    "joins": 15,
    "leaves": 6,
-   "cumulative": 1454
+   "cumulative": 1453
   },
   {
    "date": "2026-09-02",
    "joins": 11,
    "leaves": 8,
-   "cumulative": 1457
+   "cumulative": 1456
   },
   {
    "date": "2026-09-03",
    "joins": 80,
    "leaves": 11,
-   "cumulative": 1526
+   "cumulative": 1525
   },
   {
    "date": "2026-09-04",
    "joins": 42,
    "leaves": 8,
-   "cumulative": 1560
+   "cumulative": 1559
   },
   {
    "date": "2026-09-05",
    "joins": 18,
    "leaves": 6,
-   "cumulative": 1572
+   "cumulative": 1571
   },
   {
    "date": "2026-09-06",
    "joins": 58,
    "leaves": 13,
-   "cumulative": 1617
+   "cumulative": 1616
   },
   {
    "date": "2026-09-07",
    "joins": 37,
    "leaves": 20,
-   "cumulative": 1634
+   "cumulative": 1633
   },
   {
    "date": "2026-09-08",
    "joins": 22,
    "leaves": 10,
-   "cumulative": 1646
+   "cumulative": 1645
   },
   {
    "date": "2026-09-09",
    "joins": 15,
    "leaves": 7,
-   "cumulative": 1654
+   "cumulative": 1653
   },
   {
    "date": "2026-09-10",
    "joins": 24,
    "leaves": 6,
-   "cumulative": 1672
+   "cumulative": 1671
   },
   {
    "date": "2026-09-11",
    "joins": 11,
    "leaves": 8,
-   "cumulative": 1675
+   "cumulative": 1674
   },
   {
    "date": "2026-09-12",
    "joins": 66,
    "leaves": 16,
-   "cumulative": 1725
+   "cumulative": 1724
   },
   {
    "date": "2026-09-13",
    "joins": 125,
    "leaves": 37,
-   "cumulative": 1813
+   "cumulative": 1812
   },
   {
    "date": "2026-09-14",
    "joins": 60,
    "leaves": 20,
-   "cumulative": 1853
+   "cumulative": 1852
   },
   {
    "date": "2026-09-15",
    "joins": 38,
    "leaves": 15,
-   "cumulative": 1876
+   "cumulative": 1875
   },
   {
    "date": "2026-09-16",
    "joins": 59,
    "leaves": 19,
-   "cumulative": 1916
+   "cumulative": 1915
   },
   {
    "date": "2026-09-17",
    "joins": 28,
    "leaves": 5,
-   "cumulative": 1939
+   "cumulative": 1938
   },
   {
    "date": "2026-09-18",
    "joins": 45,
    "leaves": 14,
-   "cumulative": 1970
+   "cumulative": 1969
   },
   {
    "date": "2026-09-19",
    "joins": 36,
    "leaves": 14,
-   "cumulative": 1992
+   "cumulative": 1991
   },
   {
    "date": "2026-09-20",
    "joins": 116,
    "leaves": 19,
-   "cumulative": 2089
+   "cumulative": 2088
   },
   {
    "date": "2026-09-21",
    "joins": 77,
    "leaves": 35,
-   "cumulative": 2131
+   "cumulative": 2130
   },
   {
    "date": "2026-09-22",
    "joins": 33,
    "leaves": 19,
-   "cumulative": 2145
+   "cumulative": 2144
   },
   {
    "date": "2026-09-23",
    "joins": 30,
    "leaves": 16,
-   "cumulative": 2159
+   "cumulative": 2158
   },
   {
    "date": "2026-09-24",
    "joins": 57,
    "leaves": 14,
-   "cumulative": 2202
+   "cumulative": 2201
   },
   {
    "date": "2026-09-25",
    "joins": 30,
    "leaves": 12,
-   "cumulative": 2220
+   "cumulative": 2219
   },
   {
    "date": "2026-09-26",
    "joins": 20,
    "leaves": 3,
-   "cumulative": 2237
+   "cumulative": 2236
   },
   {
    "date": "2026-09-27",
    "joins": 42,
    "leaves": 6,
-   "cumulative": 2273
+   "cumulative": 2272
   },
   {
    "date": "2026-09-28",
    "joins": 67,
    "leaves": 18,
-   "cumulative": 2322
+   "cumulative": 2321
   },
   {
    "date": "2026-09-29",
    "joins": 37,
    "leaves": 20,
-   "cumulative": 2339
+   "cumulative": 2338
   },
   {
    "date": "2026-09-30",
    "joins": 23,
    "leaves": 8,
-   "cumulative": 2354
+   "cumulative": 2353
   },
   {
    "date": "2026-10-01",
    "joins": 26,
    "leaves": 9,
-   "cumulative": 2371
+   "cumulative": 2370
   },
   {
    "date": "2026-10-02",
    "joins": 27,
    "leaves": 14,
-   "cumulative": 2384
+   "cumulative": 2383
   },
   {
    "date": "2026-10-03",
    "joins": 16,
    "leaves": 6,
-   "cumulative": 2394
+   "cumulative": 2393
   },
   {
    "date": "2026-10-04",
    "joins": 8,
    "leaves": 5,
-   "cumulative": 2397
+   "cumulative": 2396
   },
   {
    "date": "2026-10-05",
    "joins": 6,
    "leaves": 5,
-   "cumulative": 2398
+   "cumulative": 2397
   },
   {
    "date": "2026-10-06",
    "joins": 13,
    "leaves": 7,
-   "cumulative": 2404
+   "cumulative": 2403
   },
   {
    "date": "2026-10-07",
    "joins": 15,
    "leaves": 13,
-   "cumulative": 2406
+   "cumulative": 2405
   },
   {
    "date": "2026-10-08",
    "joins": 14,
    "leaves": 6,
-   "cumulative": 2414
+   "cumulative": 2413
   },
   {
    "date": "2026-10-09",
    "joins": 5,
    "leaves": 4,
-   "cumulative": 2415
+   "cumulative": 2414
   },
   {
    "date": "2026-10-10",
    "joins": 35,
    "leaves": 8,
-   "cumulative": 2442
+   "cumulative": 2441
   },
   {
    "date": "2026-10-11",
    "joins": 27,
    "leaves": 3,
-   "cumulative": 2466
+   "cumulative": 2465
   },
   {
    "date": "2026-10-12",
    "joins": 18,
    "leaves": 12,
-   "cumulative": 2472
+   "cumulative": 2471
   },
   {
    "date": "2026-10-13",
    "joins": 32,
    "leaves": 10,
-   "cumulative": 2494
+   "cumulative": 2493
   },
   {
    "date": "2026-10-14",
    "joins": 29,
    "leaves": 4,
-   "cumulative": 2519
+   "cumulative": 2518
   },
   {
    "date": "2026-10-15",
    "joins": 14,
    "leaves": 8,
-   "cumulative": 2525
+   "cumulative": 2524
   },
   {
    "date": "2026-10-16",
    "joins": 26,
    "leaves": 10,
-   "cumulative": 2541
+   "cumulative": 2540
   },
   {
    "date": "2026-10-17",
    "joins": 10,
    "leaves": 6,
-   "cumulative": 2545
+   "cumulative": 2544
   },
   {
    "date": "2026-10-18",
    "joins": 10,
    "leaves": 5,
-   "cumulative": 2550
+   "cumulative": 2549
   },
   {
    "date": "2026-10-19",
    "joins": 9,
    "leaves": 6,
-   "cumulative": 2553
+   "cumulative": 2552
   },
   {
    "date": "2026-10-20",
    "joins": 28,
    "leaves": 14,
-   "cumulative": 2567
+   "cumulative": 2566
   },
   {
    "date": "2026-10-21",
    "joins": 22,
    "leaves": 6,
-   "cumulative": 2583
+   "cumulative": 2582
   },
   {
    "date": "2026-10-22",
    "joins": 21,
    "leaves": 10,
-   "cumulative": 2594
+   "cumulative": 2593
   },
   {
    "date": "2026-10-23",
    "joins": 26,
    "leaves": 8,
-   "cumulative": 2612
+   "cumulative": 2611
   },
   {
    "date": "2026-10-24",
    "joins": 51,
    "leaves": 12,
-   "cumulative": 2651
+   "cumulative": 2650
   },
   {
    "date": "2026-10-25",
    "joins": 24,
    "leaves": 18,
-   "cumulative": 2657
+   "cumulative": 2656
   },
   {
    "date": "2026-10-26",
    "joins": 21,
    "leaves": 9,
-   "cumulative": 2669
+   "cumulative": 2668
   },
   {
    "date": "2026-10-27",
    "joins": 22,
    "leaves": 9,
-   "cumulative": 2682
+   "cumulative": 2681
   },
   {
    "date": "2026-10-28",
    "joins": 55,
    "leaves": 16,
-   "cumulative": 2721
+   "cumulative": 2720
   },
   {
    "date": "2026-10-29",
    "joins": 36,
    "leaves": 13,
-   "cumulative": 2744
+   "cumulative": 2743
   },
   {
    "date": "2026-10-30",
    "joins": 30,
    "leaves": 9,
-   "cumulative": 2765
+   "cumulative": 2764
   },
   {
    "date": "2026-10-31",
    "joins": 6,
    "leaves": 5,
-   "cumulative": 2766
+   "cumulative": 2765
   },
   {
    "date": "2026-11-01",
    "joins": 10,
    "leaves": 8,
-   "cumulative": 2768
+   "cumulative": 2767
   },
   {
    "date": "2026-11-02",
    "joins": 14,
    "leaves": 11,
-   "cumulative": 2771
+   "cumulative": 2770
   },
   {
    "date": "2026-11-03",
    "joins": 26,
    "leaves": 8,
-   "cumulative": 2789
+   "cumulative": 2788
   },
   {
    "date": "2026-11-04",
    "joins": 26,
    "leaves": 16,
-   "cumulative": 2799
+   "cumulative": 2798
   },
   {
    "date": "2026-11-05",
    "joins": 16,
    "leaves": 4,
-   "cumulative": 2811
+   "cumulative": 2810
   },
   {
    "date": "2026-11-06",
    "joins": 19,
    "leaves": 8,
-   "cumulative": 2822
+   "cumulative": 2821
   },
   {
    "date": "2026-11-07",
    "joins": 52,
    "leaves": 18,
-   "cumulative": 2856
+   "cumulative": 2855
   },
   {
    "date": "2026-11-08",
    "joins": 20,
    "leaves": 9,
-   "cumulative": 2867
+   "cumulative": 2866
   },
   {
    "date": "2026-11-09",
    "joins": 37,
    "leaves": 14,
-   "cumulative": 2890
+   "cumulative": 2889
   },
   {
    "date": "2026-11-10",
    "joins": 22,
    "leaves": 11,
-   "cumulative": 2901
+   "cumulative": 2900
   },
   {
    "date": "2026-11-11",
    "joins": 18,
    "leaves": 10,
-   "cumulative": 2909
+   "cumulative": 2908
   },
   {
    "date": "2026-11-12",
    "joins": 48,
    "leaves": 22,
-   "cumulative": 2935
+   "cumulative": 2934
   },
   {
    "date": "2026-11-13",
    "joins": 8,
    "leaves": 10,
-   "cumulative": 2933
+   "cumulative": 2932
   },
   {
    "date": "2026-11-14",
    "joins": 8,
    "leaves": 6,
-   "cumulative": 2935
+   "cumulative": 2934
   },
   {
    "date": "2026-11-15",
    "joins": 5,
    "leaves": 1,
-   "cumulative": 2939
+   "cumulative": 2938
   },
   {
    "date": "2026-11-16",
    "joins": 11,
    "leaves": 2,
-   "cumulative": 2948
+   "cumulative": 2947
   },
   {
    "date": "2026-11-17",
    "joins": 1,
    "leaves": 0,
-   "cumulative": 2949
+   "cumulative": 2948
   },
   {
    "date": "2026-11-20",
    "joins": 23,
    "leaves": 17,
-   "cumulative": 2955
+   "cumulative": 2954
   },
   {
    "date": "2026-11-21",
    "joins": 9,
    "leaves": 5,
-   "cumulative": 2959
+   "cumulative": 2958
   },
   {
    "date": "2026-11-22",
    "joins": 18,
    "leaves": 10,
-   "cumulative": 2967
+   "cumulative": 2966
   },
   {
    "date": "2026-11-23",
    "joins": 12,
    "leaves": 11,
-   "cumulative": 2968
+   "cumulative": 2967
   },
   {
    "date": "2026-11-24",
    "joins": 12,
    "leaves": 9,
-   "cumulative": 2971
+   "cumulative": 2970
   },
   {
    "date": "2026-11-25",
    "joins": 18,
    "leaves": 17,
-   "cumulative": 2972
+   "cumulative": 2971
   },
   {
    "date": "2026-11-26",
    "joins": 46,
    "leaves": 13,
-   "cumulative": 3005
+   "cumulative": 3004
   },
   {
    "date": "2026-11-27",
    "joins": 13,
    "leaves": 12,
-   "cumulative": 3006
+   "cumulative": 3005
   },
   {
    "date": "2026-11-28",
    "joins": 11,
    "leaves": 11,
-   "cumulative": 3006
+   "cumulative": 3005
   },
   {
    "date": "2026-11-29",
    "joins": 4,
    "leaves": 4,
-   "cumulative": 3006
+   "cumulative": 3005
   },
   {
    "date": "2026-11-30",
    "joins": 17,
    "leaves": 15,
-   "cumulative": 3008
+   "cumulative": 3007
   },
   {
    "date": "2026-12-01",
    "joins": 16,
    "leaves": 9,
-   "cumulative": 3015
+   "cumulative": 3014
   },
   {
    "date": "2026-12-02",
    "joins": 29,
    "leaves": 3,
-   "cumulative": 3041
+   "cumulative": 3040
   },
   {
    "date": "2026-12-03",
    "joins": 9,
    "leaves": 7,
-   "cumulative": 3043
+   "cumulative": 3042
   },
   {
    "date": "2026-12-04",
    "joins": 99,
    "leaves": 27,
-   "cumulative": 3115
+   "cumulative": 3114
   },
   {
    "date": "2026-12-05",
    "joins": 7,
    "leaves": 17,
-   "cumulative": 3105
+   "cumulative": 3104
   },
   {
    "date": "2026-12-06",
    "joins": 4,
    "leaves": 7,
-   "cumulative": 3102
+   "cumulative": 3101
   },
   {
    "date": "2026-12-07",
    "joins": 12,
    "leaves": 5,
-   "cumulative": 3109
+   "cumulative": 3108
   },
   {
    "date": "2026-12-08",
    "joins": 23,
    "leaves": 14,
-   "cumulative": 3118
+   "cumulative": 3117
   },
   {
    "date": "2026-12-09",
    "joins": 38,
    "leaves": 13,
-   "cumulative": 3143
+   "cumulative": 3142
   },
   {
    "date": "2026-12-10",
    "joins": 10,
-   "leaves": 9,
+   "leaves": 10,
+   "cumulative": 3142
+  },
+  {
+   "date": "2026-12-11",
+   "joins": 2,
+   "leaves": 0,
    "cumulative": 3144
   }
  ],

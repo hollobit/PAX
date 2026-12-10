@@ -1,6 +1,6 @@
 {
- "evaluated_at": "2026-12-10",
- "total": 724,
+ "evaluated_at": "2026-12-11",
+ "total": 725,
  "cases": [
   {
    "no": 1,
@@ -23891,6 +23891,39 @@
    "tool_type": "AI 스킬·에이전트",
    "audience": "G2E 공직 내부",
    "p": "P1 산출물 생성(잠정)",
+   "approval_gate": "미확인",
+   "audit_log": "미확인"
+  },
+  {
+   "no": 727,
+   "id": "b73a79bf63c21e76",
+   "org": "오픈소스 개발자",
+   "title": "KrLaw — 현행 법률 1,732건을 훑어 삭제 조문 인용·낡은 법명·오타를 찾고 Lean 4로 검증하는 법률 고장 지도",
+   "ax_prev": "AI-Ready",
+   "ax": "AI-Ready",
+   "s": "S2",
+   "s_name": "Tool bundle",
+   "c": "C1",
+   "c_name": "결과 제공",
+   "m": "해당 없음",
+   "m_name": "비-MCP 사례",
+   "native_scope": "해당 없음",
+   "status": "Published tool",
+   "scope": "External",
+   "mcp_role": "Unknown/None",
+   "risk": "R0 최소",
+   "human": "해당 없음",
+   "evidence": "E1 코드·도구 확인",
+   "confidence": "중간",
+   "gate": "상위 관문 미충족/해당 없음",
+   "rationale": "법률 인용 추출 스크립트와 Lean 4 검증, 검색 사이트가 묶인 공개 프로젝트라 S2이고, 결과는 오류 목록으로 제공되어 C1이다. 공개된 산출물에는 LLM 호출이 없고 발견 과정의 독해에만 AI를 보조로 써서 AI-Ready로 두었으며, 법률 자문이 아닌 공개 참고 자료라 R0이다. README와 운영 중인 검색 사이트를 확인했다.",
+   "feedback": "미확인",
+   "resilience": "GitHub 공개(MIT), GitHub Pages 검색 사이트, 기준일 명시",
+   "post_url": "",
+   "service_url": "https://codebbakgosu.github.io/krlaw/",
+   "tool_type": "웹 서비스",
+   "audience": "G2C 공개",
+   "p": "P0 읽기 전용(잠정)",
    "approval_gate": "미확인",
    "audit_log": "미확인"
   }

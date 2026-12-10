@@ -1,7 +1,98 @@
 {
- "updated_at": "2026-12-10T06:34:34Z",
- "count": 1812,
+ "updated_at": "2026-12-10T22:35:45Z",
+ "count": 1819,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261210122700052",
+   "title": "경남교육청, 내년 AI교육 선도학교 최대 156곳 지정…사례공유회",
+   "outlet": "연합뉴스",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.tokenpost.kr/news/ai/452560",
+   "title": "리비안, 차량 AI 비서에 클로드 통합…2027년 제공",
+   "outlet": "토큰포스트",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=496718",
+   "title": "국회·교육부·국가평생교육진흥원·연제구, AI 시대 평생교육 방향 논의",
+   "outlet": "스페셜타임스",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43140",
+   "title": "\"GPU부터 CXL 메모리까지 하나로 연결\"…파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 공동 개발",
+   "outlet": "인공지능신문",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43138",
+   "title": "인피닉, 전국 11개 파트너사와 AI 사업 확대…온톨로지·에이전틱 AI 시장 공략",
+   "outlet": "인공지능신문",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43133",
+   "title": "로옴, 클라우드 없이 현장에서 학습·추론하는 온디바이스 AI 스타터 키트 출시",
+   "outlet": "인공지능신문",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.4th.kr/news/articleView.html?idxno=2123893",
+   "title": "공무원도 AI로 일한다…지자체 행정업무 대전환",
+   "outlet": "포쓰저널",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
    "title": "알림마당 : KISA 보호나라&KrCERT/CC",

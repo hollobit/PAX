@@ -1,5 +1,5 @@
 {
- "total": 267,
+ "total": 268,
  "champions": [
   {
    "id": "github:Yeachan-Heo",
@@ -917,6 +917,28 @@
    "stats": {
     "case_count": 1,
     "top_ax": 2,
+    "stars": 0
+   }
+  },
+  {
+   "id": "github:codebbakgosu",
+   "name": "Yejin HONG",
+   "accounts": [
+    {
+     "platform": "github",
+     "id": "codebbakgosu",
+     "url": "https://github.com/codebbakgosu"
+    }
+   ],
+   "affiliation": null,
+   "category": "민간·커뮤니티",
+   "category_basis": "cases",
+   "cases": [
+    "b73a79bf63c21e76"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 1,
     "stars": 0
    }
   },
