@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-09T22:34:08Z",
- "count": 1808,
+ "updated_at": "2026-12-10T06:34:34Z",
+ "count": 1812,
  "articles": [
+  {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
+   "title": "알림마당 : KISA 보호나라&KrCERT/CC",
+   "outlet": "boho.or.kr",
+   "published": "",
+   "kind": "공고·안내",
+   "shares": 2,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/PYH20261209204300013",
    "title": "AI행정혁신 우수공직자와 함께한 한성숙 총리",
@@ -111,6 +124,45 @@
    "title": "삼성전자, AI 데이터센터 냉각기업 '모덱서스' 19조에 인수",
    "outlet": "AI타임스",
    "published": "2026-12-09",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/mnews/article/033/0000053945?sid=102",
+   "title": "‘조희대 탄핵 반대’ 50대 남성, 국회 정문서 분신 시도",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.korea.kr/briefing/actuallyView.do?newsId=148977614",
+   "title": "[해명] 2차 공공기관 지방이전 계획의 발표 시기 및 종전부동산 처리 방안은 확정된 바 없습니다.",
+   "outlet": "정책브리핑",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-10",
+   "title": "구글 업무용 제미나이에서 Claude도 써요 · 2026-12-10 AI·개발 뉴스",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-10",

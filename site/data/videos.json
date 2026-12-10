@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-09T14:34:40Z",
- "count": 182,
+ "updated_at": "2026-12-10T06:34:26Z",
+ "count": 183,
  "videos": [
+  {
+   "id": "bvYb-6jiKPM",
+   "title": "AI끼리 대화하는 단톡방 만들기! 무료 + 세팅 쉬움 + 로그인 없음 + PC버전 피클 (셋톡 후기)",
+   "channel": "김동글",
+   "url": "https://www.youtube.com/watch?v=bvYb-6jiKPM",
+   "thumb": "https://i.ytimg.com/vi/bvYb-6jiKPM/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-10",
+   "last_shared": "2026-12-10",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "uE7ewuoxClw",
    "title": "中 마비 환자, 뇌 칩으로 휠체어 조정…뉴럴링크와 기술 경쟁 [뉴스9]",
