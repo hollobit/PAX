@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-11T06:37:15Z",
- "count": 184,
+ "updated_at": "2026-12-11T14:34:55Z",
+ "count": 186,
  "videos": [
+  {
+   "id": "frL0Xr7cLQo",
+   "title": "AI 기강잡는 60대 구청장🎤 존박 맥도날드 랩 패러디, 아침뉴스 받기, 법령 확인, 영상 만들기 [류경기도 하는 AI]",
+   "channel": "류경기TV",
+   "url": "https://www.youtube.com/watch?v=frL0Xr7cLQo",
+   "thumb": "https://i.ytimg.com/vi/frL0Xr7cLQo/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "TjPl2P_8OQ4",
+   "title": "당장 준비하세요. 3년 뒤 세상은 이렇게 바뀝니다 | EBS 넥스트 비전, AI 사피엔스 총정리",
+   "channel": "조코딩 JoCoding",
+   "url": "https://www.youtube.com/watch?v=TjPl2P_8OQ4",
+   "thumb": "https://i.ytimg.com/vi/TjPl2P_8OQ4/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "62MV0nOqSuM",
    "title": "\"새로운 언어로 몰래 대화...이미 인간 통제 벗어나\" / YTN 사이언스",
