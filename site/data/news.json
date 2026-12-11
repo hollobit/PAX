@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-11T14:34:57Z",
- "count": 1821,
+ "updated_at": "2026-12-11T22:34:28Z",
+ "count": 1830,
  "articles": [
+  {
+   "url": "https://www.wikitree.co.kr/articles/1182498",
+   "title": "대전도시공사 'AI 안전비서' 공공기관 혁신성과 우수상 수상",
+   "outlet": "위키트리",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mk.co.kr/news/it/12231979",
+   "title": "앤스로픽, 시키기 전에 먼저 일하는 AI ‘클로드 듀엣’ 정식 출시",
+   "outlet": "매일경제",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.dt.co.kr/article/12099835",
+   "title": "정부조달수출진흥협회, AI 기반 글로벌 공공조달 및 수출 지능화 교육과정 성료",
+   "outlet": "디지털타임스",
+   "published": "2026-12-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43141",
+   "title": "KB금융, 소비자생활협동조합 AI 전환에 10억원 지원…지역사회 디지털 격차 해소",
+   "outlet": "인공지능신문",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+   "title": "오픈AI, 'GPT-6.3 아스트라' 출시...알트먼 \"우리가 돌아왔다\"",
+   "outlet": "AI타임스",
+   "published": "2026-12-12",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
+   "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
+   "outlet": "AI타임스",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218318",
+   "title": "아모데이, 타임 ‘올해의 인물’…2년 연속 AI 주역 선정",
+   "outlet": "AI타임스",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://byline.network/2026/12/11-736",
+   "title": "앤트로픽, 능동형 에이전트 ‘클로드 듀엣’ 전세계 출시",
+   "outlet": "바이라인네트워크",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "http://www.newsband.kr/news/articleView.html?idxno=581536",
+   "title": "아산시, 드론·인공지능 활용한 스마트 행정서비스 실증 완료",
+   "outlet": "뉴스밴드 - 가치를 만드는 뉴스",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261210122700052",
    "title": "경남교육청, 내년 AI교육 선도학교 최대 156곳 지정…사례공유회",
