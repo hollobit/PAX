@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-10T06:34:26Z",
- "count": 183,
+ "updated_at": "2026-12-11T06:37:15Z",
+ "count": 184,
  "videos": [
+  {
+   "id": "62MV0nOqSuM",
+   "title": "\"새로운 언어로 몰래 대화...이미 인간 통제 벗어나\" / YTN 사이언스",
+   "channel": "YTN 사이언스 투데이",
+   "url": "https://www.youtube.com/watch?v=62MV0nOqSuM",
+   "thumb": "https://i.ytimg.com/vi/62MV0nOqSuM/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "bvYb-6jiKPM",
    "title": "AI끼리 대화하는 단톡방 만들기! 무료 + 세팅 쉬움 + 로그인 없음 + PC버전 피클 (셋톡 후기)",

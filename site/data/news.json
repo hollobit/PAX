@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T22:35:45Z",
- "count": 1819,
+ "updated_at": "2026-12-11T06:37:18Z",
+ "count": 1821,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261210122700052",
@@ -94,7 +94,33 @@
    ]
   },
   {
-   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
+   "url": "https://hbr.org/2026/04/dont-let-ai-destroy-the-skills-that-make-your-company-competitive",
+   "title": "Don’t Let AI Destroy the Skills That Make Your Company Competitive",
+   "outlet": "Harvard Business Review",
+   "published": "2026-04-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-11",
+   "title": "Claude로 공개 관측 기록에서 왜소행성 후보 찾아 · 2026-12-11 AI·개발 뉴스",
+   "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
    "title": "알림마당 : KISA 보호나라&KrCERT/CC",
    "outlet": "boho.or.kr",
    "published": "",

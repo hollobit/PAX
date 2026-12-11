@@ -3700,6 +3700,41 @@
     "pip_audit": "2.9.0",
     "llm": "세션 감사 2026-12-05"
    }
+  },
+  {
+   "case_id": "410763dfabe2f525",
+   "axes": {
+    "permission_surface": {
+     "verdict": "주의",
+     "note": "셸 실행 패턴 19건 — 도구 목적 대비 필요성 검토 권장"
+    },
+    "secrets": {
+     "verdict": "통과",
+     "note": "하드코딩 자격증명 패턴 없음"
+    },
+    "supply_chain": {
+     "verdict": "통과",
+     "note": "알려진 High 이상 CVE 없음"
+    },
+    "hygiene": {
+     "verdict": "통과",
+     "note": "MIT·유지보수 미상"
+    },
+    "injection": {
+     "verdict": "통과",
+     "note": "subprocess는 리스트 인자(셸 미경유)로 고정 스크립트·npx kordoc 고정 버전만 실행하고 도구 파라미터가 명령에 들어가지 않음 (근거: alio_sync.py:277, koica_mcp_server.py:323). source·article 파라미터는 파일 경로가 아니라 인덱스 라벨 부분일치로만 쓰임 (근거: koica_search.py:132). 갱신·동기화 도구는 관리 모드에서만 등록 (근거: koica_mcp_server.py:274)"
+    },
+    "data_flow": {
+     "verdict": "통과",
+     "note": "네트워크 대상은 alio.go.kr 규정 수집, huggingface 임베딩 모델 다운로드(sha256 고정), GitHub 갱신뿐 (근거: alio_sync.py:49, semantic_search.py:39). 원격 서버 사용량 집계는 도구 호출 수와 언어 라벨만 저장하고 검색어 원문·IP는 남기지 않음 (근거: usage_stats.py:145)"
+    }
+   },
+   "disclosure": null,
+   "checked_at": "2026-12-11",
+   "tools": {
+    "npm": "11.20.0",
+    "pip_audit": "2.9.0"
+   }
   }
  ]
 }

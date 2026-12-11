@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T07:35:08+09:00",
+ "updated_at": "2026-12-11T15:34:58+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -20796,6 +20796,33 @@
    "runtime_env": "브라우저만",
    "link": "https://codebbakgosu.github.io/krlaw/",
    "id": "b73a79bf63c21e76",
+   "license": "MIT",
+   "license_source": "github",
+   "license_checked": "2026-12-11"
+  },
+  {
+   "task_category": "감사·법무",
+   "tags": [
+    "MCP",
+    "공공기관규정",
+    "알리오",
+    "인용검증"
+   ],
+   "title": "KOICA 규정 MCP — 한국국제협력단 현행 규정 149개·6,400여 조문을 검색·조회하고 인용을 검증하는 원격·로컬 MCP 서버",
+   "case_url": "https://amnotyoung.github.io/koica-reg-mcp/",
+   "org": "공직 커뮤니티",
+   "runtime_env": "MCP·CLI 설정",
+   "summary": "알리오에 공시된 한국국제협력단 현행 규정 149개를 자동 동기화해 키워드와 의미 기반 하이브리드 검색, 조문 본문·별표 조회, 보고서 속 규정 인용의 실존 검증, 규정 간 상호참조 추적을 MCP 도구로 제공한다. 설치 없이 쓰는 원격 서버와 PC에서 돌리는 로컬 서버를 모두 지원하고, 부서 업무분장에서 출발해 관련 규정을 따라가는 규정 지도 프로토타입도 함께 공개했다. 비공식 개인 제작이다.",
+   "network_req": "인터넷 필수",
+   "collected_at": "2026-12-11",
+   "link": "https://github.com/amnotyoung/koica-reg-mcp",
+   "source": "kakao",
+   "date": "2026-05-11",
+   "deployment_env": "인터넷망",
+   "org_type": "커뮤니티",
+   "case_class": "커뮤니티",
+   "model_dependency": "모델 중립(BYO)",
+   "id": "410763dfabe2f525",
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-12-11"

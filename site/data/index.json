@@ -2,18 +2,18 @@
  "generated_at": "2026-12-11",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 725,
+ "total_cases": 726,
  "total_champions": 268,
  "community": {
-  "members": 3144,
-  "kakao_week": 2536,
-  "kakao_total_observed": 86013,
+  "members": 3154,
+  "kakao_week": 2861,
+  "kakao_total_observed": 86338,
   "threads_observed": 500
  },
  "certified_champions": 5,
  "unattributed_cases": 221,
  "ax_distribution": {
-  "AI-Ready": 458,
+  "AI-Ready": 459,
   "AI-Enabled": 230,
   "AX 단계 외": 31,
   "AI-First": 5,
@@ -21,7 +21,7 @@
  },
  "c_axis_mean": 0.97,
  "p_distribution": {
-  "P0": 217,
+  "P0": 218,
   "P1": 479,
   "P2": 29
  },
@@ -31,7 +31,7 @@
   "해외 오픈웨이트(로컬)": 35,
   "혼합": 22,
   "해외 상용 API": 78,
-  "모델 중립(BYO)": 115,
+  "모델 중립(BYO)": 116,
   "국산 독자모델": 8,
   "미상": 40,
   "국산 오픈웨이트": 1
@@ -1100,7 +1100,7 @@
     "specified": 61
    },
    "모델 중립(BYO)": {
-    "n": 115,
+    "n": 116,
     "specified": 15
    },
    "국산 독자모델": {
@@ -2324,15 +2324,15 @@
  "domestic_model_rate": 0.062,
  "local_model_rate": 0.25,
  "model_known": 144,
- "license_tagged": 510,
- "license_stated_rate": 0.514,
+ "license_tagged": 511,
+ "license_stated_rate": 0.515,
  "gitlab_cases": 322,
  "gitlab_mirror_pairs": 44,
  "gitlab_open_rate": 0.137,
- "mcp_cases": 106,
+ "mcp_cases": 107,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 643,
+  "미확인": 644,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2441,7 +2441,7 @@
    ]
   },
   "github": {
-   "count": 213,
+   "count": 214,
    "starred": 207,
    "stars_sum": 992293,
    "maintenance": {
@@ -2535,7 +2535,7 @@
  },
  "license_distribution": {
   "명시 없음": 248,
-  "MIT": 167,
+  "MIT": 168,
   "Apache-2.0": 48,
   "Other": 23,
   "AGPL-3.0": 5,
@@ -2557,7 +2557,7 @@
    "gitlab": 179
   },
   "MIT": {
-   "github": 99,
+   "github": 100,
    "gitlab": 67
   },
   "Apache-2.0": {
@@ -2619,8 +2619,8 @@
  },
  "license_by_source": {
   "github": {
-   "total": 198,
-   "stated": 147
+   "total": 199,
+   "stated": 148
   },
   "github-pages": {
    "total": 25,
@@ -2632,12 +2632,12 @@
   }
  },
  "mcp_stats": {
-  "total": 106,
+  "total": 107,
   "official": 4,
   "unofficial": 56,
   "roles": {
    "Planned": 1,
-   "Server": 92,
+   "Server": 93,
    "Client/Host": 7,
    "Unknown/None": 6
   },
@@ -2645,7 +2645,7 @@
    "C0": 69,
    "C2": 12,
    "C3": 1,
-   "C1": 24
+   "C1": 25
   },
   "maintenance": {
    "정체": 33,
