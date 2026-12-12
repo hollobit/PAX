@@ -1,7 +1,137 @@
 {
- "updated_at": "2026-12-12T14:34:40Z",
- "count": 1834,
+ "updated_at": "2026-12-12T22:34:23Z",
+ "count": 1844,
  "articles": [
+  {
+   "url": "https://zdnet.co.kr/view?no=20261213041014",
+   "title": "슈퍼마이크로, DCBBS 선제 관리 서비스에 SuperCloud Software Suite와 AI 기반 운영을 통합해 GPU 및 AI 인프라 가동률 99.9% 보장",
+   "outlet": "zdnet.co.kr",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.sijung.co.kr/news/articleView.html?idxno=443537",
+   "title": "광진구, AI·원스톱 행정으로 행안부 우수상…\"어느 부서 가야 하나\" 핑퐁 민원 없앴다",
+   "outlet": "시정일보",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.koreapost.co.kr/news/articleView.html?idxno=90649",
+   "title": "[특집/AI 시대, 새롭게 뜨는 유망산업 제12편: 콘텐츠·게임·문화기술] 제작 문턱 낮아진 K콘텐츠…AI로 해외 진출 넓히고 저작권 과제 풀어야",
+   "outlet": "코리아포스트 한글판",
+   "published": "2026-12-12",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612111106333315",
+   "title": "승강기안전공단, NIA 'AI윤리 확인마크' 획득",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.dt.co.kr/article/12100253",
+   "title": "李대통령 “외산 의존 않는 ‘모두의 AI’, 함께 잘 키워가자”",
+   "outlet": "디지털타임스",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218364",
+   "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
+   "outlet": "AI타임스",
+   "published": "2026-12-12",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218359",
+   "title": "메타, '뮤즈' 기업용 기능 강화...어도비·허브스팟 연동에 유료 구독도 추진",
+   "outlet": "AI타임스",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218346",
+   "title": "구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입",
+   "outlet": "AI타임스",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218326",
+   "title": "정부, 국가직무능력표준 개발에 AI 활용 추진…전문가가 검토·승인",
+   "outlet": "AI타임스",
+   "published": "2026-12-12",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://naver.me/xHEGADR5",
+   "title": "이재용 회장 딸 이원주, 첫 직장은 구글…실리콘밸리서 근무",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/amp/view/AKR20261211172000017",
    "title": "\"이번 역은 라이너 AI역\"…홍대입구역에 역명 병기한다",
