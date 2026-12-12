@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-12T06:34:52Z",
- "count": 1832,
+ "updated_at": "2026-12-12T14:34:40Z",
+ "count": 1834,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/amp/view/AKR20261211172000017",
+   "title": "\"이번 역은 라이너 AI역\"…홍대입구역에 역명 병기한다",
+   "outlet": "연합뉴스",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.wikitree.co.kr/articles/1182498",
    "title": "대전도시공사 'AI 안전비서' 공공기관 혁신성과 우수상 수상",
@@ -85,6 +98,19 @@
    "title": "아모데이, 타임 ‘올해의 인물’…2년 연속 AI 주역 선정",
    "outlet": "AI타임스",
    "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again",
+   "title": "NASA’s Voyager 1 Sending Data to Earth Again",
+   "outlet": "NASA Science",
+   "published": "2026-12-10",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-12",
@@ -263,7 +289,7 @@
    ]
   },
   {
-   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
    "title": "알림마당 : KISA 보호나라&KrCERT/CC",
    "outlet": "boho.or.kr",
    "published": "",
