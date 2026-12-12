@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-11T22:34:28Z",
- "count": 1830,
+ "updated_at": "2026-12-12T06:34:52Z",
+ "count": 1832,
  "articles": [
   {
    "url": "https://www.wikitree.co.kr/articles/1182498",
@@ -94,10 +94,36 @@
    ]
   },
   {
+   "url": "https://roboco.io/posts/ai-cloud-security",
+   "title": "AI가 바꾼 공격의 경제학, 클라우드가 바꾸는 방어 비용",
+   "outlet": "ROBOCO",
+   "published": "2026-12-12",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://byline.network/2026/12/11-736",
    "title": "앤트로픽, 능동형 에이전트 ‘클로드 듀엣’ 전세계 출시",
    "outlet": "바이라인네트워크",
    "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-12",
+   "last_shared": "2026-12-12",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-12",
+   "title": "영상과 소리를 직접 읽는 OpenAI의 새 GPT · 2026-12-12 AI·개발 뉴스",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-12",
@@ -237,7 +263,7 @@
    ]
   },
   {
-   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
    "title": "알림마당 : KISA 보호나라&KrCERT/CC",
    "outlet": "boho.or.kr",
    "published": "",
