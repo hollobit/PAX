@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T15:34:58+09:00",
+ "updated_at": "2026-12-13T15:34:05+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -20826,6 +20826,27 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-12-11"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "KoASRBench — 한국어 음성인식 모델 11종을 실사용 조건으로 비교하는 공개 벤치마크",
+   "source": "kakao",
+   "case_class": "참고",
+   "link": "https://huggingface.co/datasets/schift-io/KoASRBench",
+   "summary": "한국어 음성인식(STT) 모델을 실제 체감에 가깝게 비교하도록 4,864문항으로 새로 설계한 공개 데이터셋이다. 사전학습에 쓰였을 리 없는 최신 국회 청문회 음성, 배경 소음만 있는 구간의 환각 측정, 매장 소음·방언·도로명 주소·의료 문항을 넣었고, 상용·오픈소스 11개 모델의 축별 성능과 가격을 함께 정리했다. 기관이 민원 응대·회의록용 STT를 고를 때 참고할 수 있다.",
+   "task_category": "데이터·통계",
+   "org_type": "민간(참고)",
+   "collected_at": "2026-12-13",
+   "tags": [
+    "음성인식",
+    "벤치마크",
+    "STT",
+    "오픈데이터"
+   ],
+   "org": "Schift(민간 개발팀)",
+   "id": "175367619a3799dc",
+   "model_dependency": "없음(비LLM)",
+   "runtime_env": "설치 필요"
   }
  ]
 }

@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-11T14:34:55Z",
- "count": 186,
+ "updated_at": "2026-12-13T06:36:02Z",
+ "count": 187,
  "videos": [
+  {
+   "id": "w_tMaiqM7ZE",
+   "title": "AI 일자리 대체, 우리나라는 가장 안전한데 가장 겁먹고 있다 왜 그럴까?",
+   "channel": "Alex AI",
+   "url": "https://www.youtube.com/watch?v=w_tMaiqM7ZE",
+   "thumb": "https://i.ytimg.com/vi/w_tMaiqM7ZE/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "frL0Xr7cLQo",
    "title": "AI 기강잡는 60대 구청장🎤 존박 맥도날드 랩 패러디, 아침뉴스 받기, 법령 확인, 영상 만들기 [류경기도 하는 AI]",

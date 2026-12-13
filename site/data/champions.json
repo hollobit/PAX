@@ -8197,6 +8197,12 @@
    "title": "서울소방GPT — 소방업무 AI 활용 사례와 학습 자료를 모은 서울소방 AI 동호회 지식 아카이브",
    "org": "서울소방 AI 동호회",
    "url": "https://119gpt.app"
+  },
+  {
+   "id": "175367619a3799dc",
+   "title": "KoASRBench — 한국어 음성인식 모델 11종을 실사용 조건으로 비교하는 공개 벤치마크",
+   "org": "Schift(민간 개발팀)",
+   "url": "https://huggingface.co/datasets/schift-io/KoASRBench"
   }
  ]
 }
