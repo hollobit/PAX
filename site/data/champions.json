@@ -488,10 +488,11 @@
    "category": "공직(소속 미상)",
    "category_basis": "cases",
    "cases": [
+    "8373158ef0670b9b",
     "3656be444980ddb5"
    ],
    "stats": {
-    "case_count": 1,
+    "case_count": 2,
     "top_ax": 2,
     "stars": 0
    }
@@ -5954,6 +5955,8 @@
    "category_basis": "affiliation",
    "cases": [
     "240929fb7c290c6e",
+    "7f3158c955cfb337",
+    "f11c5798ed99989f",
     "e52c133c58d0bc77",
     "389159eba8d1a308",
     "aef95509b7611c96",
@@ -5964,7 +5967,7 @@
     "7868cf416d6fe407"
    ],
    "stats": {
-    "case_count": 9,
+    "case_count": 11,
     "top_ax": 1,
     "stars": 0
    }

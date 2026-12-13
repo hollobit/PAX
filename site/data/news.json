@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T12:08:09Z",
- "count": 1848,
+ "updated_at": "2026-12-13T14:38:53Z",
+ "count": 1849,
  "articles": [
   {
    "url": "https://zdnet.co.kr/view?no=20261213041014",
@@ -58,6 +58,19 @@
    "url": "https://www.dt.co.kr/article/12100253",
    "title": "李대통령 “외산 의존 않는 ‘모두의 AI’, 함께 잘 키워가자”",
    "outlet": "디지털타임스",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.cgcouncil.com/news/articleView.html?idxno=212",
+   "title": "서울시 공무원시험 95점 이상 고득점자 최대 4,700% 급증… “AI 부정행위 전수점검·답안 보존 시급”",
+   "outlet": "CG지방의정",
    "published": "2026-12-13",
    "kind": "기사",
    "shares": 1,

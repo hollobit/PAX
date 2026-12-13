@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11",
+ "generated_at": "2026-12-13",
  "summary": {
-  "total": 107,
+  "total": 108,
   "counts": {
-   "주의": 83,
+   "주의": 84,
    "양호": 14,
    "부분 검증": 9,
    "미검증": 1
@@ -2812,6 +2812,40 @@
     "data_flow": {
      "verdict": "통과",
      "note": "네트워크 대상은 alio.go.kr 규정 수집, huggingface 임베딩 모델 다운로드(sha256 고정), GitHub 갱신뿐 (근거: alio_sync.py:49, semantic_search.py:39). 원격 서버 사용량 집계는 도구 호출 수와 언어 라벨만 저장하고 검색어 원문·IP는 남기지 않음 (근거: usage_stats.py:145)"
+    }
+   },
+   "dynamic": null,
+   "overall": "주의"
+  },
+  {
+   "case_id": "8373158ef0670b9b",
+   "title": "체육 규정 MCP — 체육 단체 149곳의 공식 규정 2,359건을 AI로 검색·비교하는 원격 MCP 서버",
+   "stars": null,
+   "checked_at": "2026-12-13",
+   "axes": {
+    "permission_surface": {
+     "verdict": "주의",
+     "note": "셸 실행 패턴 6건 — 도구 목적 대비 필요성 검토 권장"
+    },
+    "secrets": {
+     "verdict": "통과",
+     "note": "하드코딩 자격증명 패턴 없음"
+    },
+    "supply_chain": {
+     "verdict": "통과",
+     "note": "알려진 High 이상 CVE 없음"
+    },
+    "hygiene": {
+     "verdict": "통과",
+     "note": "MIT(LICENSE 파일 확인)·유지보수 미상"
+    },
+    "injection": {
+     "verdict": "통과",
+     "note": "검색어는 영문·숫자·한글 토큰만 남겨 FTS 구문으로 감싸고 모든 값은 바인딩 파라미터로 넘김 — f-string은 고정 절만 조립 (근거: rules_service.py:523, rules_service.py:657, rules_service.py:782). 도구 4개 모두 읽기 전용 주석 (근거: mcp_server.py:183). 셸 실행은 서버 경로가 아닌 규정 수집용 파서에만 있고 리스트 인자로 고정 명령을 실행 (근거: parser.py:88, parser.py:309)"
+    },
+    "data_flow": {
+     "verdict": "주의",
+     "note": "외부 요청은 자기 저장소 GitHub Releases의 규정 DB 다운로드뿐이며 해시 고정 없이 SQLite 형식만 확인 (근거: mcp_server.py:318, mcp_server.py:359). 사용량 집계는 메모리에만 두지만, 조회에 실패한 단체명 입력 앞 40자를 모아 공개 상태 점검 응답에 노출함 — 입력 일부가 제3자에게 보일 수 있어 집계 항목 비공개를 권장 (근거: mcp_server.py:91, mcp_server.py:156)"
     }
    },
    "dynamic": null,

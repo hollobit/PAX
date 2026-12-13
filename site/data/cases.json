@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T21:07:23+09:00",
+ "updated_at": "2026-12-13T23:34:38+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -21586,6 +21586,83 @@
    "license_source": "github",
    "license_checked": "2026-12-13",
    "thumb_v": 1797163679
+  },
+  {
+   "link": "https://hollobit.github.io/2027bm/",
+   "tags": [
+    "게임",
+    "정책체험",
+    "기본사회",
+    "전망"
+   ],
+   "summary": "AI 2027 전망 대시보드의 자료를 바탕으로 만든 브라우저 보드게임이다. 직업과 국가 투자 전략을 고르고 주사위를 굴려 칸을 돌며, 어떤 선택이 AI 기본사회를 더 잘 만드는지 겨루는 방식으로 정책 선택의 효과를 체험하게 한다. 코딩 AI로 30분 만에 만든 결과물이라고 밝혔다.",
+   "title": "AI 2027 기본사회 마블 — 2027 전망 자료를 바탕으로 AI 기본사회 정책을 고르며 노는 보드게임",
+   "case_class": "참고",
+   "source": "kakao",
+   "collected_at": "2026-12-13",
+   "org": "공직 현장(개인 개발)",
+   "case_url": "https://github.com/hollobit/2027bm",
+   "task_category": "기획·정책",
+   "runtime_env": "브라우저만",
+   "date": "2026-12-13",
+   "org_type": "공직 개인",
+   "id": "7f3158c955cfb337",
+   "model_dependency": "없음(비LLM)",
+   "license": "명시 없음",
+   "license_source": "github",
+   "license_checked": "2026-12-13",
+   "thumb_v": 1797172593
+  },
+  {
+   "link": "https://hollobit.github.io/simAIDC/",
+   "tags": [
+    "AIDC",
+    "시뮬레이터",
+    "게임",
+    "입지분석"
+   ],
+   "summary": "앞서 만든 AIDC 입지 시뮬레이터의 전력망·용수 등 데이터를 바탕으로, AI 데이터센터와 도시를 직접 배치해 보는 도시 건설 시뮬레이션 게임이다. 입지 조건이 데이터센터 운영에 주는 영향을 게임으로 체험하게 하며, 코딩 AI로 30분가량 만에 만들었다고 밝혔다.",
+   "title": "simAIDC — AIDC 입지 데이터로 AI 데이터센터 도시를 지어 보는 건설 시뮬레이터",
+   "case_class": "참고",
+   "source": "kakao",
+   "collected_at": "2026-12-13",
+   "org": "공직 현장(개인 개발)",
+   "case_url": "https://github.com/hollobit/simAIDC",
+   "task_category": "시설·안전",
+   "runtime_env": "브라우저만",
+   "date": "2026-12-13",
+   "org_type": "공직 개인",
+   "id": "f11c5798ed99989f",
+   "model_dependency": "없음(비LLM)",
+   "license": "명시 없음",
+   "license_source": "github",
+   "license_checked": "2026-12-13",
+   "thumb_v": 1797172596
+  },
+  {
+   "link": "https://github.com/chohangul91-hash/kr-sports-rules-mcp",
+   "tags": [
+    "MCP",
+    "규정검색",
+    "체육",
+    "RAG"
+   ],
+   "summary": "대한체육회·대한장애인체육회와 회원종목단체, 국제연맹, 도핑방지기구의 규정을 모아 조항·별표·부칙 단위로 나눠 AI가 검색·조회·비교하게 하는 MCP 서버다. 단체 홈페이지마다 흩어진 HWP·PDF 규정집을 한곳에 모았고, 원격 주소 하나로 AI 도구에 연결하며 모든 도구는 읽기 전용이다.",
+   "title": "체육 규정 MCP — 체육 단체 149곳의 공식 규정 2,359건을 AI로 검색·비교하는 원격 MCP 서버",
+   "case_class": "커뮤니티",
+   "source": "kakao",
+   "collected_at": "2026-12-13",
+   "org": "공직 커뮤니티",
+   "case_url": "https://kr-sports-rules-mcp.onrender.com/mcp",
+   "task_category": "감사·법무",
+   "runtime_env": "MCP·CLI 설정",
+   "date": "2026-12-13",
+   "org_type": "커뮤니티",
+   "id": "8373158ef0670b9b",
+   "model_dependency": "모델 중립(BYO)",
+   "license": "MIT",
+   "license_source": "github",
+   "license_checked": "2026-12-13"
   }
  ]
 }
