@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-13T14:38:53Z",
- "count": 1849,
+ "updated_at": "2026-12-13T22:40:14Z",
+ "count": 1858,
  "articles": [
+  {
+   "url": "https://www.seoul.co.kr/news/economy/2026/12/13/20261213500097",
+   "title": "전남광주, 반도체 팹·AI데이터센터·냉각장비 제조공장까지 한 곳에 ‘집적’",
+   "outlet": "서울신문",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25487210",
+   "title": "AI 돌릴 ‘물 인프라’ 24조 드는데…수자원공사, 1000억 적자 비상",
+   "outlet": "중앙일보",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612131201068876",
+   "title": "중남미 4개국에 협력사절단…AI정부·공공행정 혁신 성과 소개",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612131158482876",
+   "title": "행안부, 아르헨티나·우루과이와 AI 정부·재난관리 협력 확대",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+   "title": "SKT, 뉴립스·CIKM서 초개인화 AI 추천 논문 잇따라 채택",
+   "outlet": "AI타임스",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218389",
+   "title": "미드저니, 'V9' 출시...이미지 생성에 '추론 모드' 본격 도입",
+   "outlet": "AI타임스",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218380",
+   "title": "오픈AI, 수학 난제 증명 논문 12편 공개…앤트로픽과 다른 해법 제시",
+   "outlet": "AI타임스",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218350",
+   "title": "엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연",
+   "outlet": "AI타임스",
+   "published": "2026-12-11",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://knnews.co.kr/news/articleView.php?idxno=1557383",
+   "title": "'AI 비서' 민원 전화에 도내 지자체 진땀",
+   "outlet": "경남신문",
+   "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://zdnet.co.kr/view?no=20261213041014",
    "title": "슈퍼마이크로, DCBBS 선제 관리 서비스에 SuperCloud Software Suite와 AI 기반 운영을 통합해 GPU 및 AI 인프라 가동률 99.9% 보장",

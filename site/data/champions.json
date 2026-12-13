@@ -8207,6 +8207,12 @@
    "title": "KoASRBench — 한국어 음성인식 모델 11종을 실사용 조건으로 비교하는 공개 벤치마크",
    "org": "Schift(민간 개발팀)",
    "url": "https://huggingface.co/datasets/schift-io/KoASRBench"
+  },
+  {
+   "id": "49f0d5cc90b48d0a",
+   "title": "법령 개정 영향 분석 실험 Law Semantic Diff — 법령 5,643건 참조 그래프와 형식 검증",
+   "org": "민간 개발자(개인)",
+   "url": "https://github.com/serithemage/law-semantic-diff"
   }
  ]
 }

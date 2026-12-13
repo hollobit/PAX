@@ -18506,5 +18506,33 @@
   "resilience": "GitHub 공개(MIT), 규정 동기화 워크플로, 로컬 실행 대안",
   "post_url": "",
   "service_url": "https://kr-sports-rules-mcp.onrender.com/mcp"
+ },
+ {
+  "m": "해당 없음",
+  "m_name": "비-MCP 사례",
+  "native_scope": "해당 없음",
+  "mcp_role": "Unknown/None",
+  "gate": "상위 관문 미충족/해당 없음",
+  "feedback": "미확인",
+  "post_url": "",
+  "scope": "External",
+  "ax_prev": "AI-Enabled",
+  "ax": "AI-Enabled",
+  "s": "S2",
+  "s_name": "Workflow",
+  "c": "C1",
+  "c_name": "결과 제공",
+  "status": "Prototype",
+  "risk": "R0 최소",
+  "human": "해당 없음",
+  "evidence": "E2 화면·서비스 확인",
+  "confidence": "중간",
+  "no": 734,
+  "id": "49f0d5cc90b48d0a",
+  "org": "민간 개발자(개인)",
+  "title": "법령 개정 영향 분석 실험 Law Semantic Diff — 법령 5,643건 참조 그래프와 형식 검증",
+  "service_url": "https://serithemage.github.io/law-semantic-diff/",
+  "rationale": "법령 참조 그래프 탐색·LLM 형식 명세 생성·Z3 반례 검증을 잇는 연구용 파이프라인이라 S2/C1이다. 공개 결과 페이지와 저장소·데이터로 실험을 확인했으나 독립 법률 전문가 평가를 거치지 않은 가상 실험이고 공공 현장 사용 근거는 없어 참고 사례로 둔다.",
+  "resilience": "미확인(연구용 프로토타입)"
  }
 ]
