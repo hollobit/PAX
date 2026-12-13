@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T06:36:05Z",
- "count": 1847,
+ "updated_at": "2026-12-13T12:08:09Z",
+ "count": 1848,
  "articles": [
   {
    "url": "https://zdnet.co.kr/view?no=20261213041014",
@@ -163,6 +163,19 @@
    "title": "구글 음성 인식 AI, 93개 언어와 긴 녹음 지원 · 2026-12-13 AI·개발 뉴스",
    "outlet": "Mrbaeksang",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "http://www.hellodd.com/news/articleView.html?idxno=114210",
+   "title": "\"과학 생태계 활성화 위해 협력\" 과학 청년 한 목소리각자의 연구실 넘어 하나로···\"연구 현장 발신도 중요\"",
+   "outlet": "헬로디디",
+   "published": "2026-12-13",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-13",
@@ -458,7 +471,7 @@
    ]
   },
   {
-   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
    "title": "알림마당 : KISA 보호나라&KrCERT/CC",
    "outlet": "boho.or.kr",
    "published": "",

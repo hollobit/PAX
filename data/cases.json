@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T15:34:05+09:00",
+ "updated_at": "2026-12-13T21:07:23+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -20847,6 +20847,31 @@
    "id": "175367619a3799dc",
    "model_dependency": "없음(비LLM)",
    "runtime_env": "설치 필요"
+  },
+  {
+   "date": "2026-12-13",
+   "runtime_env": "브라우저만",
+   "link": "https://hollobit.github.io/AI2027/",
+   "source": "kakao",
+   "org_type": "공직 개인",
+   "title": "AI 2027 전망 대시보드 — 전망 자료 2,246건을 분석해 2027년 AI 전망 1,028건에 확률을 매긴 대시보드",
+   "task_category": "기획·정책",
+   "collected_at": "2026-12-13",
+   "case_url": "https://github.com/hollobit/AI2027",
+   "org": "공직 현장(개인 개발)",
+   "tags": [
+    "전망",
+    "정책",
+    "대시보드",
+    "AI협업예측"
+   ],
+   "case_class": "참고",
+   "summary": "국내외 기관의 전망 자료를 AI와 함께 수집·구조화해 2027년 AI 전망 1,028건을 26개 주제와 시나리오로 정리하고, 전망마다 확률과 근거를 붙인 대시보드다. 1년 전 모은 2026년 예측 61건의 실현도를 다시 채점한 회고를 함께 실었고, 국가 정책·소버린 AI·국방·표준화 등 공공 정책 주제를 포함한다. 검색·순위·연관 맵과 보고서 내려받기(PDF·Word·EPUB)를 제공한다.",
+   "id": "240929fb7c290c6e",
+   "model_dependency": "없음(비LLM)",
+   "license": "명시 없음",
+   "license_source": "github",
+   "license_checked": "2026-12-13"
   }
  ]
 }

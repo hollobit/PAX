@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T06:36:02Z",
- "count": 187,
+ "updated_at": "2026-12-13T12:08:08Z",
+ "count": 188,
  "videos": [
   {
    "id": "w_tMaiqM7ZE",
@@ -8,6 +8,19 @@
    "channel": "Alex AI",
    "url": "https://www.youtube.com/watch?v=w_tMaiqM7ZE",
    "thumb": "https://i.ytimg.com/vi/w_tMaiqM7ZE/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-13",
+   "last_shared": "2026-12-13",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "8lmlrMgf92M",
+   "title": "대한민국은 AI로 돈을 버는가? 쓰는가? 한국 월 구독료 1,795억 원의 행방 | Astra 6.3으로 만든 영상",
+   "channel": "Alex AI",
+   "url": "https://www.youtube.com/watch?v=8lmlrMgf92M",
+   "thumb": "https://i.ytimg.com/vi/8lmlrMgf92M/mqdefault.jpg",
    "shares": 1,
    "first_shared": "2026-12-13",
    "last_shared": "2026-12-13",
