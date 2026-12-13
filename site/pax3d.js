@@ -1,7 +1,7 @@
 // 3D PAX — 미니어처 대한민국에서 공공AX 사례를 탐험하는 화면.
 // 3D는 덧입힌 층이다: WebGL이 없어도 오른쪽 목록(검색·축 → 값 → 사례 → 상세 링크)만으로 전부 쓸 수 있다.
 import { el, fetchJson } from './pax-dom.js?v=b57d2715';
-import { buildAxes, placeText, TASK_COLORS, SHAPES, SEATS, caseTargetUrl } from './pax3d-data.js?v=ad30f399';
+import { buildAxes, placeText, TASK_COLORS, SHAPES, SEATS, caseTargetUrl } from './pax3d-data.js?v=2b395fc6';
 import { VILLAGE_KINDS } from './pax3d-village-plan.js?v=9eb236cc';
 import { createTour } from './pax3d-tour.js?v=9e8d6421';
 import { loadBookmarks, toggleBookmark, onBookmarksChanged } from './pax-bookmarks.js?v=c1fdc503';
@@ -142,7 +142,7 @@ async function main() {
   }
   const tip = $('#pax3d-tip');
   try {
-    const { createWorld } = await import('./pax3d-world.js?v=4f96d1cc');
+    const { createWorld } = await import('./pax3d-world.js?v=3af61412');
     // 실제 지형(수치표고) — 못 받으면 평평한 판으로 그대로 간다
     const terrain = await import('./pax3d-terrain.js?v=a3bd09aa').then((t) => t.loadTerrain()).catch(() => null);
     world = createWorld($('#pax3d-canvas'), {

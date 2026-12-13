@@ -1,7 +1,7 @@
 // 3D PAX 미니어처 세계 — 시도 지형·시군구 경계·실제 지도 타일, 사례 건물, 카메라와 선택.
 import * as THREE from 'three';
 import { toon, signSprite, createPostPass } from './pax3d-look.js?v=a66df86b';
-import { ISLANDS, SEATS, TASK_COLORS, FALLBACK_COLOR, shapeOf, cityKeyOf } from './pax3d-data.js?v=ad30f399';
+import { ISLANDS, SEATS, TASK_COLORS, FALLBACK_COLOR, shapeOf, cityKeyOf } from './pax3d-data.js?v=2b395fc6';
 import { buildingGeometries, mountains, trees, clouds, pin, dokdo } from './pax3d-props.js?v=83d5cb9b';
 import {
   LAND_H, project, unproject, toWorld, projectPolys, rng, inPolys, polysArea, randomIn, scatter, blobRing,
@@ -12,7 +12,7 @@ import { MODES, skyTexture as citySky, sunDirection } from './city3d/js/modes.js
 import { createLandmarkFlight } from './city3d/js/flight.js?v=21b1fb25';
 import { createCityLayer } from './pax3d-city.js?v=c99e972d';
 import { createStage, HOME } from './pax3d-stage.js?v=749c5dd6';
-import { groupCases } from './pax3d-places.js?v=2ac2ccfb';
+import { groupCases } from './pax3d-places.js?v=7536d03e';
 import { villageKind, planVillage } from './pax3d-village-plan.js?v=9eb236cc';
 import { VILLAGE_SIZE, KIND_TOP, villageGeometries, villageMaterial, villageDecor } from './pax3d-village.js?v=482aaf45';
 

@@ -23,6 +23,10 @@ POST_HOST = re.compile(
     r"^https?://([\w.-]+\.)?(threads\.com|threads\.net|twitter\.com|x\.com"
     r"|facebook\.com|instagram\.com|brunch\.co\.kr|blog\.naver\.com)/", re.I)
 
+# MCP 접속 주소(경로가 /mcp·/sse로 끝남)는 AI 클라이언트가 붙는 곳이지 사람이 볼 화면이 아니다 —
+# 브라우저로 열면 이벤트 스트림이 열리거나 오류가 나서 썸네일도 실패한다. 저장소보다 뒤로 미룬다.
+MCP_ENDPOINT = re.compile(r"^https?://[^?#]+/(mcp|sse)/?([?#].*)?$", re.I)
+
 SLOTS = ("case_url", "link", "mirror_url")
 
 
@@ -39,16 +43,23 @@ def is_post(url: str) -> bool:
     return bool(url) and bool(POST_HOST.match(url))
 
 
+def is_mcp_endpoint(url: str) -> bool:
+    return bool(url) and bool(MCP_ENDPOINT.match(url))
+
+
 def preferred_url(case: dict) -> str | None:
-    """대표 주소. 운영 사이트 > 저장소 순이며, 게시물 주소는 쓰지 않는다.
+    """대표 주소. 운영 사이트 > 저장소 > MCP 접속 주소 순이며, 게시물 주소는 쓰지 않는다.
 
     같은 등급 안에서는 case_url → link → mirror_url 순서를 지킨다(기존 관행)."""
     slots = [case.get(k) for k in SLOTS]
     urls = [u for u in slots if isinstance(u, str) and u.startswith("https://")]
     if not urls:
         return None
-    live = [u for u in urls if not is_repo(u) and not is_post(u)]
+    live = [u for u in urls if not is_repo(u) and not is_post(u) and not is_mcp_endpoint(u)]
     if live:
         return live[0]
     repos = [u for u in urls if is_repo(u)]
-    return repos[0] if repos else None
+    if repos:
+        return repos[0]
+    endpoints = [u for u in urls if is_mcp_endpoint(u)]
+    return endpoints[0] if endpoints else None

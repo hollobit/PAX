@@ -112,7 +112,7 @@ export function placeText(loc) {
 }
 
 // 대표 주소 규칙은 메인 목록과 같은 공용 모듈에 있다(3D 쪽 import를 바꾸지 않도록 다시 내보낸다).
-export { caseTargetUrl } from './pax-urls.js?v=1e5e0b4f';
+export { caseTargetUrl } from './pax-urls.js?v=2e902e4e';
 
 function ministryMatcher(kws, affMap) {
   return (c) => kws.some((k) => (c.org || '').includes(k) || (affMap.get(c.id) || '').includes(k));

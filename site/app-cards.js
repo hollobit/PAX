@@ -3,7 +3,7 @@
 //        bookmarkButton(c), onSort(key), onTag(tag) }
 // 사례 데이터는 전부 textContent·createElement로 넣는다 — innerHTML에 문자열로 잇지 않는다(XSS 방지).
 import { el } from './pax-dom.js?v=b57d2715';
-import { caseTargetUrl } from './pax-urls.js?v=1e5e0b4f';
+import { caseTargetUrl } from './pax-urls.js?v=2e902e4e';
 import { ORG_TYPE_BADGE_CLASS } from './app-constants.js?v=60a81688';
 
 export function siteHostname(c) {
