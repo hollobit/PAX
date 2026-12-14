@@ -60,8 +60,11 @@ def validate_case(case: dict) -> list[str]:
                 not isinstance(link, str) or not link.startswith("https://")):
             errors.append("kakao 사례의 link는 null 또는 https:// URL이어야 합니다")
     else:  # threads
-        if not isinstance(case["link"], str) or not _THREADS_LINK_RE.match(case["link"]):
-            errors.append("threads 사례의 link는 threads.com/net URL이어야 합니다")
+        # 원문 게시물 링크를 내린 사례(사용자 지시)는 null — 출처 표기만 남는다.
+        link = case["link"]
+        if link is not None and (
+                not isinstance(link, str) or not _THREADS_LINK_RE.match(link)):
+            errors.append("threads 사례의 link는 null 또는 threads.com/net URL이어야 합니다")
 
     for field in ("date", "collected_at"):
         if not isinstance(case[field], str) or not _DATE_RE.match(case[field]):

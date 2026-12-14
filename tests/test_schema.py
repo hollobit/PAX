@@ -42,6 +42,11 @@ def test_threads_link_must_be_threads_url():
     assert any("link" in e for e in errors)
 
 
+def test_threads_case_with_null_link_passes():
+    # 작성자 요청 등으로 원문 게시물 링크를 내린 Threads 사례 — 출처 표기만 남긴다.
+    assert validate_case(make_case(source="threads", link=None)) == []
+
+
 def test_bad_date_format_rejected():
     errors = validate_case(make_case(date="2026/08/05"))
     assert any("date" in e for e in errors)
