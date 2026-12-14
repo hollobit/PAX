@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-14T14:34:19Z",
- "count": 1866,
+ "updated_at": "2026-12-14T22:34:14Z",
+ "count": 1874,
  "articles": [
+  {
+   "url": "https://www.ynamnews.co.kr/news/articleView.html?idxno=150192",
+   "title": "AI 데이터 제공·개방부터 활용까지… NIA, 우수 기여자·성과 시상",
+   "outlet": "영남신문 | 경남·경북·영남지역 뉴스",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/PYH20261214155000013",
+   "title": "AI·미디어 교육 정책 및 법안 제정 국회 공청회 참석한 정근식 교육감",
+   "outlet": "연합뉴스",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261214137600062",
+   "title": "'1조원 규모' 강원 의료 AI 산업화 거점 조성…국회와 맞손",
+   "outlet": "연합뉴스",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612140909443270",
+   "title": "세종시, AI 행정서비스 9종 자체 개발…\"실증특구 조성\"",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43221",
+   "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구축",
+   "outlet": "인공지능신문",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43217",
+   "title": "PC와 웹 오가며 업무 처리하는 AI 비서…이스트소프트, ‘알비서’ 베타 출시",
+   "outlet": "인공지능신문",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218444",
+   "title": "오픈AI, '스카이다이브' 공개...컴퓨터 제어 속도 최대 26배 높여",
+   "outlet": "AI타임스",
+   "published": "2026-12-15",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218432",
+   "title": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류",
+   "outlet": "AI타임스",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261214060351017",
    "title": "모두의 AI 첫 공개…\"전국민 넘어 세계인 쓰는 플랫폼으로\"(종합)",
