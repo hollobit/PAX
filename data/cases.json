@@ -16243,7 +16243,7 @@
    "link": "https://www.threads.com/@dev._.jay/post/DVvxCKogRAV",
    "summary": "열린국회정보와 공공데이터포털 자료로 국회 법안의 발의·표결 참여·처리 결과를 기록하고, 오늘의 쟁점 법안 설명과 최근 통과 법안, 의원별 활동 순위, 통과 법안이 분야별로 바꾸는 내용을 보여 주는 비영리 공익 서비스다. 공동발의로 의원 간 연대를 분석하는 기능도 개발하고 있다.",
    "model_dependency": "미상",
-   "case_url": "https://legislative-archive.codism.co.kr/",
+   "case_url": "https://poli-ranker.codism.co.kr/",
    "task_category": "기획·정책",
    "id": "972d8e29171b8304",
    "link_ok": true,

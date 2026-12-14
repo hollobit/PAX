@@ -13771,7 +13771,7 @@
   "gate": "상위 관문 미충족/해당 없음",
   "feedback": "미확인",
   "post_url": "https://www.threads.com/@dev._.jay/post/DVvxCKogRAV",
-  "service_url": "https://legislative-archive.codism.co.kr/",
+  "service_url": "https://poli-ranker.codism.co.kr/",
   "rationale": "국회 공공 API로 의안·표결·의원 정보를 모아 쟁점 설명·통과 법안 영향·의원 순위로 가공해 보여 주는 S2/C1 서비스다. 쟁점 설명 생성에 LLM을 쓰는지는 확인되지 않아 AI-Ready로 두며, 공공 의정 데이터를 시민 눈높이로 재구성한 참고 사례다. 운영 주체와 데이터 갱신 주기는 미확인이다.",
   "resilience": "미확인(개인 운영 지속 여부)"
  },

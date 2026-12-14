@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T22:51:52Z",
- "count": 1858,
+ "updated_at": "2026-12-14T02:22:12Z",
+ "count": 1863,
  "articles": [
   {
    "url": "https://www.seoul.co.kr/news/economy/2026/12/13/20261213500097",
@@ -111,6 +111,71 @@
    "title": "'AI 비서' 민원 전화에 도내 지자체 진땀",
    "outlet": "경남신문",
    "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-14",
+   "title": "GPT-6.3 Astra, 영상·소리를 직접 읽고 오래 작업해요 · 2026-12-14 AI·개발 뉴스",
+   "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-14-px-직접-만든-업무-도구를-동료가-쓰지-않는-고민",
+   "title": "[공공AX 네트워크] 직접 만든 업무 도구를 동료가 쓰지 않는 고민",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-14-px-광명시-AI-챗봇-보안-문제-제기와-화성시-언급",
+   "title": "[공공AX 네트워크] 광명시 AI 챗봇 보안 문제 제기와 화성시 언급",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-14-cross-뮤즈와-클로드-듀엣을-써-보고-따진-세-방",
+   "title": "[3개 방 공통] 뮤즈와 클로드 듀엣을 써 보고 따진 세 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-14-cross-결과를-내-실력으로-만들려는-세-방의-고민",
+   "title": "[3개 방 공통] 결과를 내 실력으로 만들려는 세 방의 고민",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-14",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-14",
