@@ -7418,7 +7418,7 @@
   },
   {
    "id": "de85358ecf364f0a",
-   "title": "전국 통합돌봄 사업 총괄 대시보드 — 지자체 사업을 분류·지역으로 걸러 비교하고 조건을 공유하는 화면",
+   "title": "전국 복지정보 바로찾기 복지FIND — 말하듯 물으면 맞는 복지제도를 찾아 주는 AI 검색과 통합돌봄 사업 비교 화면(옛 통합돌봄 대시보드)",
    "org": "공직 현장(개인 개발)",
    "url": "https://integrated-care-national-dashboard.xgfox54.chatgpt.site/welfare100"
   },
@@ -8213,6 +8213,12 @@
    "title": "법령 개정 영향 분석 실험 Law Semantic Diff — 법령 5,643건 참조 그래프와 형식 검증",
    "org": "민간 개발자(개인)",
    "url": "https://github.com/serithemage/law-semantic-diff"
+  },
+  {
+   "id": "68c2b6ceda1b49fb",
+   "title": "ALRIS — 건축공간연구원의 인공지능 건축법령 질의응답 서비스",
+   "org": "건축공간연구원",
+   "url": "https://alris.auri.re.kr/"
   }
  ]
 }
