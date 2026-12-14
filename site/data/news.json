@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-14T06:36:16Z",
- "count": 1863,
+ "updated_at": "2026-12-14T14:34:19Z",
+ "count": 1866,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261214060351017",
+   "title": "모두의 AI 첫 공개…\"전국민 넘어 세계인 쓰는 플랫폼으로\"(종합)",
+   "outlet": "연합뉴스",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.seoul.co.kr/news/economy/2026/12/13/20261213500097",
    "title": "전남광주, 반도체 팹·AI데이터센터·냉각장비 제조공장까지 한 곳에 ‘집적’",
@@ -107,10 +120,36 @@
    ]
   },
   {
+   "url": "https://v.daum.net/v/20261214140024324",
+   "title": "카톡으로 KTX 예매 '순식간'…베일 벗은 '모두의 AI' 써보니",
+   "outlet": "Daum | 아주경제",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://knnews.co.kr/news/articleView.php?idxno=1557383",
    "title": "'AI 비서' 민원 전화에 도내 지자체 진땀",
    "outlet": "경남신문",
    "published": "2026-12-13",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-14",
+   "last_shared": "2026-12-14",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/14/WOEJ37UBSVCAJP67EGXJCJ7O7A",
+   "title": "[르포] 정부가 띄운 ‘모두의 AI’… 전화 지연·오답 넘어 이용자 확보 가능할까",
+   "outlet": "조선비즈",
+   "published": "2026-12-14",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-14",
