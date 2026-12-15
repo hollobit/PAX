@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-13T22:40:12Z",
- "count": 189,
+ "updated_at": "2026-12-15T09:09:11Z",
+ "count": 190,
  "videos": [
+  {
+   "id": "_EmOdUIYX2U",
+   "title": "[강연] 개발은 개발자의 일? 1만 번 예상한 오픈소스, 내려받기 128만 번",
+   "channel": "딴짓하는 류주임",
+   "url": "https://www.youtube.com/watch?v=_EmOdUIYX2U",
+   "thumb": "https://i.ytimg.com/vi/_EmOdUIYX2U/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "UksQKhTsNzA",
    "title": "주차장이 물과 숲이 있는 마당으로 | Home Ground — 집 앞의 마당 | AI 건축시각화",

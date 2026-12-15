@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-14T22:34:14Z",
- "count": 1874,
+ "updated_at": "2026-12-15T09:09:13Z",
+ "count": 1878,
  "articles": [
   {
    "url": "https://www.ynamnews.co.kr/news/articleView.html?idxno=150192",
@@ -33,6 +33,19 @@
    "title": "'1조원 규모' 강원 의료 AI 산업화 거점 조성…국회와 맞손",
    "outlet": "연합뉴스",
    "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.theleader.co.kr/news/articleView.html?idxno=12996",
+   "title": "\"AI 비서입니다\" 뚝 — 이제 기관이 AI에게 잘 보여야 한다",
+   "outlet": "더리더스",
+   "published": "2026-12-08",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-15",
@@ -98,6 +111,45 @@
    "title": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류",
    "outlet": "AI타임스",
    "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://roboco.io/KSAT-AI-Benchmark/research/reasoning-budget.html",
+   "title": "추론 강도를 최고 단계로 올리면 수능 점수가 달라지는가?",
+   "outlet": "roboco.io",
+   "published": "2026-12-15",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8738706",
+   "title": "미국 NASA·에너지부 등 80여 곳 무더기 AI해킹…“MS 취약점 악용”",
+   "outlet": "KBS 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-15",
+   "last_shared": "2026-12-15",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-15",
+   "title": "구글 제미나이, 아침마다 확인하는 AI 비서로 확장",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-15",

@@ -5,19 +5,18 @@
  "total_cases": 733,
  "total_champions": 268,
  "community": {
-  "members": 3168,
-  "kakao_week": 2488,
-  "kakao_total_observed": 87333,
+  "members": 3167,
+  "kakao_week": 2779,
+  "kakao_total_observed": 87624,
   "threads_observed": 500
  },
  "certified_champions": 5,
  "unattributed_cases": 224,
  "ax_distribution": {
   "AI-Ready": 463,
-  "AI-Enabled": 233,
+  "AI-Enabled": 234,
   "AX 단계 외": 31,
-  "AI-First": 5,
-  "AI-Native 계획": 1
+  "AI-First": 5
  },
  "c_axis_mean": 0.97,
  "p_distribution": {
@@ -1004,7 +1003,7 @@
    },
    {
     "id": "e57919fda43f59c0",
-    "title": "모두의 AI — 전 국민 무료 범용 AI 챗봇·행정 지원 에이전트 사업, 3개 컨소시엄 선정",
+    "title": "모두의 AI — 전 국민 무료 국산 AI 챗봇·공공 행정 에이전트 정식 출시 (SKT A.ll·카카오 톡톡박사·KT 이음큐브)",
     "models": []
    },
    {

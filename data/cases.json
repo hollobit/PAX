@@ -11867,26 +11867,27 @@
   {
    "task_category": "공통·범용",
    "case_class": "기관 공식",
-   "case_url": "https://www.nipa.kr/home/2-2/16852",
+   "case_url": "https://ai4all.go.kr/",
    "tags": [
     "국가AI",
     "범용챗봇",
     "행정에이전트",
     "독자모델"
    ],
-   "summary": "과기정통부와 NIPA가 국산 AI 모델을 바탕으로 전 국민이 비용 부담 없이 쓰는 범용 AI 챗봇과 공공 행정 처리를 돕는 AI 에이전트를 만드는 모두의 AI 사업을 공고하고, SK텔레콤·카카오·KT 세 컨소시엄을 수행기관으로 선정했다. 실행형 AI, 메신저 연동, 전화·문자 접근성 등 컨소시엄별 특색을 살려 10월 베타 운영을 거쳐 12월 정식 서비스를 시작할 계획이며, 연내 월 이용자 500만 명이 목표다.",
+   "summary": "과기정통부와 NIPA가 추진한 모두의 AI가 2026년 12월 15일 정식 출시됐다. 국산 AI 모델 기반의 범용 챗봇과 행정서비스 이용을 돕는 공공 AI 에이전트를 SK텔레콤·카카오·KT 세 컨소시엄이 각각 A.ll·톡톡박사·이음큐브로 제공하며, 국민 누구나 무료로 쓸 수 있다. 출시와 함께 국민체험단을 모집해 이용 의견을 서비스 개선에 반영한다.",
    "org_type": "중앙행정기관",
    "transition_stage": "기관 공식",
    "date": "2026-09-17",
    "source": "kakao",
-   "title": "모두의 AI — 전 국민 무료 범용 AI 챗봇·행정 지원 에이전트 사업, 3개 컨소시엄 선정",
+   "title": "모두의 AI — 전 국민 무료 국산 AI 챗봇·공공 행정 에이전트 정식 출시 (SKT A.ll·카카오 톡톡박사·KT 이음큐브)",
    "org": "과학기술정보통신부·NIPA",
    "collected_at": "2026-09-17",
    "model_dependency": "국산 독자모델",
    "link": "https://www.newsis.com/view/NISX20260904_0003776405",
    "id": "e57919fda43f59c0",
    "link_ok": true,
-   "health_checked": "2026-12-14"
+   "health_checked": "2026-12-14",
+   "mirror_url": "https://www.nipa.kr/home/2-2/16852"
   },
   {
    "tags": [
