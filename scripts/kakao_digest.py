@@ -12,6 +12,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -23,6 +24,7 @@ SITE_URLS = ("https://hollobit.github.io/PAX/observatory.html",
              "https://hollobit.github.io/PAX/changelog.html")
 ITEM_MAX_CHARS = 90
 MAX_ITEMS = 6
+COUNT_PREFIX = re.compile(r"\d+건|^기존 사례")  # '…사례 N건 추가'·'카카오 수집 N건 추가'·'기존 사례 보강'
 
 
 def _load(path: Path) -> dict:
@@ -33,8 +35,10 @@ def _load(path: Path) -> dict:
 
 
 def shorten_item(item: str) -> str:
-    """'사례 2건 추가 — A·B (총 585건)' → 'A·B'. 기능 변경 항목은 그대로 두고 길이만 자른다."""
-    body = item.split(" — ", 1)[1] if " — " in item else item
+    """'사례 2건 추가 — A·B (총 585건)' → 'A·B'. 대시 앞이 건수 머리말('…사례 N건 …')일 때만 떼고,
+    'OO 보강 — …'처럼 대시 앞이 사례 이름이면 그대로 둔다. 길이는 ITEM_MAX_CHARS로 자른다."""
+    head, sep, rest = item.partition(" — ")
+    body = rest if sep and COUNT_PREFIX.search(head) else item
     body = body.rsplit(" (총 ", 1)[0].strip()
     return body if len(body) <= ITEM_MAX_CHARS else body[:ITEM_MAX_CHARS - 1].rstrip() + "…"
 

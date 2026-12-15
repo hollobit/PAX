@@ -39,3 +39,20 @@ def test_missing_stat_falls_back_to_latest_earlier_row():
     }}
     msg = kd.build_message("2026-10-19", history, {}, 0, 0)
     assert "576건" in msg and "2,536명" in msg
+
+
+def test_shorten_item_keeps_case_name_before_dash():
+    # 머리말이 '사례 N건 …'이 아니면 대시 앞이 사례 이름이므로 버리지 않는다(12-15 알림에서 이름 누락).
+    item = "복지FIND(옛 전국 통합돌봄 사업 대시보드) 보강 — 이름 변경과 AI 복지정보 검색 반영"
+    assert kd.shorten_item(item).startswith("복지FIND")
+
+
+def test_shorten_item_drops_count_prefix_only():
+    assert kd.shorten_item("참고 사례 1건 추가 — 법령 개정 영향 분석 (총 732건)") == "법령 개정 영향 분석"
+    assert kd.shorten_item("사례 1건 보강 — 모두의 AI 정식 출시 반영") == "모두의 AI 정식 출시 반영"
+
+
+def test_shorten_item_drops_varied_count_heads():
+    assert kd.shorten_item("커뮤니티 사례 2건 추가 — A·B (총 9건)") == "A·B"
+    assert kd.shorten_item("카카오 수집 3건 추가 — C") == "C"
+    assert kd.shorten_item("기존 사례 보강 — D 주소 변경") == "D 주소 변경"
