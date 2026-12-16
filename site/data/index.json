@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16",
+ "generated_at": "2026-12-17",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
  "total_cases": 733,
  "total_champions": 268,
  "community": {
   "members": 3167,
-  "kakao_week": 2360,
+  "kakao_week": 1641,
   "kakao_total_observed": 87624,
   "threads_observed": 500
  },
