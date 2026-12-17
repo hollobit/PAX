@@ -1,5 +1,5 @@
 {
- "total": 268,
+ "total": 269,
  "champions": [
   {
    "id": "github:Yeachan-Heo",
@@ -1878,6 +1878,28 @@
     "case_count": 7,
     "top_ax": 2,
     "stars": 771
+   }
+  },
+  {
+   "id": "threads:l1e2s7",
+   "name": "l1e2s7",
+   "accounts": [
+    {
+     "platform": "threads",
+     "id": "l1e2s7",
+     "url": "https://www.threads.com/@l1e2s7"
+    }
+   ],
+   "affiliation": null,
+   "category": "공직(소속 미상)",
+   "category_basis": "cases",
+   "cases": [
+    "4b30a3121b5ae59d"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 1,
+    "stars": 0
    }
   },
   {

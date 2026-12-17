@@ -2,8 +2,8 @@
  "generated_at": "2026-12-17",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 733,
- "total_champions": 268,
+ "total_cases": 734,
+ "total_champions": 269,
  "community": {
   "members": 3167,
   "kakao_week": 1641,
@@ -13,7 +13,7 @@
  "certified_champions": 5,
  "unattributed_cases": 224,
  "ax_distribution": {
-  "AI-Ready": 463,
+  "AI-Ready": 464,
   "AI-Enabled": 234,
   "AX 단계 외": 31,
   "AI-First": 5
@@ -21,7 +21,7 @@
  "c_axis_mean": 0.97,
  "p_distribution": {
   "P0": 222,
-  "P1": 482,
+  "P1": 483,
   "P2": 29
  },
  "model_dependency": {
@@ -32,7 +32,7 @@
   "해외 상용 API": 79,
   "모델 중립(BYO)": 117,
   "국산 독자모델": 8,
-  "미상": 42,
+  "미상": 43,
   "국산 오픈웨이트": 1
  },
  "model_stats": {
@@ -1112,7 +1112,7 @@
     "specified": 7
    },
    "미상": {
-    "n": 42,
+    "n": 43,
     "specified": 1
    },
    "국산 오픈웨이트": {
@@ -2341,7 +2341,7 @@
  "mcp_cases": 108,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 651,
+  "미확인": 652,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2349,7 +2349,7 @@
  },
  "unknown_rates": {
   "approval_gate": 1.0,
-  "feedback": 0.806
+  "feedback": 0.805
  },
  "maintenance_distribution": {
   "활발": 287,
