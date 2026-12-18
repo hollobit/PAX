@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-18T16:34:51Z",
- "count": 1912,
+ "updated_at": "2026-12-18T22:33:54Z",
+ "count": 1921,
  "articles": [
+  {
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499951",
+   "title": "정부, 내년부터 AI에이전트 쇼핑·결제 서비스 안정성 검증 추진",
+   "outlet": "스페셜타임스",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.focusi.co.kr/news/articleView.html?idxno=406935",
+   "title": "동구, ‘AI로 문서 자동 배부’…직원 주도 AI 업무혁신 우수사례 발굴",
+   "outlet": "빛가람뉴스",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261218000237",
+   "title": "앤트로픽, 클로드 실시간 통역 도입…'퀵 라이트' 기능도",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43299",
+   "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 확보 나선다",
+   "outlet": "인공지능신문",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218611",
+   "title": "클로드, 두 달 만에 생물학 가설 수만건 발굴...검증에 최대 1340억 지원",
+   "outlet": "AI타임스",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218605",
+   "title": "채용 한파에도 AI 엔지니어 몸값 상승...미국 중위 연봉 20만달러 돌파",
+   "outlet": "AI타임스",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218590",
+   "title": "쇼핑 특화 AI 비서 '키링', 출시 한 달 가입자 10만 돌파",
+   "outlet": "AI타임스",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.jkn.co.kr/post/1177309",
+   "title": "구글 AI 제미나이 헬륨 출시…코딩 비용 30% 절감",
+   "outlet": "재경일보",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://dealsite.co.kr/articles/174937",
+   "title": "폴라리스AI핸디, 공공기관 그룹웨어에 ‘양자보안’ 입힌다",
+   "outlet": "딜사이트",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261217140200063",
    "title": "충남 'AI 수도' 비전 선포…2029년까지 3조4천436억원 투입",
