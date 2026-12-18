@@ -1,5 +1,5 @@
 {
- "total": 269,
+ "total": 270,
  "champions": [
   {
    "id": "github:Yeachan-Heo",
@@ -826,6 +826,28 @@
    "stats": {
     "case_count": 11,
     "top_ax": 2,
+    "stars": 0
+   }
+  },
+  {
+   "id": "github:jungnangai",
+   "name": "Song",
+   "accounts": [
+    {
+     "platform": "github",
+     "id": "jungnangai",
+     "url": "https://github.com/jungnangai"
+    }
+   ],
+   "affiliation": null,
+   "category": "기초지자체",
+   "category_basis": "cases",
+   "cases": [
+    "403424cd1b453015"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 1,
     "stars": 0
    }
   },
@@ -8241,6 +8263,12 @@
    "title": "ALRIS — 건축공간연구원의 인공지능 건축법령 질의응답 서비스",
    "org": "건축공간연구원",
    "url": "https://alris.auri.re.kr/"
+  },
+  {
+   "id": "3bf6c8a93644db9d",
+   "title": "JC-LIVE — 제주특별자치도의회 위원회 생방송을 보며 AI 실시간 받아쓰기 회의록 초안을 함께 보는 비공식 웹서비스",
+   "org": "공직 현장(개인 개발)",
+   "url": "https://jc-live.xgfox54.workers.dev/"
   }
  ]
 }

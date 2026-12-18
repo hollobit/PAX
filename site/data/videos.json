@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-15T09:09:11Z",
- "count": 190,
+ "updated_at": "2026-12-18T16:34:46Z",
+ "count": 198,
  "videos": [
+  {
+   "id": "pRiEpQ-vKGo",
+   "title": "[5회차] AI 챔피언 공공 AI 전환 사례공유_더 주택, 주택 공급 디지털 상황판",
+   "channel": "AI챔피언",
+   "url": "https://www.youtube.com/watch?v=pRiEpQ-vKGo",
+   "thumb": "https://i.ytimg.com/vi/pRiEpQ-vKGo/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "h_vm4T2GTyU",
+   "title": "30명 몫을 로봇 혼자 해치운다. 상처 하나 없이 하루 10톤 까는 최첨단 굴 가공 공장 / #바다다큐",
+   "channel": "바다 다큐",
+   "url": "https://www.youtube.com/watch?v=h_vm4T2GTyU",
+   "thumb": "https://i.ytimg.com/vi/h_vm4T2GTyU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "b0m123aIKyc",
+   "title": "로봇 연구자들이 충격에 빠진 이유, GPT-6.3 Astra와 Skydive가 뒤흔드는 로봇 산업의 미래",
+   "channel": "엔지니어TV",
+   "url": "https://www.youtube.com/watch?v=b0m123aIKyc",
+   "thumb": "https://i.ytimg.com/vi/b0m123aIKyc/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "VjoXFqJq-wI",
+   "title": "순식간에 순살로. 최소 인원만 남기고 전부 로봇으로 바뀐 노르웨이 고등어 공장 근황 / #바다다큐",
+   "channel": "바다 다큐",
+   "url": "https://www.youtube.com/watch?v=VjoXFqJq-wI",
+   "thumb": "https://i.ytimg.com/vi/VjoXFqJq-wI/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "IWk3yve4smQ",
+   "title": "\"누가 공무원 한 물 갔다 했나\" 30대 희망퇴직에 판 뒤집혔다 / KNN",
+   "channel": "KNN NEWS",
+   "url": "https://www.youtube.com/watch?v=IWk3yve4smQ",
+   "thumb": "https://i.ytimg.com/vi/IWk3yve4smQ/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "1MAA-X4eYGU",
+   "title": "부자들만 월 500만 원짜리 AI를 쓸 때 벌어지는 일 #계급 #AI #경제#ai #박태웅",
+   "channel": "케이시그널",
+   "url": "https://www.youtube.com/watch?v=1MAA-X4eYGU",
+   "thumb": "https://i.ytimg.com/vi/1MAA-X4eYGU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "uoeE6v-pt8A",
+   "title": "국가 AI 데이터센터가 털렸다. 어떻게..?",
+   "channel": "Normaltic Place",
+   "url": "https://www.youtube.com/watch?v=uoeE6v-pt8A",
+   "thumb": "https://i.ytimg.com/vi/uoeE6v-pt8A/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "2lH8VyUXPO4",
+   "title": "앤트로픽 AI 에이전트, 한 달 치 일을 3.8시간에 끝냈다",
+   "channel": "PunkAI",
+   "url": "https://www.youtube.com/watch?v=2lH8VyUXPO4",
+   "thumb": "https://i.ytimg.com/vi/2lH8VyUXPO4/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "_EmOdUIYX2U",
    "title": "[강연] 개발은 개발자의 일? 1만 번 예상한 오픈소스, 내려받기 128만 번",

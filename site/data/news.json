@@ -1,7 +1,436 @@
 {
- "updated_at": "2026-12-15T22:36:02Z",
- "count": 1878,
+ "updated_at": "2026-12-18T16:34:51Z",
+ "count": 1912,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261217140200063",
+   "title": "충남 'AI 수도' 비전 선포…2029년까지 3조4천436억원 투입",
+   "outlet": "연합뉴스",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158438",
+   "title": "오픈AI, 韓 금융권에 보안 AI 도입 촉구...\"공격자보다 앞설 시간 있다\"",
+   "outlet": "테크M",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.munhwa.com/article/11639674",
+   "title": "중랑구, “개인형 AI 에이전트 사용 지침 ‘두부’를 소개합니다!”",
+   "outlet": "문화일보",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322077",
+   "title": "광진구, 민원인 불편 줄이고 예삼절감…행정안전부 우수상",
+   "outlet": "jeonmae.co.kr",
+   "published": "2026-12-14",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243739",
+   "title": "KT 스튜디오지니, 구글과 손잡고 영화·드라마 AI 활용 확대",
+   "outlet": "아이티데일리",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.dt.co.kr/article/12101141",
+   "title": "한국AI통신, Chat GPT 플러그인 정식 출시",
+   "outlet": "디지털타임스",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.ajunews.com/amp/20261218145252090",
+   "title": "\"키보드 소리로 내용 맞혔다\"…GPT-6.3 아스트라에 보안 우려",
+   "outlet": "아주경제",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43292",
+   "title": "KB금융, AI 자산운용 전문가 이현경 KB자산운용 대표 후보로 발탁",
+   "outlet": "인공지능신문",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43274",
+   "title": "KT, 에이전틱 AI·피지컬 AI까지 안전성 평가 확대…592개 세부 위험 체계화",
+   "outlet": "인공지능신문",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218566",
+   "title": "구글, '제미나이 노트북'에 음악·효과음 추가...맞춤형 오디오 제작",
+   "outlet": "AI타임스",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218546",
+   "title": "크라우드웍스, 'AI 가전 데이터 플랫폼' 정부 과제 수주",
+   "outlet": "AI타임스",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://naver.me/GvWCiVvY",
+   "title": "광진구, 행안부 ‘AI 챔피언’ 5명 배출…최고 등급도 나와",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/mnews/article/421/0009352508",
+   "title": "[단독] 정부 'AI 실험실'도 뚫렸다…공무원 개발과제 69개 무단 반출",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.blog.naver.com/budgetanalysis/224520860692",
+   "title": "[알림]모두의 재정 개통 기념 시연 행사",
+   "outlet": "네이버 블로그 | AI재정칼럼",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-18",
+   "title": "구글, 말하는 도중에도 맞장구치는 대화형 AI 공개",
+   "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-18",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://zdnet.co.kr/view?no=20261217162827",
+   "title": "공무원·연구원 직접 기획한 '공공AX 언컨퍼런스' 18일 공동 개최",
+   "outlet": "zdnet.co.kr",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.press9.kr/news/articleView.html?idxno=90105",
+   "title": "삼성전자, AI TV 스포츠 지원 8개 종목으로 확대…야구·골프도 맞춤형 시청",
+   "outlet": "PRESS9(프레스나인)",
+   "published": "2026-12-15",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340259",
+   "title": "드롭박스, 기존 접근 권한 유지하며 챗GPT·클로드 등 AI 툴과 콘텐츠 연동",
+   "outlet": "뉴스탭",
+   "published": "2026-12-16",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029167",
+   "title": "세이퍼존, 생성형 AI 접근통제·정보유출방지 통합 솔루션 공개",
+   "outlet": "내외경제TV",
+   "published": "2026-12-16",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.nbnbiz.co.kr/news/articleView.html?idxno=48031",
+   "title": "오픈AI, 성수동에 닷츠 팝업 '닷생본부' 오픈…맞춤형 AI 에이전트 체험",
+   "outlet": "nbn 시사경제",
+   "published": "2026-12-17",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.medtech.co.kr/news/articleView.html?idxno=2130",
+   "title": "\"좀비기업 연명줄 끊는다\"…'눈먼 돈' 中企지원금 4조 대수술",
+   "outlet": "메디칼디바이스",
+   "published": "2026-08-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.dhdaily.co.kr/news/articleView.html?idxno=30356",
+   "title": "오픈AI, 챗GPT ‘챗·워크’ 통합…편의성 높였지만 사용량 한도 부담도",
+   "outlet": "대한데일리",
+   "published": "2026-12-16",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301330",
+   "title": "로민, 다큐먼트 AI 에이전트 SaaS로 과기부장관상 수상",
+   "outlet": "데이터넷",
+   "published": "2026-12-16",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43269",
+   "title": "카카오, 에이전틱 커머스 본격화…상담부터 상품 추천·주문·결제까지 AI 에이전트로",
+   "outlet": "인공지능신문",
+   "published": "2026-12-16",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218509",
+   "title": "마키나락스, LIG시스템과 국방·제조 분야 AI 사업 맞손",
+   "outlet": "AI타임스",
+   "published": "2026-12-16",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://startuprecipe.co.kr/archives/tech/5845026",
+   "title": "클로드, 스마트폰 홈 화면 위젯 제작 기능 추가했다",
+   "outlet": "startuprecipe.co.kr",
+   "published": "2026-12-16",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://share.google/fV2trGWVbx5AehqKt",
+   "title": "[돼지와사람] 컴퓨터 프로그래밍 1도 모르는 수의직 공무원, AI로 사고쳤다",
+   "outlet": "share.google",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.tf.co.kr/read/national/2401210.htm",
+   "title": "전남광주시, 공무원이 주도하는 'AI행정 대전환' 본격화 - 전국 | 기사",
+   "outlet": "더팩트",
+   "published": "2026-12-15",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8704938",
+   "title": "중기부, 정책자금 불법 브로커 의심 760건 차단…3천억여 원 규모",
+   "outlet": "KBS 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8493471",
+   "title": "지난해 보조금 부정수급 992건 역대 최다 적발…668억 규모",
+   "outlet": "KBS 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/092/0002450059?sid=105",
+   "title": "공무원·연구원 직접 기획한 '공공AX 언컨퍼런스' 18일 공동 개최",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.newspim.com/news/view/20261002001210",
+   "title": "[2026 국감] 중진공 '좀비기업' 대출 1조 돌파…5년 새 두 배로 불었다",
+   "outlet": "뉴스핌",
+   "published": "2026-10-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-17",
+   "title": "오픈AI 닷츠가 업체에 직접 메일 보내고 견적도 비교해요",
+   "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-17",
+   "last_shared": "2026-12-17",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.ynamnews.co.kr/news/articleView.html?idxno=150192",
    "title": "AI 데이터 제공·개방부터 활용까지… NIA, 우수 기여자·성과 시상",
@@ -839,6 +1268,19 @@
    "title": "Don’t Let AI Destroy the Skills That Make Your Company Competitive",
    "outlet": "Harvard Business Review",
    "published": "2026-04-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-11",
+   "last_shared": "2026-12-11",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://bfl.ai/blog/flux-3-1-video",
+   "title": "FLUX 3.1 Video: AI video generator with image, video and audio references | Black Forest Labs",
+   "outlet": "bfl.ai",
+   "published": "2026-12-09",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-11",
