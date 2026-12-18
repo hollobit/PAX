@@ -3770,6 +3770,41 @@
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
    }
+  },
+  {
+   "case_id": "49f0d5cc90b48d0a",
+   "axes": {
+    "permission_surface": {
+     "verdict": "주의",
+     "note": "셸 실행 패턴 40건 — 도구 목적 대비 필요성 검토 권장"
+    },
+    "secrets": {
+     "verdict": "통과",
+     "note": "하드코딩 자격증명 패턴 없음"
+    },
+    "supply_chain": {
+     "verdict": "통과",
+     "note": "알려진 High 이상 CVE 없음"
+    },
+    "hygiene": {
+     "verdict": "통과",
+     "note": "Apache-2.0·활발"
+    },
+    "injection": {
+     "verdict": "통과",
+     "note": "도구 6종 모두 읽기 전용 주석·SQLite 읽기 전용 연결, SQL은 매개변수 바인딩, 깊이·건수·명세 크기 상한 검증, 판본 날짜는 저장 목록 일치·해시 형식 검사 후에만 경로 생성, MCP 실행 경로에 셸 호출 없음 (근거: national/mcp_server.py:22-24,74,83-84,103-104,147-148; national/changes.py:282; national/edition.py:87-88)"
+    },
+    "data_flow": {
+     "verdict": "통과",
+     "note": "외부 호출은 국가법령정보센터 원문 링크 표기, 판본 보관용 자체 S3 버킷, 원격판의 자체 SSM·DynamoDB 인증 저장소로 한정 — 제3자 텔레메트리 없음, 로컬판은 루프백·stdio 전용이며 원격판은 Bearer 토큰·OAuth 상수시간 비교 인증 (근거: national/mcp_server.py:54,90,192-206; national/edition.py:33-36,96; national/lambda_handler.py:39-51)"
+    }
+   },
+   "disclosure": null,
+   "checked_at": "2026-12-19",
+   "tools": {
+    "npm": "11.20.0",
+    "pip_audit": "2.9.0"
+   }
   }
  ]
 }

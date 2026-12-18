@@ -2338,7 +2338,7 @@
  "gitlab_cases": 322,
  "gitlab_mirror_pairs": 44,
  "gitlab_open_rate": 0.137,
- "mcp_cases": 108,
+ "mcp_cases": 109,
  "transition_funnel": {
   "기관 공식": 34,
   "미확인": 654,
@@ -2641,12 +2641,12 @@
   }
  },
  "mcp_stats": {
-  "total": 108,
+  "total": 109,
   "official": 4,
   "unofficial": 56,
   "roles": {
    "Planned": 1,
-   "Server": 94,
+   "Server": 95,
    "Client/Host": 7,
    "Unknown/None": 6
   },
@@ -2654,11 +2654,11 @@
    "C0": 69,
    "C2": 12,
    "C3": 1,
-   "C1": 26
+   "C1": 27
   },
   "maintenance": {
    "정체": 32,
-   "활발": 44,
+   "활발": 45,
    "방치": 16
   }
  },
