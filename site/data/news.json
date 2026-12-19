@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T06:33:57Z",
- "count": 1923,
+ "updated_at": "2026-12-19T14:33:53Z",
+ "count": 1925,
  "articles": [
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499951",
@@ -29,10 +29,36 @@
    ]
   },
   {
+   "url": "https://www.fnnews.com/news/202612061834555922",
+   "title": "'공공 AX'로 얼마나 달라졌나…종합평가체계 마련 시급",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-06",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.etnews.com/20261218000237",
    "title": "앤트로픽, 클로드 실시간 통역 도입…'퀵 라이트' 기능도",
    "outlet": "미래를 보는 창 - 전자신문",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210357",
+   "title": "[단독] 피클 이용자, 금융거래 문서 접근 권한에 우려…피클 측 “저장·전송 데이터 모두 암호화”",
+   "outlet": "데일리시큐",
+   "published": "2026-12-19",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-19",

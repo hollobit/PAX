@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T06:33:54Z",
- "count": 200,
+ "updated_at": "2026-12-19T14:33:51Z",
+ "count": 201,
  "videos": [
   {
    "id": "GTT8J5QswXU",
@@ -8,6 +8,19 @@
    "channel": "carg",
    "url": "https://www.youtube.com/watch?v=GTT8J5QswXU",
    "thumb": "https://i.ytimg.com/vi/GTT8J5QswXU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "2QRlYi48IxU",
+   "title": "한국인이 챗지피티에 가장 많이 한 질문은?",
+   "channel": "침착맨",
+   "url": "https://www.youtube.com/watch?v=2QRlYi48IxU",
+   "thumb": "https://i.ytimg.com/vi/2QRlYi48IxU/mqdefault.jpg",
    "shares": 1,
    "first_shared": "2026-12-19",
    "last_shared": "2026-12-19",
