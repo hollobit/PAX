@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T22:33:54Z",
- "count": 1921,
+ "updated_at": "2026-12-19T06:33:57Z",
+ "count": 1923,
  "articles": [
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499951",
@@ -111,6 +111,32 @@
    "title": "폴라리스AI핸디, 공공기관 그룹웨어에 ‘양자보안’ 입힌다",
    "outlet": "딜사이트",
    "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+   "title": "Introducing Gemini Helium",
+   "outlet": "Google",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-19",
+   "title": "ChatGPT가 화면을 보며 묻기 전에 다음 단계를 알려줘요",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-19",

@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-18T16:34:46Z",
- "count": 198,
+ "updated_at": "2026-12-19T06:33:54Z",
+ "count": 200,
  "videos": [
+  {
+   "id": "GTT8J5QswXU",
+   "title": "맥북 뚜껑을 닫아도 작업은 계속, 핫스팟·와이파이 자동 전환 | 잠자기 방지",
+   "channel": "carg",
+   "url": "https://www.youtube.com/watch?v=GTT8J5QswXU",
+   "thumb": "https://i.ytimg.com/vi/GTT8J5QswXU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "1kB7mFrj5q4",
+   "title": "\"매주 영상 7천 개 올려\" 촬영 없이 돈 버는 'AI 폰 팜' / KNN",
+   "channel": "KNN NEWS",
+   "url": "https://www.youtube.com/watch?v=1kB7mFrj5q4",
+   "thumb": "https://i.ytimg.com/vi/1kB7mFrj5q4/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-19",
+   "last_shared": "2026-12-19",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "pRiEpQ-vKGo",
    "title": "[5회차] AI 챔피언 공공 AI 전환 사례공유_더 주택, 주택 공급 디지털 상황판",
