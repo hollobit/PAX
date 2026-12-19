@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-19T14:33:53Z",
- "count": 1925,
+ "updated_at": "2026-12-19T22:34:03Z",
+ "count": 1934,
  "articles": [
+  {
+   "url": "https://zdnet.co.kr/view?no=20261219224040",
+   "title": "이글루, '자율형 SOC' 구현 에이전틱 AI 플랫폼 시제품 개발",
+   "outlet": "zdnet.co.kr",
+   "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261220003100091",
+   "title": "中 AI 베끼기에 칼빼든 앤트로픽…\"기술격차 불과 6∼12개월\"",
+   "outlet": "연합뉴스",
+   "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243802",
+   "title": "행안부 인공지능정부실, 내년 5725억 원 발주…AI 민원 통합·재해복구에 무게",
+   "outlet": "아이티데일리",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612181844194300",
+   "title": "AI가 고르고 결제까지…정부, 안심하고 맡길 수 있는 AI 만든다(종합)",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612180540522346",
+   "title": "연내 500만씩 확보하라…'모두의AI' 3사, 정부지원금 놓고 경쟁",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-18",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43319",
+   "title": "에이전틱 AI 시대, 세계 20억명은 인터넷조차 못 쓴다…ITU 사무총장, 디지털 불평등 경고",
+   "outlet": "인공지능신문",
+   "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+   "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+   "outlet": "AI타임스",
+   "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+   "title": "머스크, 오픈AI처럼 '루프 트랜스포머' 도입...다음달 그록 4.9 출시",
+   "outlet": "AI타임스",
+   "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218637",
+   "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
+   "outlet": "AI타임스",
+   "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=499951",
    "title": "정부, 내년부터 AI에이전트 쇼핑·결제 서비스 안정성 검증 추진",
