@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-19T22:34:03Z",
- "count": 1934,
+ "updated_at": "2026-12-20T06:33:50Z",
+ "count": 1936,
  "articles": [
   {
    "url": "https://zdnet.co.kr/view?no=20261219224040",
@@ -111,6 +111,32 @@
    "title": "오픈AI도 보고 듣고 말하는 AI 출시...구글과 '실시간 AI 비서' 경쟁",
    "outlet": "AI타임스",
    "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.blog.naver.com/cse9402-/224523692073",
+   "title": "성공담 대신 삽질기 먹으러 간 날: 첫 공공 AX 언컨퍼런스 후기",
+   "outlet": "네이버 블로그 | 엄마도 냥이다.",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-20",
+   "title": "윈도우에서도 ChatGPT에 말로 컴퓨터 조작 맡겨요",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-20",
