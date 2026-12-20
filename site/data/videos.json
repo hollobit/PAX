@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-19T14:33:51Z",
- "count": 201,
+ "updated_at": "2026-12-20T14:36:20Z",
+ "count": 203,
  "videos": [
+  {
+   "id": "ZGK0pus064g",
+   "title": "\"실리콘밸리 이미 비상식량 구축 중\" 카이스트 교수가 경고하는 충격적 미래 ㅣ Ep. 책과사람 225 (김대식 교수님 2부)",
+   "channel": "책과삶",
+   "url": "https://www.youtube.com/watch?v=ZGK0pus064g",
+   "thumb": "https://i.ytimg.com/vi/ZGK0pus064g/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "8YZlkHCKJXo",
+   "title": "\"전문직 합격해도 서로 의심해\"..'시험'의 종말, '증명'의 시대 온다 (에디터픽) / SBS",
+   "channel": "SBS 뉴스",
+   "url": "https://www.youtube.com/watch?v=8YZlkHCKJXo",
+   "thumb": "https://i.ytimg.com/vi/8YZlkHCKJXo/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "GTT8J5QswXU",
    "title": "맥북 뚜껑을 닫아도 작업은 계속, 핫스팟·와이파이 자동 전환 | 잠자기 방지",

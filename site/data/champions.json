@@ -8269,6 +8269,18 @@
    "title": "JC-LIVE — 제주특별자치도의회 위원회 생방송을 보며 AI 실시간 받아쓰기 회의록 초안을 함께 보는 비공식 웹서비스",
    "org": "공직 현장(개인 개발)",
    "url": "https://jc-live.xgfox54.workers.dev/"
+  },
+  {
+   "id": "f49befeb7f333bb7",
+   "title": "공공AX실록 — 공공AX네트워크 오픈채팅방 반년치 대화를 주제별 게시판·날짜별 기록·자료실로 정리한 검색형 기록 보관소",
+   "org": "공직 현장(개인 개발)",
+   "url": "https://gonggong-ax-sillok.pages.dev/"
+  },
+  {
+   "id": "b1f3b1ab9c8d2571",
+   "title": "소방 아케이드 119 — 펌프차 운전·방수 조작과 선착대 임무 배정을 게임으로 풀어 본 브라우저 화재진압 시뮬레이터",
+   "org": "소방 현장(개인 개발)",
+   "url": "https://fire-arcade-119.vercel.app/index.html"
   }
  ]
 }
