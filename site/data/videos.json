@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-20T14:36:20Z",
- "count": 203,
+ "updated_at": "2026-12-20T22:40:30Z",
+ "count": 204,
  "videos": [
+  {
+   "id": "nYagdRSNSNo",
+   "title": "공사감독이 왜 삽을 들고, 어쩌다 AI로 설계 프로그램까지 만들었을까? | 2026 공공AX 언컨퍼런스 최우수상 발표 · 이수현",
+   "channel": "삽질말고 AI",
+   "url": "https://www.youtube.com/watch?v=nYagdRSNSNo",
+   "thumb": "https://i.ytimg.com/vi/nYagdRSNSNo/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-20",
+   "last_shared": "2026-12-20",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "ZGK0pus064g",
    "title": "\"실리콘밸리 이미 비상식량 구축 중\" 카이스트 교수가 경고하는 충격적 미래 ㅣ Ep. 책과사람 225 (김대식 교수님 2부)",

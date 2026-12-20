@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-20T06:33:50Z",
- "count": 1936,
+ "updated_at": "2026-12-20T22:40:33Z",
+ "count": 1945,
  "articles": [
+  {
+   "url": "https://www.mk.co.kr/news/editorial/12238688",
+   "title": "자율주행 시대 성큼 다가왔는데 '타다 악몽' 되풀이할 건가 [사설]",
+   "outlet": "매일경제",
+   "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261753",
+   "title": "신한카드, AI 에이전트 결제 연구 공로로 과기부총리 표창",
+   "outlet": "인사이트코리아",
+   "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612201431028045",
+   "title": "“中과 AI 격차 6~12개월”…앤트로픽, 클로드 LLM 사전학습 연구 차단",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261220000036",
+   "title": "지자체 6G 연합 발족 제안…“AI 통신망, 도시행정 핵심 기반”",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724003",
+   "title": "오픈AI, 영업 이어 마케터 겨냥 서비스로도 확장...챗GPT 포 마케팅 공개",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118758",
+   "title": "대전 중구, 공직자 AI 역량 강화…행정혁신 속도 낸다",
+   "outlet": "충청매일",
+   "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bloter.net/news/articleView.html?idxno=681880",
+   "title": "현대모비스·HL만도, CES 2027서 '로봇 부품' 수주전",
+   "outlet": "블로터",
+   "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
+   "title": "오픈AI \"기존 답변 형식이 AI 활용에 걸림돌\"...UI 생성 기술 공개",
+   "outlet": "AI타임스",
+   "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
+   "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
+   "outlet": "AI타임스",
+   "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://zdnet.co.kr/view?no=20261219224040",
    "title": "이글루, '자율형 SOC' 구현 에이전틱 AI 플랫폼 시제품 개발",

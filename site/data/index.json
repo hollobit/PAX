@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-20",
+ "generated_at": "2026-12-21",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
  "total_cases": 738,
  "total_champions": 270,
  "community": {
-  "members": 3220,
-  "kakao_week": 2073,
-  "kakao_total_observed": 88930,
+  "members": 3219,
+  "kakao_week": 1731,
+  "kakao_total_observed": 89062,
   "threads_observed": 500
  },
  "certified_champions": 5,
@@ -2352,9 +2352,9 @@
   "feedback": 0.806
  },
  "maintenance_distribution": {
-  "활발": 287,
-  "정체": 185,
-  "방치": 17
+  "활발": 283,
+  "정체": 188,
+  "방치": 18
  },
  "stars_collected": 489,
  "repo_stats": {
@@ -2452,17 +2452,17 @@
   "github": {
    "count": 219,
    "starred": 217,
-   "stars_sum": 1026135,
+   "stars_sum": 1057382,
    "maintenance": {
-    "정체": 71,
-    "활발": 129,
-    "방치": 17
+    "정체": 74,
+    "활발": 125,
+    "방치": 18
    },
    "top": [
     {
      "id": "3f7b3180bf404e54",
      "title": "rea — 에이전트로 앱 동작부터 네이티브 바이너리까지 역공학하는 오픈소스",
-     "stars": 498363,
+     "stars": 505618,
      "maintenance": "활발",
      "license": "MIT",
      "developer": "morluto"
@@ -2470,7 +2470,7 @@
     {
      "id": "c54ee4b5fb3ee4c5",
      "title": "Orca — 병렬 에이전트 플릿을 부리는 에이전트 개발 환경(ADE)",
-     "stars": 179528,
+     "stars": 198740,
      "maintenance": "활발",
      "license": "MIT",
      "developer": "stablyai"
@@ -2478,7 +2478,7 @@
     {
      "id": "4f136eeeea72fe65",
      "title": "Archify — 코드베이스·시스템 설명을 검증 가능한 다이어그램으로 바꾸는 에이전트 스킬",
-     "stars": 109608,
+     "stars": 112711,
      "maintenance": "활발",
      "license": "MIT",
      "developer": "tt-a1i"
@@ -2486,7 +2486,7 @@
     {
      "id": "2085370092f99007",
      "title": "God's Eye View — 항공기·선박·위성·지진·공개 카메라를 한 3D 지구본에 띄우는 오픈소스 공간정보 관제 참고 도구",
-     "stars": 69241,
+     "stars": 69837,
      "maintenance": "활발",
      "license": "Other",
      "developer": "bilawalsidhu"
@@ -2494,7 +2494,7 @@
     {
      "id": "04af7fa6f99a64e4",
      "title": "CL4R1T4S — 주요 AI 서비스의 시스템 프롬프트를 모아 공개한 투명성 저장소",
-     "stars": 54068,
+     "stars": 54149,
      "maintenance": "활발",
      "license": "AGPL-3.0",
      "developer": "elder-plinius"
@@ -2502,7 +2502,7 @@
     {
      "id": "f108979f0d8b2009",
      "title": "book-to-skill — 기술 서적 PDF를 Claude Code 스킬로 바꾸는 도구",
-     "stars": 40305,
+     "stars": 40629,
      "maintenance": "활발",
      "license": "MIT",
      "developer": "virgiliojr94"
@@ -2510,7 +2510,7 @@
     {
      "id": "5cda81d84c79d926",
      "title": "ai-memory — 여러 코딩 에이전트가 하나의 장기 기억을 나눠 쓰고 작업을 넘겨받게 하는 자체 운영 메모리 서버(MIT)",
-     "stars": 17005,
+     "stars": 17199,
      "maintenance": "활발",
      "license": "MIT",
      "developer": "akitaonrails"
@@ -2518,7 +2518,7 @@
     {
      "id": "b64e832490a6c814",
      "title": "MCP Inspector — MCP 서버를 눈으로 검사하는 공식 테스트 도구",
-     "stars": 11479,
+     "stars": 11525,
      "maintenance": "활발",
      "license": "명시 없음",
      "developer": "modelcontextprotocol"
@@ -2526,7 +2526,7 @@
     {
      "id": "2f4ed1e68a6464c5",
      "title": "K-Skill — 한국인을 위한 AI 스킬 모음집",
-     "stars": 8680,
+     "stars": 8730,
      "maintenance": "활발",
      "license": "MIT",
      "developer": "NomaDamas"
@@ -2534,7 +2534,7 @@
     {
      "id": "0d782070be25183f",
      "title": "im-not-ai(Humanize KR) — AI가 쓴 한글에서 번역투·AI 관용구를 찾아 사실은 그대로 두고 문체만 고치는 윤문 스킬",
-     "stars": 7049,
+     "stars": 7144,
      "maintenance": "활발",
      "license": "MIT",
      "developer": "epoko77-ai"
@@ -2657,9 +2657,9 @@
    "C1": 27
   },
   "maintenance": {
-   "정체": 32,
-   "활발": 45,
-   "방치": 16
+   "정체": 33,
+   "활발": 43,
+   "방치": 17
   }
  },
  "mirror_pair_cases": [
