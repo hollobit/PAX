@@ -1,7 +1,150 @@
 {
- "updated_at": "2026-12-21T14:35:51Z",
- "count": 1950,
+ "updated_at": "2026-12-21T22:34:00Z",
+ "count": 1962,
  "articles": [
+  {
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500681",
+   "title": "플로, 챗GPT에서 곡 검색·차트 확인하는 플러그인 출시",
+   "outlet": "스페셜타임스",
+   "published": "2026-12-21",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.inven.co.kr/webzine/news?news=324846",
+   "title": "또 새 모델, 오픈AI GPT-Ada 공개 '캐릭터부터 게임 규칙까지 척척' | 웹진",
+   "outlet": "인벤",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612211555288920",
+   "title": "NIA, 엔비디아 고성능 장비 도입…피지컬 AI·차세대 통신 실증 지원",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-21",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2506754",
+   "title": "부산교육청, 대한민국 AI 교육의 미래를 연다…‘교육특화형 AI 시범교육청’ 선정",
+   "outlet": "이뉴스투데이",
+   "published": "2026-12-21",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724352",
+   "title": "앤트로픽, 소넷·오퍼스 5.6 공개...3D 모델링 기능 강화",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682040",
+   "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
+   "outlet": "블로터",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008408",
+   "title": "서산시, 24시간 AI 챗봇 민원 안내 서비스 21일부터 운영",
+   "outlet": "아시아투데이",
+   "published": "2026-12-21",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218722",
+   "title": "알리바바, AI 연환산 매출 6조 돌파...영상 생성 모델이 성장 견인",
+   "outlet": "AI타임스",
+   "published": "2026-12-21",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218690",
+   "title": "네이버, AI 에이전트 '버드' 이용자 확대 총력…크리스마스 겨냥 물량 공세",
+   "outlet": "AI타임스",
+   "published": "2026-12-21",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.hada.io/topic?id=39444",
+   "title": "물리학자들, GPT-Ada의 도움으로 수십 년 묵은 난제 해결에 진전",
+   "outlet": "GeekNews",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.hada.io/topic?id=39291",
+   "title": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
+   "outlet": "GeekNews",
+   "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://n.news.naver.com/mnews/article/421/0009352508",
    "title": "[단독] 정부 'AI 실험실'도 뚫렸다…공무원 개발과제 69개 무단 반출",
@@ -150,6 +293,19 @@
    "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
    "outlet": "AI타임스",
    "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://share.google/ZvHtLHWHOs4qmXFEA",
+   "title": "반도체 최적화 맡겼더니 결혼 준비…오픈AI, 에이전트 테스트 중단",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-21",
