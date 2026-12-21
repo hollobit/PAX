@@ -259,11 +259,12 @@
    "category": "민간·커뮤니티",
    "category_basis": "cases",
    "cases": [
+    "93b4665f0bce542c",
     "c6317f20659e8ad1",
     "9d19e64aa30f5332"
    ],
    "stats": {
-    "case_count": 2,
+    "case_count": 3,
     "top_ax": 3,
     "stars": 0
    }
@@ -8281,6 +8282,12 @@
    "title": "소방 아케이드 119 — 펌프차 운전·방수 조작과 선착대 임무 배정을 게임으로 풀어 본 브라우저 화재진압 시뮬레이터",
    "org": "소방 현장(개인 개발)",
    "url": "https://fire-arcade-119.vercel.app/index.html"
+  },
+  {
+   "id": "9791a94a6d6a99f8",
+   "title": "AX혁신스토어 — 공무원 동료 메이커가 만든 업무 도구를 검색·추천·요청하는 AI 정부 실험실의 앱 스토어",
+   "org": "AI 정부 실험실",
+   "url": "https://axstore.aigov.go.kr"
   }
  ]
 }

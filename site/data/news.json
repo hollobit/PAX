@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-20T22:40:33Z",
- "count": 1945,
+ "updated_at": "2026-12-21T06:35:58Z",
+ "count": 1947,
  "articles": [
+  {
+   "url": "https://n.news.naver.com/mnews/article/421/0009352508",
+   "title": "[단독] 정부 'AI 실험실'도 뚫렸다…공무원 개발과제 69개 무단 반출",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 2,
+   "first_shared": "2026-12-18",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.mk.co.kr/news/editorial/12238688",
    "title": "자율주행 시대 성큼 다가왔는데 '타다 악몽' 되풀이할 건가 [사설]",
@@ -111,6 +124,32 @@
    "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
    "outlet": "AI타임스",
    "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://naver.me/5wrQASqF",
+   "title": "산업인력공단 8만839명 개인정보 유출…이름·생년월일·주소 등",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-21",
+   "title": "한국어 대사까지 한 번에 45초 영상 만드는 HappyWan 공개",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-21",
@@ -577,19 +616,6 @@
   {
    "url": "https://naver.me/GvWCiVvY",
    "title": "광진구, 행안부 ‘AI 챔피언’ 5명 배출…최고 등급도 나와",
-   "outlet": "네이버 뉴스",
-   "published": "",
-   "kind": "기사",
-   "shares": 1,
-   "first_shared": "2026-12-18",
-   "last_shared": "2026-12-18",
-   "sources": [
-    "kakao"
-   ]
-  },
-  {
-   "url": "https://n.news.naver.com/mnews/article/421/0009352508",
-   "title": "[단독] 정부 'AI 실험실'도 뚫렸다…공무원 개발과제 69개 무단 반출",
    "outlet": "네이버 뉴스",
    "published": "",
    "kind": "기사",
