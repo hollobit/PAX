@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T06:35:58Z",
- "count": 1947,
+ "updated_at": "2026-12-21T14:35:51Z",
+ "count": 1950,
  "articles": [
   {
    "url": "https://n.news.naver.com/mnews/article/421/0009352508",
@@ -21,6 +21,19 @@
    "outlet": "매일경제",
    "published": "2026-12-20",
    "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794769",
+   "title": "중앙·지방·교육 재정정보를 한눈에,「모두의 재정」 개통",
+   "outlet": "정책브리핑",
+   "published": "",
+   "kind": "보도자료",
    "shares": 1,
    "first_shared": "2026-12-21",
    "last_shared": "2026-12-21",
@@ -72,6 +85,19 @@
    "title": "오픈AI, 영업 이어 마케터 겨냥 서비스로도 확장...챗GPT 포 마케팅 공개",
    "outlet": "디지털투데이 (DigitalToday)",
    "published": "2026-12-20",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.cgcouncil.com/news/articleView.html?idxno=224",
+   "title": "중앙‧지방‧교육 재정정보를 한눈에, 「모두의 재정」 개통",
+   "outlet": "CG지방의정",
+   "published": "2026-12-21",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-21",
@@ -135,6 +161,19 @@
   {
    "url": "https://naver.me/5wrQASqF",
    "title": "산업인력공단 8만839명 개인정보 유출…이름·생년월일·주소 등",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-21",
+   "last_shared": "2026-12-21",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/003/0014397520?ntype=RANKING",
+   "title": "\"AI로 공무원 5시간 괴롭혔다\"…황당한 자랑 글에 네티즌 '분노'",
    "outlet": "네이버 뉴스",
    "published": "",
    "kind": "기사",

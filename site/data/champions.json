@@ -8288,6 +8288,12 @@
    "title": "AX혁신스토어 — 공무원 동료 메이커가 만든 업무 도구를 검색·추천·요청하는 AI 정부 실험실의 앱 스토어",
    "org": "AI 정부 실험실",
    "url": "https://axstore.aigov.go.kr"
+  },
+  {
+   "id": "8412c3888041383d",
+   "title": "모두의 재정 — 중앙·지방·교육재정을 통합하고 재정통계분석AI·재정법령AI와 재정 MCP 서버를 함께 연 국가 재정정보 포털",
+   "org": "기획예산처",
+   "url": "https://www.openfiscaldata.go.kr/mo/ko/index"
   }
  ]
 }

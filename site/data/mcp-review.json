@@ -1,9 +1,9 @@
 {
  "generated_at": "2026-12-21",
  "summary": {
-  "total": 109,
+  "total": 110,
   "counts": {
-   "주의": 85,
+   "주의": 86,
    "양호": 14,
    "부분 검증": 9,
    "미검증": 1
@@ -2880,6 +2880,40 @@
     "data_flow": {
      "verdict": "통과",
      "note": "외부 호출은 국가법령정보센터 원문 링크 표기, 판본 보관용 자체 S3 버킷, 원격판의 자체 SSM·DynamoDB 인증 저장소로 한정 — 제3자 텔레메트리 없음, 로컬판은 루프백·stdio 전용이며 원격판은 Bearer 토큰·OAuth 상수시간 비교 인증 (근거: national/mcp_server.py:54,90,192-206; national/edition.py:33-36,96; national/lambda_handler.py:39-51)"
+    }
+   },
+   "dynamic": null,
+   "overall": "주의"
+  },
+  {
+   "case_id": "8412c3888041383d",
+   "title": "모두의 재정 — 중앙·지방·교육재정을 통합하고 재정통계분석AI·재정법령AI와 재정 MCP 서버를 함께 연 국가 재정정보 포털",
+   "stars": null,
+   "checked_at": "2026-12-21",
+   "axes": {
+    "permission_surface": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "secrets": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "supply_chain": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "hygiene": {
+     "verdict": "주의",
+     "note": "라이선스 명시 없음"
+    },
+    "injection": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스, 안내상 공개 재정데이터 조회 전용·인증키 필요)"
+    },
+    "data_flow": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스, 안내상 공개 재정데이터만 제공·이용자 개인정보 미수집)"
     }
    },
    "dynamic": null,
