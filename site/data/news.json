@@ -1,7 +1,163 @@
 {
- "updated_at": "2026-12-22T14:33:47Z",
- "count": 1974,
+ "updated_at": "2026-12-22T22:33:43Z",
+ "count": 1986,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261222146800017",
+   "title": "과기부, SKB 'SK호라이즌' 분할 조건부 인가…5년간 4.2조 투자",
+   "outlet": "연합뉴스",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261222060700530",
+   "title": "AI 맞춤형 의료 등 보건의료 대표기술 30개 선정·육성",
+   "outlet": "연합뉴스",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726397",
+   "title": "﻿노을, 한-멕시코 AI·디지털정부 민관협력사절단 참가",
+   "outlet": "뉴스타운",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=773557",
+   "title": "박완수 경남도지사, 도내 공공기관 재배치 검토·행정 AI 전환 지시",
+   "outlet": "더쎈뉴스(The CEN News)",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261222000343",
+   "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301529",
+   "title": "앤트로픽, 클로드 5.6 출시 ··· 코딩·공간 추론 성능 강화",
+   "outlet": "데이터넷",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682156",
+   "title": "\"인텔, 中서 대규모 AI 칩 구매 약정 확보\"…엔비디아 공백 공략하나",
+   "outlet": "블로터",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218755",
+   "title": "구글, AI 검색으로 방문자 감소 인정한 글 삭제...\"편집상 실수\"",
+   "outlet": "AI타임스",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218727",
+   "title": "오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방",
+   "outlet": "AI타임스",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-23-px-클로드-필수-스킬을-덜어-내라는-공공AX의-조언",
+   "title": "[공공AX 네트워크] 클로드 필수 스킬을 덜어 내라는 공공AX의 조언",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-23-px-AX혁신스토어-앞에-놓인-업무망-접속과-베끼기-걱정",
+   "title": "[공공AX 네트워크] AX혁신스토어 앞에 놓인 업무망 접속과 베끼기 걱정",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-23-cross-세-방이-받아-든-클로드-연말-선물과-짧은-기한",
+   "title": "[3개 방 공통] 세 방이 받아 든 클로드 연말 선물과 짧은 기한",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500681",
    "title": "플로, 챗GPT에서 곡 검색·차트 확인하는 플러그인 출시",
