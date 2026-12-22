@@ -1,12 +1,25 @@
 {
- "updated_at": "2026-12-21T22:34:00Z",
- "count": 1962,
+ "updated_at": "2026-12-22T06:33:59Z",
+ "count": 1971,
  "articles": [
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500681",
    "title": "플로, 챗GPT에서 곡 검색·차트 확인하는 플러그인 출시",
    "outlet": "스페셜타임스",
    "published": "2026-12-21",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.koreafuture.co.kr/m/view.php?idx=32953&mcode=",
+   "title": "한성숙 총리, `가칭 AX 혁신 스토어` 연내 오픈… AI 행정혁신 가속화",
+   "outlet": "한국미래일보",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-22",
@@ -120,6 +133,32 @@
    ]
   },
   {
+   "url": "https://v.daum.net/v/20261221133237366",
+   "title": "AI가 '딸' 만들고 결혼식까지…오픈AI, 실험 모델 긴급 중단",
+   "outlet": "Daum | 이데일리",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://share.google/XXR9eaGd6kMdQWvLB",
+   "title": "“공무원 5시간 뺏었다”…AI로 악성 민원 넣고는 황당 자랑 글",
+   "outlet": "share.google",
+   "published": "2026-12-21",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://news.hada.io/topic?id=39444",
    "title": "물리학자들, GPT-Ada의 도움으로 수십 년 묵은 난제 해결에 진전",
    "outlet": "GeekNews",
@@ -137,6 +176,84 @@
    "title": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
    "outlet": "GeekNews",
    "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-22",
+   "title": "AI가 ‘완료했다’고 해도 일상 업무 성공률은 최고 52%",
+   "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-22-px-국정원-AI-보안-가이드라인을-기다리는-현장",
+   "title": "[공공AX 네트워크] 국정원 AI 보안 가이드라인을 기다리는 현장",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-22-px-공공AX-언컨퍼런스에서-모인-보안-고민",
+   "title": "[공공AX 네트워크] 공공AX 언컨퍼런스 후기에 남은 보안 화두와 제안",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-22-px-AI-비서의-민원-전화를-받는-현장의-고민",
+   "title": "[공공AX 네트워크] AI 비서의 민원 전화를 받는 현장의 고민",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-22-cross-모두의-AI를-써-보고-따진-두-방의-첫-주",
+   "title": "[공공AX 네트워크·에이전트코리아] 모두의 AI를 써 보고 따진 두 방의 첫 주",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-22-cross-말로-PC를-시키는-스카이다이브의-한-주",
+   "title": "[에이전트코리아·공공AX 네트워크] 말로 PC를 시키는 스카이다이브의 한 주",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-22",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-22",
