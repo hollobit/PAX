@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T06:33:59Z",
- "count": 1971,
+ "updated_at": "2026-12-22T14:33:47Z",
+ "count": 1974,
  "articles": [
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=500681",
@@ -133,6 +133,19 @@
    ]
   },
   {
+   "url": "https://v.daum.net/v/20261222194723861",
+   "title": "공무원이 만든 AI, 행정망 들어간다… 330억 'AI 정부 실험실' 설계 착수",
+   "outlet": "Daum | 디지털데일리",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://v.daum.net/v/20261221133237366",
    "title": "AI가 '딸' 만들고 결혼식까지…오픈AI, 실험 모델 긴급 중단",
    "outlet": "Daum | 이데일리",
@@ -176,6 +189,32 @@
    "title": "Anthropic, 차기 Claude Opus부터 LLM 사전학습 연구 요청 차단",
    "outlet": "GeekNews",
    "published": "2026-12-19",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/081/0003711233",
+   "title": "중랑 공공AX, ‘언컨퍼런스’ 대상 수상",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.ddaily.co.kr/page/view/2026122113460263853",
+   "title": "행안부, 'AI 정부 실험실' 우수 지방정부에 제주&middot;김해&middot;화성&hellip;특교세 15억원 지원",
+   "outlet": "디지털데일리",
+   "published": "2026-12-21",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-22",

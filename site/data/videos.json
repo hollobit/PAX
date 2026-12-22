@@ -1,7 +1,46 @@
 {
- "updated_at": "2026-12-20T22:40:30Z",
- "count": 204,
+ "updated_at": "2026-12-22T14:33:46Z",
+ "count": 207,
  "videos": [
+  {
+   "id": "aoahIYG-oN0",
+   "title": "코딩을 모르던 구청 공무원이 만든 오픈소스, 100만 다운로드를 넘기다 | AutoRAG Agent Open-source Conference 2026 | 류승인 발표📁",
+   "channel": "테디노트 TeddyNote",
+   "url": "https://www.youtube.com/watch?v=aoahIYG-oN0",
+   "thumb": "https://i.ytimg.com/vi/aoahIYG-oN0/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "L9g9jfEOakA",
+   "title": "언론에 알려진 것보다 심각하다는 한국의 해킹 상황ㅣ지식인 클래스 EP.46 (김승주 교수)",
+   "channel": "지식인사이드",
+   "url": "https://www.youtube.com/watch?v=L9g9jfEOakA",
+   "thumb": "https://i.ytimg.com/vi/L9g9jfEOakA/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "02bRvRhGjqo",
+   "title": "3,800억 달러짜리 질문 | 만화로 읽는 앤트로픽 평전 1화",
+   "channel": "지방자치혁신뉴스",
+   "url": "https://www.youtube.com/watch?v=02bRvRhGjqo",
+   "thumb": "https://i.ytimg.com/vi/02bRvRhGjqo/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-22",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "nYagdRSNSNo",
    "title": "공사감독이 왜 삽을 들고, 어쩌다 AI로 설계 프로그램까지 만들었을까? | 2026 공공AX 언컨퍼런스 최우수상 발표 · 이수현",
