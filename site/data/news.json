@@ -1,7 +1,163 @@
 {
- "updated_at": "2026-12-23T14:33:47Z",
- "count": 1993,
+ "updated_at": "2026-12-23T22:35:24Z",
+ "count": 2006,
  "articles": [
+  {
+   "url": "https://zdnet.co.kr/view?no=20261223170406",
+   "title": "아이티센그룹, 2027년 임원인사…AI·디지털금융 사업 강화",
+   "outlet": "zdnet.co.kr",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=328300",
+   "title": "거창군, AI·드론·로봇 산업 육성 본격화…‘전략기술 실증수도’ 추진",
+   "outlet": "ㅍㅍㅅㅅ PPSS",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.newstap.co.kr/news/articleView.html?idxno=340958",
+   "title": "클로드에서 한국 판례 552만 건 기반 법률 리서치…로앤컴퍼니, 슈퍼로이어 MCP 출시",
+   "outlet": "뉴스탭",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243879",
+   "title": "LGU+, 렉스턴 PHEV에 ‘익시 드라이빙’ 탑재…차량용 AI 시장 공략",
+   "outlet": "아이티데일리",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612220945223330",
+   "title": "부산교육청 AI 통합 로그인 '펜즈', 개통 4개월 만에 가입자 3만명 돌파",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019616",
+   "title": "질병청, AI 기반 질병관리체계 전환...백신 개발부터 의료자원 관리까지",
+   "outlet": "의학신문",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43392",
+   "title": "정부, 미래 바이오 기술 선점에 8736억원 투입…AI 신약부터 뇌-컴퓨터 인터페이스까지",
+   "outlet": "인공지능신문",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43361",
+   "title": "AI가 발견한 보안 취약점, AI가 수정하고 검증한다…오픈AI, ‘GPT-6.2 사이버’ 공개",
+   "outlet": "인공지능신문",
+   "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218790",
+   "title": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단",
+   "outlet": "AI타임스",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-24-px-원격접속을-열어-두지-말라는-공공AX의-경고",
+   "title": "[공공AX 네트워크] 원격접속을 열어 두지 말라는 공공AX의 경고",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-24-px-바이브코딩-앱에-뒤따르는-책임을-따진-공공AX",
+   "title": "[공공AX 네트워크] 바이브코딩 앱에 뒤따르는 책임을 따진 공공AX",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-24-cross-자고-나면-해결된다는-대수면이론을-받아-든-세-방",
+   "title": "[3개 방 공통] 자고 나면 해결된다는 대수면이론을 받아 든 세 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261222176900003",
    "title": "SK하이닉스, 미국 실리콘밸리에 AI 칩 테스트베드 구축",
@@ -23302,6 +23458,19 @@
    "url": "https://lnkd.in/p/g_afm_69",
    "title": "정부의 AI 정책 1분 만에 정리하기 | 황현태",
    "outlet": "LinkedIn",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-08-22",
+   "last_shared": "2026-08-22",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://dreamina.capcut.com/seedance/seedance-2-5-pricing-2026",
+   "title": "Seedance 2.5 Pricing, CLI Savings and 2.6 Costs",
+   "outlet": "Dreamina",
    "published": "",
    "kind": "기사",
    "shares": 1,
