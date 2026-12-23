@@ -3840,6 +3840,76 @@
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
    }
+  },
+  {
+   "case_id": "780b0076123b32f8",
+   "axes": {
+    "permission_surface": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "secrets": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "supply_chain": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "hygiene": {
+     "verdict": "주의",
+     "note": "라이선스 명시 없음"
+    },
+    "injection": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스, 실측상 조회 전용 도구 38개·인증 없음, 도구 설명에 원문 인용 규칙 명시)"
+    },
+    "data_flow": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스, 공개 법령·판례 데이터 조회만 하고 질의어가 법제처 서버로 전송됨)"
+    }
+   },
+   "disclosure": null,
+   "checked_at": "2026-12-23",
+   "tools": {
+    "npm": "11.20.0",
+    "pip_audit": "2.9.0"
+   }
+  },
+  {
+   "case_id": "2b8e59bbba11458b",
+   "axes": {
+    "permission_surface": {
+     "verdict": "통과",
+     "note": "셸·파일 쓰기 패턴 없음(네트워크 조회 중심)"
+    },
+    "secrets": {
+     "verdict": "통과",
+     "note": "하드코딩 자격증명 패턴 없음"
+    },
+    "supply_chain": {
+     "verdict": "해당 없음",
+     "note": "npm·python 의존성 선언 없음"
+    },
+    "hygiene": {
+     "verdict": "주의",
+     "note": "라이선스 명시 없음"
+    },
+    "injection": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(저장소는 법령 Markdown 데이터뿐 — MCP 서버 코드는 별도 저장소 cli-tools, 이번 점검 범위 밖)"
+    },
+    "data_flow": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(내려받아 로컬에서 읽는 정적 데이터 — 외부 전송 경로 없음)"
+    }
+   },
+   "disclosure": null,
+   "checked_at": "2026-12-23",
+   "tools": {
+    "npm": "11.20.0",
+    "pip_audit": "2.9.0"
+   }
   }
  ]
 }

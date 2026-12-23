@@ -8294,6 +8294,18 @@
    "title": "모두의 재정 — 중앙·지방·교육재정을 통합하고 재정통계분석AI·재정법령AI와 재정 MCP 서버를 함께 연 국가 재정정보 포털",
    "org": "기획예산처",
    "url": "https://www.openfiscaldata.go.kr/mo/ko/index"
+  },
+  {
+   "id": "780b0076123b32f8",
+   "title": "국가법령정보센터 법령 MCP — 법제처가 인증 없이 연 원격 법령·판례·자치법규 조회 MCP 서버(도구 38개)",
+   "org": "법제처",
+   "url": "https://www.law.go.kr/"
+  },
+  {
+   "id": "2b8e59bbba11458b",
+   "title": "legalize-kr — 대한민국 법령을 법령별 Markdown 파일과 실제 공포일자 커밋으로 쌓은 Git 법령 저장소와 CLI·MCP 도구",
+   "org": "legalize-kr",
+   "url": "https://github.com/legalize-kr/legalize-kr"
   }
  ]
 }

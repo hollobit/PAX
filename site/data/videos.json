@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-22T14:33:46Z",
- "count": 207,
+ "updated_at": "2026-12-23T06:38:04Z",
+ "count": 209,
  "videos": [
+  {
+   "id": "z835Ko71gMA",
+   "title": "[강연] 신규 공무원 AI 활용교육 인트로: 첫날 걸려 온 치킨 주문 전화",
+   "channel": "딴짓하는 류주임",
+   "url": "https://www.youtube.com/watch?v=z835Ko71gMA",
+   "thumb": "https://i.ytimg.com/vi/z835Ko71gMA/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "j0nCO1S5o2I",
+   "title": "진짜 입스타;; 말로만 스타1 플레이해봤습니다  진짜 해외에서 난리난 미친 AI. 직접 써보니 진짜 큰일났습니다...",
+   "channel": "더신자 TheSINZA",
+   "url": "https://www.youtube.com/watch?v=j0nCO1S5o2I",
+   "thumb": "https://i.ytimg.com/vi/j0nCO1S5o2I/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "aoahIYG-oN0",
    "title": "코딩을 모르던 구청 공무원이 만든 오픈소스, 100만 다운로드를 넘기다 | AutoRAG Agent Open-source Conference 2026 | 류승인 발표📁",
