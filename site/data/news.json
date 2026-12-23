@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T06:38:07Z",
- "count": 1991,
+ "updated_at": "2026-12-23T14:33:47Z",
+ "count": 1993,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261222176900003",
@@ -163,6 +163,32 @@
    "title": "오픈AI, 미공개 내부 모델 'GPT-에이다' 기업에 제한 개방",
    "outlet": "AI타임스",
    "published": "2026-12-22",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://v.daum.net/v/20261223121001716",
+   "title": "공공 AI 전환 가속화…397개 기관, AI 활용 서비스 1118개 운영 중",
+   "outlet": "Daum | 세계일보",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-23",
+   "last_shared": "2026-12-23",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://inf.run/U8r3t",
+   "title": "나처럼 일하고, 나 대신 일하는 AI 에이전트 만들기 (feat. LLM Wiki)| 인프런 오리지널 - 인프런 강의",
+   "outlet": "인프런",
+   "published": "2026-12-23",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-23",
