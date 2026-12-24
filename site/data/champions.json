@@ -8306,6 +8306,18 @@
    "title": "legalize-kr — 대한민국 법령을 법령별 Markdown 파일과 실제 공포일자 커밋으로 쌓은 Git 법령 저장소와 CLI·MCP 도구",
    "org": "legalize-kr",
    "url": "https://github.com/legalize-kr/legalize-kr"
+  },
+  {
+   "id": "1ad21e60befce66c",
+   "title": "산타 119 — NIST 트리 화재 실험을 BUL:C로 다시 계산해 그린 1인칭 크리스마스 화재 진압 브라우저 게임",
+   "org": "소방 분야(개인 개발)",
+   "url": "https://santa119.santafire.workers.dev/"
+  },
+  {
+   "id": "bc0d1884751cf681",
+   "title": "평화공존 다이어리 — PC와 휴대폰을 일회용 키로 잇고 안드로이드 앱도 내려받는 공직자 개인 개발 웹 다이어리",
+   "org": "공직 현장(개인 개발)",
+   "url": "https://peacediary.onrender.com/"
   }
  ]
 }

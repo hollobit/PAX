@@ -1,12 +1,51 @@
 {
- "updated_at": "2026-12-23T22:35:24Z",
- "count": 2006,
+ "updated_at": "2026-12-24T02:34:36Z",
+ "count": 2015,
  "articles": [
+  {
+   "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=132045",
+   "title": "공공기관 인공지능 활용 서비스 목록 공표",
+   "outlet": "행정안전부",
+   "published": "",
+   "kind": "공고·안내",
+   "shares": 2,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132022",
+   "title": "행안부, 12월 24일(목) ‘공공기관 AI 활용 서비스’ 전수조사 결과 발표",
+   "outlet": "행정안전부",
+   "published": "",
+   "kind": "보도자료",
+   "shares": 2,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://zdnet.co.kr/view?no=20261223170406",
    "title": "아이티센그룹, 2027년 임원인사…AI·디지털금융 사업 강화",
    "outlet": "zdnet.co.kr",
    "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.tensorworld.com/blog/axiom/v1.0",
+   "title": "TensorAxiom — TensorWorld",
+   "outlet": "tensorworld.com",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-24",
@@ -68,6 +107,32 @@
    ]
   },
   {
+   "url": "https://www.etnews.com/20261223000497",
+   "title": "클로드서 국내 판례 기반 답변…로앤컴퍼니 '슈퍼로이어' 연동",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.city.kitakyushu.lg.jp/tobata/w7100245.html",
+   "title": "戸畑区役所職員応援AX実証プロジェクト",
+   "outlet": "北九州市",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019616",
    "title": "질병청, AI 기반 질병관리체계 전환...백신 개발부터 의료자원 관리까지",
    "outlet": "의학신문",
@@ -111,6 +176,58 @@
    "title": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단",
    "outlet": "AI타임스",
    "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://view.asiae.co.kr/article/2026122300330411219",
+   "title": "2차 공공기관 이전 발표 코앞 … 박완수 경남지사 \"도 산하 공공기관·부서 재배치 검토하라\"",
+   "outlet": "아시아경제",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.southcn.com/node_54a44f01a2/69739ee2d8.shtml",
+   "title": "明年起施行！广州为AI立法，“三张清单”推动供需对接",
+   "outlet": "南方网",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.etnews.com/20261223000066",
+   "title": "파네시아, AMD와 손잡고 AI 데이터센터 CXL 메모리 확장 시장 공략",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-24",
+   "title": "한강서 AI가 비명 감지하면 드론이 구명튜브 투하",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-24",
