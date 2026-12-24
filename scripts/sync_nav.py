@@ -33,6 +33,7 @@ NAV: tuple[tuple[str, str], ...] = (
 
 # 관련 사이트(외부) 메뉴 — 새 창으로 연다
 EXTERNAL: tuple[tuple[str, str], ...] = (
+    ("https://sillok.pubax.org", "공공AX 실록 ↗"),
     ("https://hollobit.github.io/GAPI2/ecosystem.html", "MCP·AI 도구 ↗"),
     ("https://ax360.kr/national-ax-project/card", "AX 사업 찾기 ↗"),
     ("https://ax360.kr/national-ai-resource/model", "AX 자원 찾기 ↗"),
