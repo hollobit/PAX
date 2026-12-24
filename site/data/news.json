@@ -1,7 +1,176 @@
 {
- "updated_at": "2026-12-24T14:34:08Z",
- "count": 2017,
+ "updated_at": "2026-12-24T22:34:11Z",
+ "count": 2031,
  "articles": [
+  {
+   "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325526",
+   "title": "충남 자치경찰위, AI·행정실무 맞춤형 교육 3528명 이수",
+   "outlet": "jeonmae.co.kr",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612241459595347",
+   "title": "고양시, AI 기반 실시간 교통신호 기술 실증 업무협약",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612241456149265",
+   "title": "경기 광주시 \"AI 비서 활용한 민원 전화 응대 제한\"",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612241022379712",
+   "title": "서울 청년 50만 명에 생성형 AI 1년 무료…내달 4일부터 신청",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725297",
+   "title": "오픈AI, 인텔 맥과 결별…챗GPT·코덱스 지원 종료",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bloter.net/news/articleView.html?idxno=682425",
+   "title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
+   "outlet": "블로터",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218832",
+   "title": "엔비디아, 휴머노이드 이동·조작 통합...GPT·스카이다이브로 제어",
+   "outlet": "AI타임스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218826",
+   "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개",
+   "outlet": "AI타임스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218821",
+   "title": "카카오, AI 브랜드 ‘하츠'로 교통정리…‘챗GPT 포 카카오’는 유지",
+   "outlet": "AI타임스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.hada.io/topic?id=39545",
+   "title": "SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B",
+   "outlet": "GeekNews",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-25-px-클로드-안전장치에-막힌-엑셀-검수와-갈아타기-고민",
+   "title": "[공공AX 네트워크] 클로드 안전장치에 막힌 엑셀 검수와 갈아타기 고민",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-25-px-법령-MCP에-이어-코닥까지-오른-챗GPT-공식-플러그인",
+   "title": "[공공AX 네트워크] 법령 MCP에 이어 코닥까지 오른 챗GPT 공식 플러그인",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-25-cross-저마다-다른-까닭으로-로컬-모델을-찾는-두-방",
+   "title": "[에이전트코리아·공공AX 네트워크] 저마다 다른 까닭으로 로컬 모델을 찾는 두 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=132045",
    "title": "공공기관 인공지능 활용 서비스 목록 공표",
@@ -72,6 +241,19 @@
    "title": "클로드에서 한국 판례 552만 건 기반 법률 리서치…로앤컴퍼니, 슈퍼로이어 MCP 출시",
    "outlet": "뉴스탭",
    "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.news1.kr/politics/president/6398473",
+   "title": "李대통령 \"AI 활용 못하면 도태…공무원 AI 역량 강화\" 지시",
+   "outlet": "뉴스1",
+   "published": "2026-12-24",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-24",

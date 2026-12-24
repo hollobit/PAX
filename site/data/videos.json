@@ -1,13 +1,39 @@
 {
- "updated_at": "2026-12-24T14:34:06Z",
- "count": 210,
+ "updated_at": "2026-12-24T22:34:06Z",
+ "count": 211,
  "videos": [
+  {
+   "id": "aoahIYG-oN0",
+   "title": "코딩을 모르던 구청 공무원이 만든 오픈소스, 100만 다운로드를 넘기다 | AutoRAG Agent Open-source Conference 2026 | 류승인 발표📁",
+   "channel": "테디노트 TeddyNote",
+   "url": "https://www.youtube.com/watch?v=aoahIYG-oN0",
+   "thumb": "https://i.ytimg.com/vi/aoahIYG-oN0/mqdefault.jpg",
+   "shares": 2,
+   "first_shared": "2026-12-22",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "vOMBD5NvYrU",
    "title": "GPT 최신 모델의 신기한 능력 6가지",
    "channel": "AI 특이점",
    "url": "https://www.youtube.com/watch?v=vOMBD5NvYrU",
    "thumb": "https://i.ytimg.com/vi/vOMBD5NvYrU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "eTft3pej7DY",
+   "title": "현장에서 말로 지시하면 도면이 된다 | 토목AX 1분 30초",
+   "channel": "삽질말고 AI",
+   "url": "https://www.youtube.com/watch?v=eTft3pej7DY",
+   "thumb": "https://i.ytimg.com/vi/eTft3pej7DY/mqdefault.jpg",
    "shares": 1,
    "first_shared": "2026-12-24",
    "last_shared": "2026-12-24",
@@ -37,19 +63,6 @@
    "shares": 1,
    "first_shared": "2026-12-23",
    "last_shared": "2026-12-23",
-   "sources": [
-    "kakao"
-   ]
-  },
-  {
-   "id": "aoahIYG-oN0",
-   "title": "코딩을 모르던 구청 공무원이 만든 오픈소스, 100만 다운로드를 넘기다 | AutoRAG Agent Open-source Conference 2026 | 류승인 발표📁",
-   "channel": "테디노트 TeddyNote",
-   "url": "https://www.youtube.com/watch?v=aoahIYG-oN0",
-   "thumb": "https://i.ytimg.com/vi/aoahIYG-oN0/mqdefault.jpg",
-   "shares": 1,
-   "first_shared": "2026-12-22",
-   "last_shared": "2026-12-22",
    "sources": [
     "kakao"
    ]
