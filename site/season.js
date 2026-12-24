@@ -7,11 +7,12 @@
  *  새 기념일 추가: SEASONS에 한 줄 + style.css "기념일 배경" 구역에 같은 이름의 규칙.
  *    from/to — 'MM-DD'(해마다 반복) 또는 'YYYY-MM-DD'(음력 명절처럼 해마다 다른 날), 양 끝 포함.
  *    fall    — 내리는 효과: 'snow' | 'petal' | null.
+ *    neon    — true면 상단 큰 제목을 단어별 컬러 네온사인으로(색은 style.css의 --neon-1~3).
  *  미리보기: 주소 끝에 ?season=christmas (끄기는 ?season=none) — 그 탭에서만 유지된다.
  *  움직임 줄이기 설정이면 내리는 효과는 멈춘 그림으로 그린다. */
 (() => {
   const SEASONS = [
-    { name: 'christmas', from: '12-20', to: '12-26', fall: 'snow' },
+    { name: 'christmas', from: '12-20', to: '12-26', fall: 'snow', neon: true },
   ];
   const PREVIEW_KEY = 'pax-season-preview';
 
@@ -59,6 +60,24 @@
     layer.appendChild(scene);
     document.body.prepend(layer);
     if (season.fall) startFall(layer, season.fall);
+    if (season.neon) neonTitle();
+  }
+
+  function neonTitle() {
+    // 사례 상세 페이지는 제목이 길어 빼고, 목록 페이지의 큰 제목만 네온으로 바꾼다
+    if (document.querySelector('.case-page')) return;
+    const h1 = document.querySelector('.site-header h1');
+    if (!h1 || h1.classList.contains('neon-title') || h1.children.length) return;
+    const words = h1.textContent.trim().split(/\s+/);
+    h1.textContent = '';
+    words.forEach((w, i) => {
+      if (i) h1.append(' ');
+      const span = document.createElement('span');
+      span.className = 'neon-word';
+      span.textContent = w;
+      h1.append(span);
+    });
+    h1.classList.add('neon-title');
   }
 
   function startFall(layer, kind) {

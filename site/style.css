@@ -3618,3 +3618,44 @@ a.dash-tile:hover, a.dash-tile:focus-visible {
 @media (max-width: 640px) {
   .theme-toggle { top: 0.6rem; right: 0.6rem; font-size: 0.75rem; }
 }
+
+/* 기념일 네온 제목 — season.js가 neon:true인 기념일에 상단 큰 제목을 단어별 span으로 나눈다.
+   단어마다 --neon-1·2·3을 돌려 쓰고, 두 번째 단어만 가끔 깜빡인다(움직임 줄이기면 멈춤). */
+:root[data-season="christmas"] {
+  --neon-1: #e3262b;   /* 빨강 */
+  --neon-2: #109447;   /* 초록 */
+  --neon-3: #c98200;   /* 금색 */
+  --neon-core-mix: 0%; /* 밝은 화면: 글자색 = 네온색 */
+}
+:root[data-season="christmas"][data-theme="dark"] {
+  --neon-1: #ff4d52;
+  --neon-2: #3dff8f;
+  --neon-3: #ffd23f;
+  --neon-core-mix: 55%; /* 어두운 화면: 흰 심지에 네온색 */
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-season="christmas"]:not([data-theme="light"]) {
+    --neon-1: #ff4d52;
+    --neon-2: #3dff8f;
+    --neon-3: #ffd23f;
+    --neon-core-mix: 55%;
+  }
+}
+.neon-title .neon-word {
+  --c: var(--neon-1);
+  color: color-mix(in srgb, #fff var(--neon-core-mix, 0%), var(--c));
+  text-shadow:
+    0 0 1px color-mix(in srgb, #fff 60%, var(--c)),
+    0 0 6px var(--c),
+    0 0 14px color-mix(in srgb, var(--c) 70%, transparent),
+    0 0 30px color-mix(in srgb, var(--c) 45%, transparent);
+}
+.neon-title .neon-word:nth-of-type(3n+2) { --c: var(--neon-2); animation: neon-flicker 7s infinite; }
+.neon-title .neon-word:nth-of-type(3n)   { --c: var(--neon-3); }
+@keyframes neon-flicker {
+  0%, 90%, 93%, 96%, 100% { opacity: 1; }
+  91.5%, 94.5% { opacity: 0.55; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .neon-title .neon-word { animation: none !important; }
+}
