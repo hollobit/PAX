@@ -7,7 +7,7 @@
  *  새 기념일 추가: SEASONS에 한 줄 + style.css "기념일 배경" 구역에 같은 이름의 규칙.
  *    from/to — 'MM-DD'(해마다 반복) 또는 'YYYY-MM-DD'(음력 명절처럼 해마다 다른 날), 양 끝 포함.
  *    fall    — 내리는 효과: 'snow' | 'petal' | null.
- *    neon    — true면 상단 큰 제목을 단어별 컬러 네온사인으로(색은 style.css의 --neon-1~3).
+ *    neon    — true면 상단 큰 제목을 글자별 컬러 네온사인으로(색은 style.css의 --neon-1~3, 트리 전구처럼 여러 방식으로 반짝임).
  *  미리보기: 주소 끝에 ?season=christmas (끄기는 ?season=none) — 그 탭에서만 유지된다.
  *  움직임 줄이기 설정이면 내리는 효과는 멈춘 그림으로 그린다. */
 (() => {
@@ -68,16 +68,118 @@
     if (document.querySelector('.case-page')) return;
     const h1 = document.querySelector('.site-header h1');
     if (!h1 || h1.classList.contains('neon-title') || h1.children.length) return;
-    const words = h1.textContent.trim().split(/\s+/);
+    const text = h1.textContent.trim();
+    const COLORS = 3;                       // style.css --neon-1~3
+    const pick = () => 1 + Math.floor(Math.random() * COLORS);
+    const chars = [];
     h1.textContent = '';
-    words.forEach((w, i) => {
+    h1.setAttribute('aria-label', text);    // 화면 낭독기는 글자 조각 대신 제목 전체를 읽는다
+    text.split(/\s+/).forEach((w, i) => {
       if (i) h1.append(' ');
-      const span = document.createElement('span');
-      span.className = 'neon-word';
-      span.textContent = w;
-      h1.append(span);
+      const word = document.createElement('span');   // 단어 안에서 줄이 끊기지 않게 묶는다
+      word.className = 'neon-word';
+      word.setAttribute('aria-hidden', 'true');
+      for (const ch of w) {
+        const c = document.createElement('span');
+        c.className = 'neon-char';
+        c.dataset.c = pick();
+        c.textContent = ch;
+        word.append(c);
+        chars.push(c);
+      }
+      h1.append(word);
     });
     h1.classList.add('neon-title');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    // 크리스마스트리 전구처럼 여러 반짝임 방식을 몇 초마다 바꿔 가며 돌린다
+    chars.forEach((c, i) => c.style.setProperty('--i', i));
+    const MODE_CLASSES = ['neon-mode-chase', 'neon-mode-alt-a', 'neon-mode-alt-b', 'neon-mode-wave', 'neon-mode-breathe'];
+    let timers = [];
+    const later = (fn, ms) => timers.push(setTimeout(fn, ms));
+    const every = (fn, ms) => timers.push(setInterval(fn, ms));
+    function clearMode() {
+      timers.forEach((t) => { clearTimeout(t); clearInterval(t); });
+      timers = [];
+      h1.classList.remove(...MODE_CLASSES);
+      chars.forEach((c) => c.classList.remove('neon-on', 'neon-blink'));
+    }
+    function blink(c) {
+      c.classList.remove('neon-blink');
+      void c.offsetWidth;                   // 같은 글자를 연달아 골라도 애니메이션을 다시 시작
+      c.classList.add('neon-blink');
+    }
+    const MODES = {
+      // 무작위 반짝임: 몇 글자씩 깜빡이며 절반은 색이 바뀐다
+      twinkle() {
+        const tick = () => {
+          const n = 1 + Math.floor(Math.random() * 3);
+          for (let k = 0; k < n; k++) {
+            const c = chars[Math.floor(Math.random() * chars.length)];
+            blink(c);
+            if (Math.random() < 0.5) c.dataset.c = pick();
+          }
+          later(tick, 200 + Math.random() * 450);
+        };
+        tick();
+      },
+      // 쫓아가기: 불이 왼쪽에서 오른쪽으로 한 글자씩 달려간다
+      chase() {
+        h1.classList.add('neon-mode-chase');
+        let i = 0;
+        every(() => {
+          chars.forEach((c) => c.classList.remove('neon-on'));
+          for (let k = 0; k < 3; k++) chars[(i + k) % chars.length].classList.add('neon-on');
+          i = (i + 1) % chars.length;
+        }, 110);
+      },
+      // 번갈아 켜기: 홀수·짝수 글자가 교대로
+      alternate() {
+        let a = true;
+        const flip = () => {
+          h1.classList.toggle('neon-mode-alt-a', a);
+          h1.classList.toggle('neon-mode-alt-b', !a);
+          a = !a;
+        };
+        flip(); every(flip, 450);
+      },
+      // 물결: 밝기가 글자를 따라 흘러간다(CSS 애니메이션 지연)
+      wave() { h1.classList.add('neon-mode-wave'); },
+      // 색 돌리기: 빨강→초록→금색이 글자를 따라 옆으로 밀려간다
+      rotate() {
+        let step = 0;
+        every(() => {
+          step = (step + 1) % COLORS;
+          chars.forEach((c, i) => { c.dataset.c = 1 + ((i + step) % COLORS); });
+        }, 380);
+      },
+      // 숨쉬기: 전체가 천천히 밝아졌다 어두워진다, 가끔 전체 번쩍
+      breathe() {
+        h1.classList.add('neon-mode-breathe');
+        every(() => {
+          if (Math.random() < 0.35) { h1.classList.remove('neon-surge'); void h1.offsetWidth; h1.classList.add('neon-surge'); }
+        }, 1200);
+      },
+    };
+    const order = Object.keys(MODES);
+    let current = -1, cycle = 0;
+    function nextMode() {
+      clearMode();
+      // 바로 앞 방식은 피해서 무작위로 고른다
+      let k;
+      do { k = Math.floor(Math.random() * order.length); } while (k === current && order.length > 1);
+      current = k;
+      h1.dataset.neonMode = order[k];
+      MODES[order[k]]();
+      clearTimeout(cycle);
+      cycle = setTimeout(nextMode, 5500 + Math.random() * 2500);
+    }
+    nextMode();
+    document.addEventListener('visibilitychange', () => {
+      clearTimeout(cycle);
+      clearMode();
+      if (!document.hidden) nextMode();
+    });
   }
 
   function startFall(layer, kind) {
