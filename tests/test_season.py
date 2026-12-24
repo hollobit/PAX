@@ -26,3 +26,21 @@ def test_season_table_has_matching_css_rules():
     assert names, "SEASONS 표가 비어 있음"
     for name in names:
         assert f'[data-season="{name}"]' in css, f"{name} 배경 규칙이 style.css에 없음"
+
+
+def test_theme_toggle_on_every_styled_page_before_season():
+    """화면 모드(theme.js)는 첫 화면 전에 적용되도록 배경 스크립트보다 먼저 실린다."""
+    for p in sorted(SITE.glob("*.html")):
+        text = p.read_text(encoding="utf-8")
+        if p.name in EXCLUDED or "style.css" not in text:
+            continue
+        assert "theme.js" in text, f"{p.name}에 theme.js 없음"
+        assert text.index("theme.js") < text.index("season.js"), p.name
+
+
+def test_no_undefined_css_variables_with_fallback():
+    """정의 없는 변수의 기본값(#fff 등)은 다크 모드에서 흰 카드로 남는다 — 정의된 변수만 쓴다."""
+    css = (SITE / "style.css").read_text(encoding="utf-8")
+    defined = set(re.findall(r"(--[\w-]+)\s*:", css))
+    undefined = {v for v in re.findall(r"var\((--[\w-]+)\s*,", css) if v not in defined} - {"--i"}
+    assert undefined == set()

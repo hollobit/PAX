@@ -182,6 +182,10 @@ def main():
     season_path = Path("site/season.js")
     season_js = (f'  <script src="../season.js?v={digest(season_path)}"></script>'
                  if season_path.exists() else "")
+    # 화면 모드 선택(자동·밝게·어둡게) — 배경 스크립트보다 먼저 실어 첫 화면부터 고른 모드로 그린다
+    theme_path = Path("site/theme.js")
+    if theme_path.exists():
+        season_js = f'  <script src="../theme.js?v={digest(theme_path)}"></script>\n' + season_js
     # 인기·신규·북마크는 브라우저에서 그린다 — 스크립트가 없으면(테스트 등) 정적 내용만 낸다
     # 상세 페이지는 stamp_assets 단계보다 먼저 만들어지므로, 스크립트의 import 스탬프를 여기서 먼저 굳힌다
     if PAGE_JS.exists():
