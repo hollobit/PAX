@@ -56,6 +56,7 @@ PAX = Threads `공공AX` 태그 + 카카오톡 오픈채팅 "공공AX 네트워�
 빌드 순서는 `scripts/pax/run.py`가 정본이다. 테스트: `python3 -m pytest`. 공개 저장소 점검(비공개 경로·채팅방 ID·
 비밀 키·깨진 JSON): `python3 scripts/check_repo.py` — 둘 다 푸시마다 CI(`.github/workflows/ci.yml`)가 돌린다.
 상단 메뉴(주요·관련 사이트)는 `scripts/sync_nav.py`의 NAV·EXTERNAL 한 곳에서 고친다(사례 상세 페이지도 같은 목록).
+기념일 배경(크리스마스 눈 풍경 등)은 `site/season.js`의 `SEASONS` 날짜표와 `site/style.css` "기념일 배경" 구역에서 고친다 — 배경만 바꾸고 본문은 건드리지 않는다(사례 상세 페이지 포함, 3D PAX 제외). 미리보기 `?season=이름`, 끄기 `?season=none`.
 원장 교차 점검: `PYTHONPATH=scripts python3 -m pax.ledger`.
 디자인 패턴 자료(PAX-DP 사례별 태깅·카탈로그) 갱신: `PYTHONPATH=scripts python3 scripts/sync_patterns.py --src <원본 작업 저장소>` → `data/patterns/` — 책이 개정될 때만 손으로 돌리고, 상세 페이지는 다음 후처리에서 반영된다. 카카오 워치독 등록(새 기기): `bash scripts/launchd/install_watchdog.sh`.
 오픈톡 현황 알림: `bash scripts/kakao_digest.sh` — 전날까지의 현황(사례·챔피언·가입자·동영상·뉴스)과 전날 변경 기록을

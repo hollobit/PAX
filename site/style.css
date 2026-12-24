@@ -3494,3 +3494,59 @@ a.dash-tile:hover, a.dash-tile:focus-visible {
   color: var(--accent-gold);
   font-weight: 600;
 }
+
+/* ---- 기념일 배경 ---------------------------------------------------------
+   season.js가 날짜표(SEASONS)에 맞춰 <html data-season="이름">과 .season-layer를 단다.
+   본문·카드 색은 그대로 두고 화면 바탕과 뒤쪽 장식만 바꾼다.
+   새 기념일: season.js SEASONS 한 줄 + 아래에 [data-season="이름"] 규칙.
+   ------------------------------------------------------------------------- */
+.season-layer {
+  position: fixed;
+  inset: 0;
+  z-index: -1;            /* 본문 뒤, 바탕색 위 */
+  pointer-events: none;
+  overflow: hidden;
+}
+.season-scene {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: clamp(110px, 22vh, 220px);
+  background-repeat: repeat-x;
+  background-position: bottom center;
+  background-size: auto 100%;
+}
+.season-fall {
+  position: absolute;
+  inset: 0;
+}
+
+/* 크리스마스 — 눈 내리는 겨울밤·눈 덮인 언덕과 전나무 */
+:root[data-season="christmas"] {
+  --season-flake: rgba(118, 146, 180, 0.55);
+  --season-sky: linear-gradient(180deg, #dfe8f1 0%, #eef3f7 55%, #f7f9fb 100%);
+  --season-hills: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' preserveAspectRatio='none'%3E%3Cg fill='%237f9bb5' fill-opacity='.35'%3E%3Cpath d='M60 150l22-60 22 60zM70 115l12-40 12 40zM210 160l26-74 26 74zM222 120l14-46 14 46zM430 150l20-56 20 56zM440 116l10-36 10 36zM530 165l24-66 24 66zM541 128l13-42 13 42z'/%3E%3C/g%3E%3Cpath d='M0 160 Q120 120 250 150 T480 140 T600 150 V200 H0z' fill='%23ffffff' fill-opacity='.85'/%3E%3Cpath d='M0 180 Q150 150 300 175 T600 170 V200 H0z' fill='%23f2f6fa'/%3E%3C/svg%3E");
+}
+:root[data-season="christmas"][data-theme="dark"] {
+  --season-flake: rgba(255, 255, 255, 0.8);
+  --season-sky: linear-gradient(180deg, #0c1424 0%, #142038 60%, #1b2a44 100%);
+  --season-hills: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' preserveAspectRatio='none'%3E%3Cg fill='%23071019' fill-opacity='.75'%3E%3Cpath d='M60 150l22-60 22 60zM70 115l12-40 12 40zM210 160l26-74 26 74zM222 120l14-46 14 46zM430 150l20-56 20 56zM440 116l10-36 10 36zM530 165l24-66 24 66zM541 128l13-42 13 42z'/%3E%3C/g%3E%3Cpath d='M0 160 Q120 120 250 150 T480 140 T600 150 V200 H0z' fill='%23c9d6e6' fill-opacity='.35'/%3E%3Cpath d='M0 180 Q150 150 300 175 T600 170 V200 H0z' fill='%23dfe8f2' fill-opacity='.45'/%3E%3C/svg%3E");
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-season="christmas"]:not([data-theme="light"]) {
+    --season-flake: rgba(255, 255, 255, 0.8);
+    --season-sky: linear-gradient(180deg, #0c1424 0%, #142038 60%, #1b2a44 100%);
+    --season-hills: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' preserveAspectRatio='none'%3E%3Cg fill='%23071019' fill-opacity='.75'%3E%3Cpath d='M60 150l22-60 22 60zM70 115l12-40 12 40zM210 160l26-74 26 74zM222 120l14-46 14 46zM430 150l20-56 20 56zM440 116l10-36 10 36zM530 165l24-66 24 66zM541 128l13-42 13 42z'/%3E%3C/g%3E%3Cpath d='M0 160 Q120 120 250 150 T480 140 T600 150 V200 H0z' fill='%23c9d6e6' fill-opacity='.35'/%3E%3Cpath d='M0 180 Q150 150 300 175 T600 170 V200 H0z' fill='%23dfe8f2' fill-opacity='.45'/%3E%3C/svg%3E");
+  }
+}
+:root[data-season="christmas"] body {
+  background-color: transparent;
+  background-image: none;
+}
+:root[data-season="christmas"] {
+  background: var(--season-sky) fixed;
+}
+:root[data-season="christmas"] .season-scene {
+  background-image: var(--season-hills);
+}

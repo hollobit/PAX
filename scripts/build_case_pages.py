@@ -64,6 +64,7 @@ TEMPLATE = """<!DOCTYPE html>
   <meta property="og:url" content="{base}/case/{cid}.html">
   <meta property="og:site_name" content="모두의 공공AX 사례 아카이브">{og_image}
   <link rel="stylesheet" href="../style.css?v={css_v}">
+{season_js}
 </head>
 <body>
   <header class="site-header">
@@ -177,6 +178,10 @@ def main():
     # 메뉴는 sync_nav의 목록을 그대로 쓴다(한 단계 아래라 '../'), 스타일은 콘텐츠 해시로 캐시를 무효화한다
     nav, external = render_nav("case", "    ", "../"), render_external("    ")
     css_v = digest(Path("site/style.css"))
+    # 기념일 배경(날짜표에 맞춰 배경만 바꿈) — 파일이 없으면(테스트 등) 싣지 않는다
+    season_path = Path("site/season.js")
+    season_js = (f'  <script src="../season.js?v={digest(season_path)}"></script>'
+                 if season_path.exists() else "")
     # 인기·신규·북마크는 브라우저에서 그린다 — 스크립트가 없으면(테스트 등) 정적 내용만 낸다
     # 상세 페이지는 stamp_assets 단계보다 먼저 만들어지므로, 스크립트의 import 스탬프를 여기서 먼저 굳힌다
     if PAGE_JS.exists():
@@ -231,7 +236,7 @@ def main():
         page = TEMPLATE.format(
             og_image=og_image, thumb=thumb, page_js=page_js, collected=esc(c.get("collected_at")),
             details=detail_list(c), developer=developer_section(c["id"], champions, titles),
-            patterns=pattern_section(c["id"], dp_cases.get(c["id"]), dp_catalog, peers=peers_of(c["id"])), nav=nav, external=external, css_v=css_v, base=BASE, cid=esc(c["id"]), title=esc(c["title"]),
+            patterns=pattern_section(c["id"], dp_cases.get(c["id"]), dp_catalog, peers=peers_of(c["id"])), nav=nav, external=external, css_v=css_v, season_js=season_js, base=BASE, cid=esc(c["id"]), title=esc(c["title"]),
             desc=esc(c["summary"][:150]), org=esc(c["org"]), org_type=esc(c["org_type"]),
             region=f" · {esc(c['region'])}" if c.get("region") else "",
             task=esc(c.get("task_category") or "분류 없음"), date=esc(c["date"]),
