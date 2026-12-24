@@ -1,6 +1,6 @@
 {
  "evaluated_at": "2026-12-24",
- "total": 748,
+ "total": 749,
  "cases": [
   {
    "no": 1,
@@ -24683,6 +24683,39 @@
    "tool_type": "웹 서비스",
    "audience": "G2C 공개",
    "p": "P2 시스템 쓰기(잠정)",
+   "approval_gate": "미확인",
+   "audit_log": "미확인"
+  },
+  {
+   "no": 751,
+   "id": "c0ccd06958aacd11",
+   "org": "워크브릿지(민간 참고자료)",
+   "title": "공직자 바이브코딩 결과물 실무 적용 가이드 — 업무 반입 전 보안·법령 자체 점검표",
+   "ax_prev": "AI-Ready",
+   "ax": "AI-Ready",
+   "s": "S1",
+   "s_name": "Single tool",
+   "c": "C0",
+   "c_name": "기능 제공",
+   "m": "해당 없음",
+   "m_name": "비-MCP 사례",
+   "native_scope": "해당 없음",
+   "status": "Published tool",
+   "scope": "External",
+   "mcp_role": "Unknown/None",
+   "risk": "R0 최소",
+   "human": "해당 없음",
+   "evidence": "E2 화면·서비스 확인",
+   "confidence": "중간",
+   "gate": "상위 관문 미충족/해당 없음",
+   "rationale": "바이브코딩 결과물을 업무에 들이기 전 보안·개인정보·배포 항목을 도구 유형별로 점검하게 하는 정적 웹 가이드와 PDF·엑셀 점검표로, AI를 직접 호출하지 않아 AI-Ready·S1·C0로 본다. 공개 페이지에서 유형 선택·점검 항목·개정 이력을 직접 확인했고, 공식 배포가 아닌 민간 참고자료임을 스스로 밝히고 있다.",
+   "feedback": "미확인",
+   "resilience": "해당 없음(정적 안내 자료, 개정 이력 공개)",
+   "post_url": "",
+   "service_url": "https://workbridge-public-ax-guide.tonyahn80.chatgpt.site/",
+   "tool_type": "웹 서비스",
+   "audience": "G2C 공개",
+   "p": "P1 산출물 생성(잠정)",
    "approval_gate": "미확인",
    "audit_log": "미확인"
   }

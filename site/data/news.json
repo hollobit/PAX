@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T02:34:36Z",
- "count": 2015,
+ "updated_at": "2026-12-24T06:36:21Z",
+ "count": 2016,
  "articles": [
   {
    "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=132045",
@@ -189,6 +189,19 @@
    "title": "2차 공공기관 이전 발표 코앞 … 박완수 경남지사 \"도 산하 공공기관·부서 재배치 검토하라\"",
    "outlet": "아시아경제",
    "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://v.daum.net/v/20261224140107312",
+   "title": "보고서는 챗GPT, 어르신 안부전화는 국산…공공 AI, 업무 따라 골라 쓴다",
+   "outlet": "Daum | 디지털데일리",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-24",
