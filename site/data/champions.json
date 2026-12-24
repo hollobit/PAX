@@ -8318,6 +8318,24 @@
    "title": "평화공존 다이어리 — PC와 휴대폰을 일회용 키로 잇고 안드로이드 앱도 내려받는 공직자 개인 개발 웹 다이어리",
    "org": "공직 현장(개인 개발)",
    "url": "https://peacediary.onrender.com/"
+  },
+  {
+   "id": "0b3317117fb72ef1",
+   "title": "모두의 AI · 에이닷올 — 전화·문자로 공공 증명서 발급과 KTX 예매까지 맡기는 SK텔레콤 컨소시엄의 전 국민 무료 AI",
+   "org": "SK텔레콤 컨소시엄(과기정통부 모두의 AI)",
+   "url": "https://all.adot.ai/modu/home"
+  },
+  {
+   "id": "c5e877e767242b5a",
+   "title": "모두의 AI · 이음큐브 — 다음 포털·전화·지니TV에서 혜택 조회와 청약 자격 확인을 돕는 KT 컨소시엄의 전 국민 무료 AI",
+   "org": "KT 컨소시엄(과기정통부 모두의 AI)",
+   "url": "https://eeumcube.daum.net/moai?w=ai"
+  },
+  {
+   "id": "1a9b9c8620ef0bcd",
+   "title": "모두의 AI · 톡톡박사 — 카카오톡 대화창에서 주민등록등본 발급·국민연금 조회·KTX 예매까지 하는 카카오 컨소시엄의 전 국민 무료 AI",
+   "org": "카카오 컨소시엄(과기정통부 모두의 AI)",
+   "url": "https://ai4all.kakao.com"
   }
  ]
 }

@@ -2,27 +2,27 @@
  "generated_at": "2026-12-24",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 745,
+ "total_cases": 748,
  "total_champions": 270,
  "community": {
-  "members": 3252,
-  "kakao_week": 2853,
-  "kakao_total_observed": 90884,
+  "members": 3254,
+  "kakao_week": 2857,
+  "kakao_total_observed": 90888,
   "threads_observed": 500
  },
  "certified_champions": 5,
- "unattributed_cases": 233,
+ "unattributed_cases": 236,
  "ax_distribution": {
   "AI-Ready": 470,
-  "AI-Enabled": 239,
+  "AI-Enabled": 242,
   "AX 단계 외": 31,
   "AI-First": 5
  },
  "c_axis_mean": 0.97,
  "p_distribution": {
-  "P0": 226,
-  "P1": 489,
-  "P2": 30
+  "P0": 227,
+  "P1": 490,
+  "P2": 31
  },
  "model_dependency": {
   "미확인": 69,
@@ -31,7 +31,7 @@
   "혼합": 22,
   "해외 상용 API": 79,
   "모델 중립(BYO)": 119,
-  "국산 독자모델": 8,
+  "국산 독자모델": 11,
   "미상": 47,
   "국산 오픈웨이트": 1
  },
@@ -1080,6 +1080,21 @@
      "LG EXAONE",
      "Upstage Solar"
     ]
+   },
+   {
+    "id": "0b3317117fb72ef1",
+    "title": "모두의 AI · 에이닷올 — 전화·문자로 공공 증명서 발급과 KTX 예매까지 맡기는 SK텔레콤 컨소시엄의 전 국민 무료 AI",
+    "models": []
+   },
+   {
+    "id": "c5e877e767242b5a",
+    "title": "모두의 AI · 이음큐브 — 다음 포털·전화·지니TV에서 혜택 조회와 청약 자격 확인을 돕는 KT 컨소시엄의 전 국민 무료 AI",
+    "models": []
+   },
+   {
+    "id": "1a9b9c8620ef0bcd",
+    "title": "모두의 AI · 톡톡박사 — 카카오톡 대화창에서 주민등록등본 발급·국민연금 조회·KTX 예매까지 하는 카카오 컨소시엄의 전 국민 무료 AI",
+    "models": []
    }
   ],
   "dist_detail": {
@@ -1108,7 +1123,7 @@
     "specified": 15
    },
    "국산 독자모델": {
-    "n": 8,
+    "n": 11,
     "specified": 7
    },
    "미상": {
@@ -1123,7 +1138,7 @@
   "models_by_dep": [
    {
     "dep": "국산 독자모델",
-    "n": 8,
+    "n": 11,
     "families": [
      {
       "name": "schift(자체 학습)",
@@ -2330,9 +2345,9 @@
    }
   ]
  },
- "domestic_model_rate": 0.062,
- "local_model_rate": 0.248,
- "model_known": 145,
+ "domestic_model_rate": 0.081,
+ "local_model_rate": 0.243,
+ "model_known": 148,
  "license_tagged": 519,
  "license_stated_rate": 0.513,
  "gitlab_cases": 322,
@@ -2341,7 +2356,7 @@
  "mcp_cases": 112,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 663,
+  "미확인": 666,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2349,7 +2364,7 @@
  },
  "unknown_rates": {
   "approval_gate": 1.0,
-  "feedback": 0.808
+  "feedback": 0.809
  },
  "maintenance_distribution": {
   "활발": 283,
