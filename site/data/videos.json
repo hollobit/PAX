@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-23T06:38:04Z",
- "count": 209,
+ "updated_at": "2026-12-24T14:34:06Z",
+ "count": 210,
  "videos": [
+  {
+   "id": "vOMBD5NvYrU",
+   "title": "GPT 최신 모델의 신기한 능력 6가지",
+   "channel": "AI 특이점",
+   "url": "https://www.youtube.com/watch?v=vOMBD5NvYrU",
+   "thumb": "https://i.ytimg.com/vi/vOMBD5NvYrU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "z835Ko71gMA",
    "title": "[강연] 신규 공무원 AI 활용교육 인트로: 첫날 걸려 온 치킨 주문 전화",

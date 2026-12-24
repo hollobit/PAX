@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T06:36:21Z",
- "count": 2016,
+ "updated_at": "2026-12-24T14:34:08Z",
+ "count": 2017,
  "articles": [
   {
    "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=132045",
@@ -202,6 +202,19 @@
    "title": "보고서는 챗GPT, 어르신 안부전화는 국산…공공 AI, 업무 따라 골라 쓴다",
    "outlet": "Daum | 디지털데일리",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-24",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://schift.io/blog/public-ocr-price-comparison-2026",
+   "title": "공공기관은 OCR을 얼마에 샀나: 조달 가격 68건과 국내 OCR 네 곳 비교",
+   "outlet": "Schift",
+   "published": "2026-12-24",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-24",
