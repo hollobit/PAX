@@ -56,7 +56,7 @@ PAX = Threads `공공AX` 태그 + 카카오톡 오픈채팅 "공공AX 네트워�
 빌드 순서는 `scripts/pax/run.py`가 정본이다. 테스트: `python3 -m pytest`. 공개 저장소 점검(비공개 경로·채팅방 ID·
 비밀 키·깨진 JSON): `python3 scripts/check_repo.py` — 둘 다 푸시마다 CI(`.github/workflows/ci.yml`)가 돌린다.
 상단 메뉴(주요·관련 사이트)는 `scripts/sync_nav.py`의 NAV·EXTERNAL 한 곳에서 고친다(사례 상세 페이지도 같은 목록).
-기념일 배경(크리스마스 눈 풍경 등)은 `site/season.js`의 `SEASONS` 날짜표와 `site/style.css` "기념일 배경" 구역에서 고친다 — 배경만 바꾸고 본문은 건드리지 않는다(사례 상세 페이지 포함, 3D PAX 제외). 미리보기 `?season=이름`, 끄기 `?season=none`.
+기념일 배경(크리스마스 눈 풍경 등)은 `site/season.js`의 `SEASONS` 날짜표와 `site/style.css` "기념일 배경" 구역에서 고친다 — 배경만 바꾸고 본문은 건드리지 않는다(사례 상세 페이지·3D PAX 포함). 미리보기 `?season=이름`, 끄기 `?season=none`.
 화면 모드(자동·밝게·어둡게)는 `site/theme.js`가 머리글 오른쪽 위 버튼으로 고르게 하고 `<html data-theme>`로 건다 — 다크 색을 새로 넣을 때는 `@media (prefers-color-scheme: dark)`만 쓰지 말고 `:root[data-theme="dark"]` 짝도 함께 둔다(시스템 설정과 사이트 선택 둘 다 따르도록).
 원장 교차 점검: `PYTHONPATH=scripts python3 -m pax.ledger`.
 디자인 패턴 자료(PAX-DP 사례별 태깅·카탈로그) 갱신: `PYTHONPATH=scripts python3 scripts/sync_patterns.py --src <원본 작업 저장소>` → `data/patterns/` — 책이 개정될 때만 손으로 돌리고, 상세 페이지는 다음 후처리에서 반영된다. 카카오 워치독 등록(새 기기): `bash scripts/launchd/install_watchdog.sh`.

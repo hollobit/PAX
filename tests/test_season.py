@@ -3,8 +3,8 @@ import re
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent / "site"
-# 3D PAX는 화면 전체를 3D 캔버스가 덮어 배경 장식이 보이지 않으므로 뺀다
-EXCLUDED = {"pax3d.html"}
+# 공통 스타일을 쓰는 모든 페이지(3D PAX 포함)에 싣는다
+EXCLUDED: set[str] = set()
 
 
 def test_season_script_on_every_styled_page():
