@@ -39,6 +39,7 @@ EXTERNAL: tuple[tuple[str, str], ...] = (
     ("https://ax360.kr/private-ai-company/heatmap", "AI 기업 찾기 ↗"),
     ("https://axboard.aigov.go.kr/", "AI 정부실험실 ↗"),
     ("https://aitestbed.kr/main-page", "모두의 AI 실험실 ↗"),
+    ("https://axstore.aigov.go.kr/", "AX혁신 스토어 ↗"),
 )
 
 EXTERNAL_BLOCK = re.compile(r'(?P<indent>[ \t]*)<nav class="site-nav site-nav--external"[^>]*>.*?</nav>', re.S)
