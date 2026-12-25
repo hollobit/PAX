@@ -1,6 +1,6 @@
 {
  "evaluated_at": "2026-12-25",
- "total": 831,
+ "total": 832,
  "cases": [
   {
    "no": 1,
@@ -27422,6 +27422,39 @@
    "tool_type": "도구·기타",
    "audience": "G2C 공개",
    "p": "P1 산출물 생성(잠정)",
+   "approval_gate": "미확인",
+   "audit_log": "미확인"
+  },
+  {
+   "no": 834,
+   "id": "3a7dd12b52a88b49",
+   "org": "문화체육관광 분야 연구자(개인 개발)",
+   "title": "문화체육관광 연구자를 위한 데이터 — 통계·예산·법안·회의록을 한곳에 모은 연구자용 MCP 기반 상황판",
+   "ax_prev": "AI-Ready",
+   "ax": "AI-Ready",
+   "s": "S2",
+   "s_name": "Tool bundle",
+   "c": "C1",
+   "c_name": "결과 제공",
+   "m": "M1",
+   "m_name": "MCP 서버 제공",
+   "native_scope": "문화·관광·체육 통계, 예산·집행, 법안·회의록 공공데이터",
+   "status": "Pilot",
+   "scope": "External",
+   "mcp_role": "Server",
+   "risk": "R1 낮음",
+   "human": "해당 없음(원자료 직접 확인 안내)",
+   "evidence": "E1 코드·도구 확인",
+   "confidence": "낮음",
+   "gate": "상위 관문 미충족/해당 없음",
+   "rationale": "공개된 상황판은 여러 공공데이터를 모아 계산으로 눈에 띄는 지표를 고르는 도구라 AI-Ready로 본다. 바탕이 된 연구자용 MCP 서버는 공개되지 않아 확인하지 못했다. 비공식 시제품으로 밝혀 두었고 자료별 이용조건을 정리한 점이 눈에 띈다.",
+   "feedback": "미확인(공개 의견 수렴 중)",
+   "resilience": "미확인(MCP 서버 비공개, 상황판만 공개)",
+   "post_url": "",
+   "service_url": "https://today-culture-data.web.app/",
+   "tool_type": "MCP 서버·도구",
+   "audience": "G2C 대국민",
+   "p": "P0 읽기 전용(잠정)",
    "approval_gate": "미확인",
    "audit_log": "미확인"
   }

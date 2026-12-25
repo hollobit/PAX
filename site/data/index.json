@@ -2,25 +2,25 @@
  "generated_at": "2026-12-25",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 831,
+ "total_cases": 832,
  "total_champions": 309,
  "community": {
-  "members": 3253,
-  "kakao_week": 2789,
-  "kakao_total_observed": 91322,
+  "members": 3258,
+  "kakao_week": 2859,
+  "kakao_total_observed": 91392,
   "threads_observed": 500
  },
  "certified_champions": 5,
- "unattributed_cases": 237,
+ "unattributed_cases": 238,
  "ax_distribution": {
-  "AI-Ready": 514,
+  "AI-Ready": 515,
   "AI-Enabled": 268,
   "AX 단계 외": 44,
   "AI-First": 5
  },
  "c_axis_mean": 0.97,
  "p_distribution": {
-  "P0": 243,
+  "P0": 244,
   "P1": 554,
   "P2": 34
  },
@@ -30,7 +30,7 @@
   "해외 오픈웨이트(로컬)": 39,
   "혼합": 24,
   "해외 상용 API": 86,
-  "모델 중립(BYO)": 125,
+  "모델 중립(BYO)": 126,
   "국산 독자모델": 11,
   "미상": 54,
   "국산 오픈웨이트": 1
@@ -1199,7 +1199,7 @@
     "specified": 65
    },
    "모델 중립(BYO)": {
-    "n": 125,
+    "n": 126,
     "specified": 17
    },
    "국산 독자모델": {
@@ -2540,10 +2540,10 @@
  "gitlab_cases": 410,
  "gitlab_mirror_pairs": 50,
  "gitlab_open_rate": 0.122,
- "mcp_cases": 115,
+ "mcp_cases": 116,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 749,
+  "미확인": 750,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2551,7 +2551,7 @@
  },
  "unknown_rates": {
   "approval_gate": 1.0,
-  "feedback": 0.828
+  "feedback": 0.827
  },
  "maintenance_distribution": {
   "활발": 283,
@@ -2843,12 +2843,12 @@
   }
  },
  "mcp_stats": {
-  "total": 115,
+  "total": 116,
   "official": 4,
   "unofficial": 56,
   "roles": {
    "Planned": 1,
-   "Server": 100,
+   "Server": 101,
    "Client/Host": 7,
    "Unknown/None": 7
   },
@@ -2856,7 +2856,7 @@
    "C0": 70,
    "C2": 12,
    "C3": 1,
-   "C1": 32
+   "C1": 33
   },
   "maintenance": {
    "정체": 33,
