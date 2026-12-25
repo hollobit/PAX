@@ -1,7 +1,176 @@
 {
- "updated_at": "2026-12-25T14:34:16Z",
- "count": 2051,
+ "updated_at": "2026-12-25T22:33:59Z",
+ "count": 2064,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261223084500009",
+   "title": "[사이테크+] \"AI가 만들어낸 가짜 논문, 진짜 과학 논문에 다수 인용돼\"",
+   "outlet": "연합뉴스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25490481",
+   "title": "[CMG중국통신] 中 생성형 AI 이용자 7억명 넘어…주요 산업 도입률 80% 돌파",
+   "outlet": "중앙일보",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=243954",
+   "title": "문자메시지도 AI가 찾아주고 요약한다…구글, 제미나이 연동 확대",
+   "outlet": "아이티데일리",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.hani.co.kr/arti/economy/it/1293700.html",
+   "title": "오픈AI 에이전트 ‘가상 결혼식’, 우연 아니었다…다른 연구 40%서도 ‘딴짓’",
+   "outlet": "한겨레",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261225000023",
+   "title": "오픈AI, 첫 AI 기기 출시 채비…서울서도 마케팅 인력 채용",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218843",
+   "title": "오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화",
+   "outlet": "AI타임스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.4th.kr/news/articleView.html?idxno=2124907",
+   "title": "공공기관 AI 채용 확산…알고리즘 편향 방지 과제",
+   "outlet": "포쓰저널",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.4th.kr/news/articleView.html?idxno=2124832",
+   "title": "피지컬 AI·휴머노이드 선점…지자체 로봇산업 육성 경쟁",
+   "outlet": "포쓰저널",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10980240",
+   "title": "강원, 공무원시험 대책 수립 한달만에 AI 탐지기 시범 도입 완료",
+   "outlet": "헤럴드경제",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-26-px-직장에-내놓을까-망설인-업무-자동화-도구와-엇갈린-조언",
+   "title": "[공공AX 네트워크] 직장에 내놓을까 망설인 업무 자동화 도구와 엇갈린 조언",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-26-px-공공-AX의-출발점으로-꼽힌-공공가치-절차와-관행-절차-가르기",
+   "title": "[공공AX 네트워크] 공공 AX의 출발점으로 꼽힌 공공가치 절차와 관행 절차 가르기",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-26-cross-성탄절-오후-5시-클로드-초기화권-마감에-엇갈린-두-방",
+   "title": "[에이전트코리아·공공AX 네트워크] 성탄절 오후 5시 클로드 초기화권 마감에 엇갈린 두 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-26-cross-문명부터-수영까지-성탄절에-AI로-게임을-만든-두-방",
+   "title": "[에이전트코리아·공공AX 네트워크] 문명부터 수영까지 성탄절에 AI로 게임을 만든 두 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://news.hada.io/topic?id=39545",
    "title": "SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B",

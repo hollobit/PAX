@@ -4,7 +4,7 @@
   "url": "https://axstore.aigov.go.kr/",
   "api": "https://axstore.aigov.go.kr/api/projects",
   "store_synced_at": "2026-12-25T10:25:57.051Z",
-  "snapshot": "projects-2026-12-25.json",
+  "snapshot": "projects-2026-12-26.json",
   "note": "스토어 공개 조회 API 기준. 기관명은 스토어 등록 정보에서 기관 부분만 표시."
  },
  "repo_counts": {
