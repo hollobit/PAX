@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-25T06:35:52Z",
- "count": 2050,
+ "updated_at": "2026-12-25T14:34:16Z",
+ "count": 2051,
  "articles": [
+  {
+   "url": "https://news.hada.io/topic?id=39545",
+   "title": "SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B",
+   "outlet": "GeekNews",
+   "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 2,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/amp/view/AKR20261224068300061",
    "title": "경기광주시, AI비서 전화 민원 제한…응대 기준 마련",
@@ -276,10 +289,10 @@
    ]
   },
   {
-   "url": "https://news.hada.io/topic?id=39545",
-   "title": "SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B",
-   "outlet": "GeekNews",
-   "published": "2026-12-23",
+   "url": "https://naver.me/5Mvktgs8",
+   "title": "韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재",
+   "outlet": "네이버 뉴스",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-25",

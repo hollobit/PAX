@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T22:34:06Z",
- "count": 211,
+ "updated_at": "2026-12-25T14:34:14Z",
+ "count": 212,
  "videos": [
   {
    "id": "aoahIYG-oN0",
@@ -10,6 +10,19 @@
    "thumb": "https://i.ytimg.com/vi/aoahIYG-oN0/mqdefault.jpg",
    "shares": 2,
    "first_shared": "2026-12-22",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "LyWznXF-prY",
+   "title": "3개 부처가 함께 만든 재정 시스템…박태웅 \"기적같은 일이 생겼다\" [현장영상]",
+   "channel": "목포MBC뉴스",
+   "url": "https://www.youtube.com/watch?v=LyWznXF-prY",
+   "thumb": "https://i.ytimg.com/vi/LyWznXF-prY/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-25",
    "last_shared": "2026-12-25",
    "sources": [
     "kakao"
