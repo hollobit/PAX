@@ -4,7 +4,7 @@
 // 사례 데이터는 전부 textContent·createElement로 넣는다 — innerHTML에 문자열로 잇지 않는다(XSS 방지).
 import { el } from './pax-dom.js?v=b57d2715';
 import { caseTargetUrl } from './pax-urls.js?v=2e902e4e';
-import { ORG_TYPE_BADGE_CLASS } from './app-constants.js?v=60a81688';
+import { ORG_TYPE_BADGE_CLASS, sourceLabel } from './app-constants.js?v=f2865c25';
 
 export function siteHostname(c) {
   const url = caseTargetUrl(c);
@@ -137,8 +137,11 @@ function rowSiteCell(c, targetUrl) {
 
 function rowSourceCell(c) {
   const td = el('td', 'case-table__source');
-  td.appendChild(el('span', null, c.source === 'threads' ? 'Threads' : '오픈채팅'));
+  td.appendChild(el('span', null, sourceLabel(c)));
   if (c.link) td.append(' ', createSourceLink(c.link, '↗'));
+  if (c.axstore_url && c.source !== 'axstore') {
+    td.append(' · ', createSourceLink(c.axstore_url, '스토어 ↗'));
+  }
   return td;
 }
 
@@ -300,12 +303,23 @@ function createThumbElement(c, targetUrl) {
 }
 
 function createSourceElement(c) {
+  const box = el('span', 'case-card__sources');
+  box.appendChild(createChannelSource(c));
+  // 같은 저장소가 AX혁신 스토어에 소개돼 있으면 스토어 앱 페이지를 출처로 함께 단다.
+  if (c.axstore_url && c.source !== 'axstore') box.appendChild(createStoreBadge(c.axstore_url));
+  return box;
+}
+
+function createChannelSource(c) {
   if (c.source === 'threads' && c.link) {
     return createSourceLink(c.link, '원문 보기 ↗');
   }
+  if (c.source === 'axstore' && c.axstore_url) {
+    return createStoreBadge(c.axstore_url, '출처: AX혁신 스토어 ↗');
+  }
   const badge = document.createElement('span');
   badge.className = 'case-card__source-badge';
-  badge.textContent = c.source === 'threads' ? '출처: Threads' : '출처: 오픈채팅';
+  badge.textContent = `출처: ${sourceLabel(c)}`;
   if (c.source === 'kakao' && c.link) {
     // 오픈채팅 원문은 비공개지만, 메시지에서 공유된 공개 서비스/저장소 링크는 제공한다.
     const frag = document.createDocumentFragment();
@@ -314,6 +328,13 @@ function createSourceElement(c) {
     return frag;
   }
   return badge;
+}
+
+function createStoreBadge(href, label = 'AX혁신 스토어 ↗') {
+  const a = createSourceLink(href, label);
+  a.className = 'case-card__store-badge';
+  a.title = 'AX혁신 스토어(axstore.aigov.go.kr)에 소개된 앱 페이지';
+  return a;
 }
 
 function createSourceLink(href, label) {

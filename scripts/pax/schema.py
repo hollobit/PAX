@@ -18,8 +18,12 @@ OPTIONAL_FIELDS = frozenset(["case_url", "popularity", "region", "case_class", "
                              "deployment_env", "n2sf_class", "funding_source",
                              "mcp_provider_agency", "mcp_official",
                              "adoption_budget", "adoption_period", "adoption_procurement",
-                             "adoption_security_review", "adoption_pia", "mirror_url"])
-SOURCES = frozenset(["threads", "kakao"])
+                             "adoption_security_review", "adoption_pia", "mirror_url",
+                             # AX혁신 스토어 앱 페이지(출처 표시, scripts/sync_axstore.py)
+                             "axstore_url"])
+# axstore — AX혁신 스토어(공공 깃랩 저장소 소개 목록)에서 선별 등재한 사례(2026-12-25 사용자 지시)
+SOURCES = frozenset(["threads", "kakao", "axstore"])
+AXSTORE_PREFIX = "https://axstore.aigov.go.kr/"
 # 2026-08-19 재정비(로드맵 0-2): '기타' 85% 문제를 해소하는 10분류
 ORG_TYPES = frozenset(["중앙행정기관", "광역지자체", "기초지자체", "지방의회",
                        "공공기관", "교육기관", "공직 개인", "커뮤니티",
@@ -52,6 +56,13 @@ def validate_case(case: dict) -> list[str]:
 
     if case["source"] not in SOURCES:
         errors.append(f"알 수 없는 source: {case['source']}")
+    elif case["source"] == "axstore":
+        # 스토어 사례는 소개된 저장소(공개 https 주소)가 실체다 — link 필수.
+        link = case["link"]
+        if not isinstance(link, str) or not link.startswith("https://"):
+            errors.append("axstore 사례의 link는 https:// 저장소 URL이어야 합니다")
+        if not str(case.get("axstore_url") or "").startswith(AXSTORE_PREFIX):
+            errors.append("axstore 사례는 axstore_url(스토어 앱 페이지)이 있어야 합니다")
     elif case["source"] == "kakao":
         # 채팅 원문 링크는 존재하지 않으므로, link는 메시지에서 공유된
         # 공개 서비스/저장소 URL(https)만 허용한다.
@@ -108,6 +119,11 @@ def validate_case(case: dict) -> list[str]:
             errors.append("models_used: 비어 있지 않은 문자열 목록이어야 합니다")
             break
 
+
+    axstore_url = case.get("axstore_url")
+    if axstore_url is not None and (
+            not isinstance(axstore_url, str) or not axstore_url.startswith(AXSTORE_PREFIX)):
+        errors.append(f"axstore_url은 null 또는 {AXSTORE_PREFIX}로 시작해야 합니다")
 
     mirror_url = case.get("mirror_url")
     if mirror_url is not None and (

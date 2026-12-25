@@ -9,7 +9,7 @@ from __future__ import annotations
 import html
 from urllib.parse import quote
 
-SOURCE_LABEL = {"threads": "Threads", "kakao": "오픈채팅"}
+SOURCE_LABEL = {"threads": "Threads", "kakao": "오픈채팅", "axstore": "AX혁신 스토어"}
 ADOPTION_LABELS = (("adoption_budget", "도입 예산"), ("adoption_period", "도입 기간"),
                    ("adoption_procurement", "조달 방식"), ("adoption_security_review", "보안성 검토"),
                    ("adoption_pia", "개인정보 영향평가"))

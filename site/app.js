@@ -9,11 +9,11 @@
 
 import { loadBookmarks, loadBookmarkCounts, toggleBookmark as storeToggleBookmark, onBookmarksChanged } from './pax-bookmarks.js?v=c1fdc503';
 import { NEW_WINDOW_DAYS, comparePopularity, isNewCase, popularIds } from './pax-popular.js?v=709e6cf6';
-import { createExportToolbar } from './app-export.js?v=ce8f7c54';
-import { ORG_TYPES, SOURCES, TASK_CATEGORIES, SYNONYMS, VIEWS } from './app-constants.js?v=60a81688';
+import { createExportToolbar } from './app-export.js?v=0f7a4471';
+import { ORG_TYPES, SOURCES, TASK_CATEGORIES, SYNONYMS, VIEWS, matchesSource, sourceLabel } from './app-constants.js?v=f2865c25';
 import { createPager as createSharedPager } from './pax-list.js?v=7dabbcbf';
-import { readUrlState, buildUrlQuery } from './app-url.js?v=ff02f796';
-import { createCaseCard, createCaseTable, siteHostname } from './app-cards.js?v=f6cef650';
+import { readUrlState, buildUrlQuery } from './app-url.js?v=ade59a6a';
+import { createCaseCard, createCaseTable, siteHostname } from './app-cards.js?v=35bff5a3';
 
 // 분야(도메인) 분류는 site/case-domains.js가 정본이다 — 관측소 현황판과 같은 정의를 쓴다.
 const DOMAIN_NAMES = CASE_DOMAIN_NAMES;
@@ -33,7 +33,7 @@ const SORT_ACCESSORS = {
   title: (c) => c.title,
   org: (c) => c.org,
   org_type: (c) => c.org_type,
-  source: (c) => (c.source === 'threads' ? 'Threads' : '오픈채팅'),
+  source: (c) => sourceLabel(c),
   site: (c) => siteHostname(c) || '￿', // 사이트 없는 행은 항상 뒤로
   date: (c) => c.date + c.collected_at,
 };
@@ -232,7 +232,11 @@ function renderStats(updatedAt, count) {
     : '알 수 없음';
   const kakaoN = state.cases.filter((c) => c.source === 'kakao').length;
   const threadsN = state.cases.filter((c) => c.source === 'threads').length;
-  els.stats.textContent = `전체 ${count}건 (오픈채팅 ${kakaoN} · Threads ${threadsN}) · 최근 갱신 ${label}`;
+  const storeN = state.cases.filter((c) => c.source === 'axstore').length;
+  const storeAll = state.cases.filter((c) => matchesSource(c, 'AX혁신 스토어')).length;
+  const storePart = storeN ? ` · AX혁신 스토어 ${storeN}` : '';
+  const storeNote = storeAll ? ` · 스토어 소개 ${storeAll}건` : '';
+  els.stats.textContent = `전체 ${count}건 (오픈채팅 ${kakaoN} · Threads ${threadsN}${storePart})${storeNote} · 최근 갱신 ${label}`;
 }
 
 function buildFilterOptions() {
@@ -378,7 +382,7 @@ function expandQuery(q) {
 function matches(c, f) {
   if (f.bookmarkedOnly && !state.bookmarks.has(c.id)) return false;
   if (f.orgType !== '전체' && c.org_type !== f.orgType) return false;
-  if (f.source !== '전체' && c.source !== (f.source === 'Threads' ? 'threads' : 'kakao')) return false;
+  if (!matchesSource(c, f.source)) return false;
   if (f.tag && !c.tags.includes(f.tag)) return false;
   if (f.taskCat !== '전체' && c.task_category !== f.taskCat) return false;
   if (f.domain !== '전체' && !matchesDomain(c, f.domain, state.champAffOfCase.get(c.id) || '')) return false;

@@ -1,6 +1,7 @@
 // 목록 내보내기(CSV / PDF) — 메인 목록(app.js)이 지금 보이는 결과를 넘겨 부른다.
 import { todayKst } from './pax-dom.js?v=b57d2715';
 import { caseTargetUrl } from './pax-urls.js?v=2e902e4e';
+import { sourceLabel } from './app-constants.js?v=f2865c25';
 
 export function createExportToolbar(results, evalById) {
   const bar = document.createElement('div');
@@ -44,7 +45,7 @@ function exportCsv(results, evalById) {
       c.title, c.org, c.org_type, c.case_class || '', c.region || '미상',
       c.task_category || '', c.tags.join(' '), c.summary,
       ev.ax || '', ev.s || '', ev.c || '', ev.risk || '', ev.human || '', ev.evidence || '',
-      caseTargetUrl(c) || '', c.source === 'threads' ? 'Threads' : '오픈채팅',
+      caseTargetUrl(c) || '', sourceLabel(c),
       c.link || '', c.date, c.collected_at, c.license || '미확인',
     ].map(csvEscape).join(',');
   });
@@ -90,7 +91,7 @@ function exportPdf(results) {
   for (const c of results) {
     const tr = document.createElement('tr');
     const cells = [c.title, c.org, c.org_type, c.tags.map((t) => `#${t}`).join(' '),
-      c.source === 'threads' ? 'Threads' : '오픈채팅', c.date];
+      sourceLabel(c), c.date];
     for (const value of cells) {
       const td = document.createElement('td');
       td.textContent = value;

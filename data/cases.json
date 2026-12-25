@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T15:35:02+09:00",
+ "updated_at": "2026-12-25T12:40:01+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -100,7 +100,8 @@
    "maintenance": "활발",
    "stars": 4,
    "stars_gitlab": 4,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/217"
   },
   {
    "date": "2026-07-26",
@@ -160,7 +161,9 @@
    "model_dependency": "해외 오픈웨이트(로컬)",
    "models_used": [
     "Gemma 4 E2B(Ollama, 선택형 요약)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/216",
+   "mirror_url": "https://gitlab.aigov.go.kr/tyui22/gonggong-ax-local-3"
   },
   {
    "date": "2026-05-17",
@@ -217,7 +220,8 @@
    "models_used": [
     "Gemini(옵션)",
     "vLLM/Ollama/LiteLLM 로컬(OpenAI 호환)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/151"
   },
   {
    "date": "2026-04-01",
@@ -274,7 +278,8 @@
    "mirror_url": "https://gitlab.aigov.go.kr/hosung.seo/korea100_MOIS",
    "stars_gitlab": 5,
    "stars": 5,
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/61"
   },
   {
    "tags": [
@@ -433,7 +438,8 @@
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
    ],
    "mirror_url": "https://gitlab.aigov.go.kr/Kminer2053/demo-video-skill",
-   "stars_gitlab": 2
+   "stars_gitlab": 2,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/198"
   },
   {
    "date": "2026-08-06",
@@ -463,7 +469,8 @@
    "license_checked": "2026-09-18",
    "stars_gitlab": 1,
    "stars": 1,
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/159"
   },
   {
    "source": "kakao",
@@ -536,7 +543,8 @@
    "stars": 14,
    "stars_github": 14,
    "stars_gitlab": 7,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/168"
   },
   {
    "source": "kakao",
@@ -702,7 +710,8 @@
     "ChatGPT/Claude/Codex(승인 문서 MCP 조회)"
    ],
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/public-regulation-mcp-builder",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/631"
   },
   {
    "source": "kakao",
@@ -757,7 +766,8 @@
    "stars_github": 41,
    "model_dependency": "없음(비LLM)",
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/vhlookup",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/637"
   },
   {
    "source": "kakao",
@@ -790,7 +800,8 @@
     "OpenAI/Gemini/Claude(사용자 선택)"
    ],
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/clickguide-local-private",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/623"
   },
   {
    "source": "kakao",
@@ -877,7 +888,8 @@
     "GPT-5.6 Luna"
    ],
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/ncscope",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/628"
   },
   {
    "source": "kakao",
@@ -1136,7 +1148,8 @@
     "Gemma 4 E2B(Ollama 번들)"
    ],
    "mirror_url": "https://gitlab.aigov.go.kr/Kminer2053/gongmuwon",
-   "stars_gitlab": 6
+   "stars_gitlab": 6,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/561"
   },
   {
    "link": "https://www.threads.com/@chris_gomdori/post/DbW8LhniROp",
@@ -1193,7 +1206,8 @@
    "transition_stage": "기관 공식",
    "stars_gitlab": 2,
    "stars": 2,
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/643"
   },
   {
    "link": "https://www.threads.com/@chris_gomdori/post/DbaDIR3DZWE",
@@ -1231,7 +1245,8 @@
    "models_used": [
     "Ollama/vLLM 로컬(기본)",
     "Gemini(옵션 전환)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/188"
   },
   {
    "link": "https://www.threads.com/@gongpenclaw/post/DbiLzQ5gfjC",
@@ -1560,7 +1575,9 @@
    "models_used": [
     "Gemma 4 E4B(Ollama)"
    ],
-   "case_url": "https://www.threads.com/@chobu62/post/DcdecgVDcaB"
+   "case_url": "https://www.threads.com/@chobu62/post/DcdecgVDcaB",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/251",
+   "mirror_url": "https://gitlab.aigov.go.kr/tyui22/gonggong-ax-local-6"
   },
   {
    "summary": "로컬 Ollama의 Gemma 등 모델로 법령 MCP, 문서 파싱 MCP 같은 여러 MCP 서버를 동시에 돌리는 호스트가 공개됐다. 클라우드 API 없이 내부망과 오프라인 환경에서 AI 도구 호출을 쓸 수 있게 해준다.",
@@ -1597,7 +1614,8 @@
    "stars_gitlab": 3,
    "models_used": [
     "Ollama 로컬 모델(멀티 호스트)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/160"
   },
   {
    "summary": "표기가 제각각인 주소들을 도로명주소 표준으로 일괄 정리해 주는 도구가 공개됐다. 주소 데이터 정비에 반복 투입되는 행정 실무 시간을 줄여주는 자동화 사례다. 서비스판(v3.1)이 공개돼 표준형식 변환에 더해 시설관리 대시보드(지도 마커·엑셀·현황 보고서)와 크롬 익스텐션, 서울 인파레이더 연계까지 확장됐다.",
@@ -1656,7 +1674,9 @@
    "maintenance": "정체",
    "stars": 1,
    "stars_github": 1,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/352",
+   "mirror_url": "https://gitlab.aigov.go.kr/tyui22/gonggong-ax-local-7"
   },
   {
    "org_type": "중앙행정기관",
@@ -1732,7 +1752,9 @@
    "health_checked": "2026-12-21",
    "maintenance": "정체",
    "stars": 4,
-   "stars_github": 4
+   "stars_github": 4,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/247",
+   "mirror_url": "https://gitlab.aigov.go.kr/tyui22/gonggong-ax-local-5"
   },
   {
    "source": "threads",
@@ -1768,7 +1790,8 @@
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/kordoc",
    "stars_github": 3363,
    "stars_gitlab": 26,
-   "model_dependency": "모델 중립(BYO)"
+   "model_dependency": "모델 중립(BYO)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/150"
   },
   {
    "source": "threads",
@@ -1846,7 +1869,8 @@
    "maintenance": "활발",
    "transition_stage": "기관 공식",
    "stars": 5,
-   "stars_gitlab": 5
+   "stars_gitlab": 5,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/9"
   },
   {
    "source": "kakao",
@@ -2013,7 +2037,8 @@
    "stars": 70,
    "stars_github": 70,
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/korean-patent-mcp",
-   "stars_gitlab": 2
+   "stars_gitlab": 2,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/156"
   },
   {
    "title": "공공데이터포털 API를 MCP 서버 모음으로 공개",
@@ -2292,7 +2317,8 @@
    "stars_github": 4,
    "model_dependency": "없음(비LLM)",
    "mirror_url": "https://gitlab.aigov.go.kr/rhamasel3/how-did-they-do-all-that-procurement",
-   "stars_gitlab": 2
+   "stars_gitlab": 2,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/471"
   },
   {
    "date": "2026-08-11",
@@ -2354,7 +2380,8 @@
    "model_dependency": "해외 상용 API",
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/197"
   },
   {
    "source": "kakao",
@@ -2560,7 +2587,8 @@
    "stars_github": 10,
    "model_dependency": "모델 중립(BYO)",
    "mirror_url": "https://gitlab.aigov.go.kr/archimin/pumsem",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/501"
   },
   {
    "source": "threads",
@@ -2591,7 +2619,8 @@
    "stars": 0,
    "stars_github": 0,
    "mirror_url": "https://gitlab.aigov.go.kr/tyui22/gonggong-disaster-series-rescue79",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/498"
   },
   {
    "collected_at": "2026-08-12",
@@ -2628,7 +2657,8 @@
    "case_url": "https://gitlab.aigov.go.kr/chrisryugj/korean-law-mcp",
    "stars_github": 3017,
    "stars_gitlab": 19,
-   "model_dependency": "모델 중립(BYO)"
+   "model_dependency": "모델 중립(BYO)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/149"
   },
   {
    "collected_at": "2026-08-12",
@@ -3034,7 +3064,8 @@
    "stars_github": 133,
    "model_dependency": "모델 중립(BYO)",
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/korean-dart-mcp",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/152"
   },
   {
    "collected_at": "2026-08-12",
@@ -3246,7 +3277,9 @@
    "mcp_official": false,
    "stars": 15,
    "stars_github": 15,
-   "model_dependency": "모델 중립(BYO)"
+   "model_dependency": "모델 중립(BYO)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/221",
+   "mirror_url": "https://gitlab.aigov.go.kr/tyui22/korea-public-data-catalog-mcp"
   },
   {
    "collected_at": "2026-08-12",
@@ -3403,7 +3436,8 @@
    "stars_github": 83,
    "model_dependency": "모델 중립(BYO)",
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/archhub-mcp",
-   "stars_gitlab": 2
+   "stars_gitlab": 2,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/154"
   },
   {
    "collected_at": "2026-08-12",
@@ -3616,7 +3650,8 @@
    "stars_github": 3,
    "model_dependency": "모델 중립(BYO)",
    "mirror_url": "https://gitlab.aigov.go.kr/mechuri/korail-mcp",
-   "stars_gitlab": 2
+   "stars_gitlab": 2,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1295"
   },
   {
    "collected_at": "2026-08-12",
@@ -4520,7 +4555,8 @@
    "mirror_url": "https://gitlab.aigov.go.kr/wavelen/govwork",
    "case_url": "https://work.govpress.cloud",
    "runtime_env": "브라우저만",
-   "network_req": "인터넷 필수"
+   "network_req": "인터넷 필수",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/757"
   },
   {
    "link": "https://gitlab.aigov.go.kr/y2kthr/koda",
@@ -4551,7 +4587,8 @@
    "deployment_env": "폐쇄망",
    "stars": 11,
    "stars_gitlab": 11,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/171"
   },
   {
    "link": "https://gitlab.aigov.go.kr/AILab_Manager/central_budget",
@@ -4582,7 +4619,8 @@
    "transition_stage": "기관 공식",
    "stars": 12,
    "stars_gitlab": 12,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/29"
   },
   {
    "link": "https://gitlab.aigov.go.kr/publicpeasant/rekian-comwriter-library",
@@ -4615,7 +4653,8 @@
    "model_dependency": "해외 상용 API",
    "models_used": [
     "Claude Code/Codex 등 상용 코딩 에이전트(BYO 구독)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/26"
   },
   {
    "link": "https://gitlab.aigov.go.kr/jaekyeong/hangul-ai-widget",
@@ -4649,7 +4688,8 @@
    "stars_gitlab": 8,
    "models_used": [
     "LM Studio 로컬 모델(OpenAI 호환)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/527"
   },
   {
    "link": "https://gitlab.aigov.go.kr/pro9dan/diary-for-everyone",
@@ -4711,7 +4751,8 @@
    "maintenance": "정체",
    "stars": 6,
    "stars_gitlab": 6,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/359"
   },
   {
    "link": "https://gitlab.aigov.go.kr/knps.taejong/parknews",
@@ -4742,7 +4783,8 @@
    "maintenance": "정체",
    "transition_stage": "기관 공식",
    "stars": 5,
-   "stars_gitlab": 5
+   "stars_gitlab": 5,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/397"
   },
   {
    "link": "https://gitlab.aigov.go.kr/pilddong/clova-gov-page-assistant",
@@ -4778,7 +4820,8 @@
    "models_used": [
     "HCX-GOV-THINK-V1-32B(범정부 AI 공통기반)",
     "LLM42-Gemma4(멀티모달 전환)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/337"
   },
   {
    "link": "https://gitlab.aigov.go.kr/pilddong/new_mma_member",
@@ -4808,7 +4851,8 @@
    "transition_stage": "기관 공식",
    "stars": 3,
    "stars_gitlab": 3,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/336"
   },
   {
    "link": "https://gitlab.aigov.go.kr/hoho4348/ai-agent",
@@ -4874,7 +4918,8 @@
    "stars": 4,
    "stars_gitlab": 4,
    "model_dependency": "없음(비LLM)",
-   "mirror_url": "https://gitlab.aigov.go.kr/leejm/modu-minwon-call"
+   "mirror_url": "https://gitlab.aigov.go.kr/leejm/modu-minwon-call",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/457"
   },
   {
    "source": "kakao",
@@ -5044,7 +5089,8 @@
     "Gemma 4 E4B(Ollama 권장)"
    ],
    "mirror_url": "https://gitlab.aigov.go.kr/tyui22/gonggong-ax-local-series-1-AISupportMessnger",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/616"
   },
   {
    "source": "kakao",
@@ -5220,7 +5266,8 @@
    "deployment_env": "폐쇄망",
    "stars": 3,
    "stars_gitlab": 3,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1052"
   },
   {
    "org_type": "공직 개인",
@@ -5253,7 +5300,8 @@
    "model_dependency": "해외 상용 API",
    "models_used": [
     "Gemini 3.5 Flash"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/46"
   },
   {
    "org_type": "공직 개인",
@@ -5316,7 +5364,8 @@
    "health_checked": "2026-12-21",
    "maintenance": "정체",
    "stars": 2,
-   "stars_gitlab": 2
+   "stars_gitlab": 2,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/615"
   },
   {
    "org_type": "공직 개인",
@@ -5346,7 +5395,8 @@
    "maintenance": "활발",
    "stars": 2,
    "stars_gitlab": 2,
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/484"
   },
   {
    "org_type": "공직 개인",
@@ -5377,7 +5427,8 @@
    "maintenance": "활발",
    "deployment_env": "폐쇄망",
    "stars": 3,
-   "stars_gitlab": 3
+   "stars_gitlab": 3,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/271"
   },
   {
    "source": "threads",
@@ -5497,7 +5548,8 @@
    "stars": 6,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/65"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -5560,7 +5612,8 @@
    "model_dependency": "해외 상용 API",
    "models_used": [
     "GPT(OpenAI API)"
-   ]
+   ],
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/581"
   },
   {
    "org": "성남시(AI동호회)",
@@ -5590,7 +5643,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/166"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -5620,7 +5674,8 @@
    "link_ok": true,
    "health_checked": "2026-12-21",
    "maintenance": "정체",
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/50"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -5649,7 +5704,8 @@
    "link_ok": true,
    "health_checked": "2026-12-21",
    "maintenance": "정체",
-   "region": "전남"
+   "region": "전남",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/35"
   },
   {
    "org": "행정안전부 AI실험실",
@@ -5678,7 +5734,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/22"
   },
   {
    "link": "https://gitlab.aigov.go.kr/tenmoo/sobang-EMD",
@@ -5711,7 +5768,8 @@
    "link_ok": true,
    "health_checked": "2026-12-21",
    "maintenance": "정체",
-   "model_dependency": "없음(비LLM)"
+   "model_dependency": "없음(비LLM)",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/334"
   },
   {
    "link": "https://github.com/chrisryugj/korean-stats-mcp",
@@ -5746,7 +5804,8 @@
    "maintenance": "활발",
    "model_dependency": "모델 중립(BYO)",
    "mirror_url": "https://gitlab.aigov.go.kr/chrisryugj/korean-stats-mcp",
-   "stars_gitlab": 2
+   "stars_gitlab": 2,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/153"
   },
   {
    "link": "https://github.com/darjeeling/awesome-mcp-korea",
@@ -5964,7 +6023,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/27"
   },
   {
    "summary": "재난안전문자 공공 API를 기반으로 최근 재난문자를 지도와 목록으로 함께 보여주는 대시보드. 지역별로 묶인 메시지를 한눈에 확인하고 유형 필터·기간 조회·정렬·지역 검색·상세 패널을 지원한다. 행정안전부 실무자가 개발해 서비스와 공공 깃랩 저장소(스타 3)로 공개했다.",
@@ -5996,7 +6056,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/489"
   },
   {
    "collected_at": "2026-08-25",
@@ -6052,7 +6113,8 @@
    "maintenance": "활발",
    "license": "명시 없음",
    "license_source": "gitlab",
-   "license_checked": "2026-09-26"
+   "license_checked": "2026-09-26",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/23"
   },
   {
    "date": "2026-08-25",
@@ -6229,7 +6291,8 @@
    "license_checked": "2026-09-18",
    "stars_gitlab": 2,
    "stars": 2,
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/838"
   },
   {
    "runtime_env": "브라우저만",
@@ -6648,7 +6711,8 @@
    "stars": 5,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/800"
   },
   {
    "summary": "온나라 접수대기 문서의 메타데이터를 범정부 AI 공통기반의 RAG와 생성형 AI로 분석해 업무 담당자를 찾아 배분하는 도구(스타 4). 문서 접수·배분이라는 전 기관 공통 병목을 정부 공식 AI 인프라 위에서 푸는 접근으로, 온나라 연계 수요와 범정부 AI 공통기반 활용이 결합된 드문 실측 사례다.",
@@ -6712,7 +6776,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/307"
   },
   {
    "org": "교육 현장(개인 개발)",
@@ -6773,7 +6838,8 @@
    "health_checked": "2026-12-21",
    "maintenance": "정체",
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/ai-survey-insight",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/620"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -6806,7 +6872,8 @@
    "health_checked": "2026-12-21",
    "maintenance": "정체",
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/attendance-checker",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/622"
   },
   {
    "case_url": "https://school.gomdori.app/",
@@ -6841,7 +6908,8 @@
    "stars": 53,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/155"
   },
   {
    "org": "SECHAK-AG(오픈소스)",
@@ -6922,7 +6990,8 @@
    "health_checked": "2026-12-21",
    "maintenance": "활발",
    "mirror_url": "https://gitlab.aigov.go.kr/kyci/hrmcp",
-   "stars_gitlab": 1
+   "stars_gitlab": 1,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/640"
   },
   {
    "summary": "인사발령 엑셀 파일을 올리면 부서명·직렬·급수별로 필터링해 조회하고 결과를 새 엑셀로 내려받는 도구. 파일이 서버로 전송되지 않고 브라우저 안에서만 처리돼 인사 자료의 민감성에 대응했다. 초실행관의 로컬 엑셀 도구 연작(마스킹·취합에 이은 인사 편)이며 회원가입·설치가 필요 없다.",
@@ -7027,7 +7096,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/545"
   },
   {
    "summary": "한글 문서를 한컴오피스 설치나 형식 변환 없이 AI가 직접 읽고·만들고·고치는 오픈소스 플러그인. Claude Code와 Codex에 설치해 표의 특정 칸 수정이나 서식 변경 같은 작업을 말로 시키면 되고, 고친 파일이 한컴에서 깨지지 않고 열리는지 매번 검증하는 것이 특징이다. 표 셀 편집·글자 서식·다단·쪽번호까지 지원하며 MIT 라이선스로 공개돼 스타 150을 넘겼다.",
@@ -7200,7 +7270,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/49"
   },
   {
    "collected_at": "2026-09-02",
@@ -7231,7 +7302,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/694"
   },
   {
    "collected_at": "2026-09-02",
@@ -7258,7 +7330,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/667"
   },
   {
    "collected_at": "2026-09-02",
@@ -7286,7 +7359,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/647"
   },
   {
    "collected_at": "2026-09-02",
@@ -7313,7 +7387,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/712"
   },
   {
    "collected_at": "2026-09-02",
@@ -7340,7 +7415,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/714"
   },
   {
    "collected_at": "2026-09-02",
@@ -7368,7 +7444,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/222"
   },
   {
    "collected_at": "2026-09-02",
@@ -7395,7 +7472,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/47"
   },
   {
    "collected_at": "2026-09-02",
@@ -7423,7 +7501,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/419"
   },
   {
    "collected_at": "2026-09-02",
@@ -7451,7 +7530,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/368"
   },
   {
    "collected_at": "2026-09-02",
@@ -7480,7 +7560,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/383"
   },
   {
    "collected_at": "2026-09-02",
@@ -7507,7 +7588,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/241"
   },
   {
    "collected_at": "2026-09-02",
@@ -7536,7 +7618,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/409"
   },
   {
    "collected_at": "2026-09-02",
@@ -7564,7 +7647,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/34"
   },
   {
    "collected_at": "2026-09-02",
@@ -7592,7 +7676,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/68"
   },
   {
    "collected_at": "2026-09-02",
@@ -7620,7 +7705,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/584"
   },
   {
    "collected_at": "2026-09-02",
@@ -7648,7 +7734,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/582"
   },
   {
    "collected_at": "2026-09-02",
@@ -7676,7 +7763,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/676"
   },
   {
    "collected_at": "2026-09-02",
@@ -7703,7 +7791,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/671"
   },
   {
    "collected_at": "2026-09-02",
@@ -7731,7 +7820,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/528"
   },
   {
    "collected_at": "2026-09-02",
@@ -7759,7 +7849,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/182"
   },
   {
    "collected_at": "2026-09-02",
@@ -7952,7 +8043,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/274"
   },
   {
    "collected_at": "2026-09-02",
@@ -7979,7 +8071,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/13"
   },
   {
    "tags": [
@@ -8181,7 +8274,8 @@
    "region": "경남",
    "runtime_env": "서버 구축",
    "network_req": "폐쇄망 가능",
-   "stars_github": 18
+   "stars_github": 18,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/893"
   },
   {
    "date": "2026-09-04",
@@ -8208,7 +8302,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/859"
   },
   {
    "date": "2026-09-04",
@@ -8236,7 +8331,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/432"
   },
   {
    "date": "2026-08-14",
@@ -8266,7 +8362,8 @@
    "health_checked": "2026-12-21",
    "maintenance": "활발",
    "mirror_url": "https://github.com/beaver21c/kihasa-indicator-new",
-   "stars_github": 0
+   "stars_github": 0,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1042"
   },
   {
    "network_req": "인터넷 필수",
@@ -8351,7 +8448,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/483"
   },
   {
    "case_class": "개인 개발",
@@ -8379,7 +8477,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/562"
   },
   {
    "case_class": "개인 개발",
@@ -8406,7 +8505,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/670"
   },
   {
    "case_class": "개인 개발",
@@ -8434,7 +8534,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/534"
   },
   {
    "case_class": "개인 개발",
@@ -8464,7 +8565,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/886"
   },
   {
    "case_class": "개인 개발",
@@ -8492,7 +8594,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/822"
   },
   {
    "case_class": "개인 개발",
@@ -8520,7 +8623,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/782"
   },
   {
    "case_class": "개인 개발",
@@ -8547,7 +8651,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/778"
   },
   {
    "case_class": "개인 개발",
@@ -8575,7 +8680,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/769"
   },
   {
    "case_class": "개인 개발",
@@ -8603,7 +8709,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/720"
   },
   {
    "case_class": "개인 개발",
@@ -8631,7 +8738,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/717"
   },
   {
    "case_class": "개인 개발",
@@ -8659,7 +8767,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/703"
   },
   {
    "case_class": "개인 개발",
@@ -8688,7 +8797,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/684"
   },
   {
    "case_class": "개인 개발",
@@ -8716,7 +8826,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/651"
   },
   {
    "case_class": "개인 개발",
@@ -8745,7 +8856,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/678"
   },
   {
    "case_class": "개인 개발",
@@ -8772,7 +8884,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/672"
   },
   {
    "case_class": "개인 개발",
@@ -8799,7 +8912,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/662"
   },
   {
    "case_class": "개인 개발",
@@ -8827,7 +8941,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/661"
   },
   {
    "case_class": "개인 개발",
@@ -8854,7 +8969,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/659"
   },
   {
    "case_class": "개인 개발",
@@ -8882,7 +8998,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/654"
   },
   {
    "case_class": "개인 개발",
@@ -8910,7 +9027,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/649"
   },
   {
    "case_class": "개인 개발",
@@ -8937,7 +9055,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/646"
   },
   {
    "case_class": "개인 개발",
@@ -8965,7 +9084,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/660"
   },
   {
    "case_class": "개인 개발",
@@ -8992,7 +9112,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/618"
   },
   {
    "case_class": "개인 개발",
@@ -9020,7 +9141,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/607"
   },
   {
    "case_class": "개인 개발",
@@ -9048,7 +9170,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/596"
   },
   {
    "case_class": "기관 공식",
@@ -9076,7 +9199,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/592"
   },
   {
    "case_class": "개인 개발",
@@ -9133,7 +9257,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/583"
   },
   {
    "case_class": "개인 개발",
@@ -9164,7 +9289,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/573"
   },
   {
    "case_class": "개인 개발",
@@ -9192,7 +9318,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/560"
   },
   {
    "case_class": "개인 개발",
@@ -9220,7 +9347,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/558"
   },
   {
    "case_class": "개인 개발",
@@ -9248,7 +9376,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/557"
   },
   {
    "case_class": "개인 개발",
@@ -9276,7 +9405,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/553"
   },
   {
    "case_class": "개인 개발",
@@ -9305,7 +9435,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/509"
   },
   {
    "case_class": "개인 개발",
@@ -9332,7 +9463,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/504"
   },
   {
    "case_class": "개인 개발",
@@ -9359,7 +9491,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/479"
   },
   {
    "case_class": "개인 개발",
@@ -9387,7 +9520,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/431"
   },
   {
    "case_class": "개인 개발",
@@ -9415,7 +9549,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/430"
   },
   {
    "case_class": "개인 개발",
@@ -9443,7 +9578,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/429"
   },
   {
    "case_class": "개인 개발",
@@ -9470,7 +9606,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/400"
   },
   {
    "case_class": "개인 개발",
@@ -9500,7 +9637,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1130"
   },
   {
    "case_class": "개인 개발",
@@ -9529,7 +9667,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/723"
   },
   {
    "runtime_env": "브라우저만",
@@ -9559,7 +9698,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/custom-2"
   },
   {
    "tags": [
@@ -9613,7 +9753,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/367"
   },
   {
    "case_class": "개인 개발",
@@ -9642,7 +9783,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/369"
   },
   {
    "case_class": "개인 개발",
@@ -9670,7 +9812,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/372"
   },
   {
    "case_class": "개인 개발",
@@ -9698,7 +9841,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/775"
   },
   {
    "case_class": "개인 개발",
@@ -9727,7 +9871,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/776"
   },
   {
    "case_class": "개인 개발",
@@ -9756,7 +9901,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/960"
   },
   {
    "case_class": "개인 개발",
@@ -9785,7 +9931,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/967"
   },
   {
    "case_class": "개인 개발",
@@ -9813,7 +9960,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/496"
   },
   {
    "case_class": "개인 개발",
@@ -9842,7 +9990,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/384"
   },
   {
    "case_class": "개인 개발",
@@ -9869,7 +10018,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/770"
   },
   {
    "case_class": "개인 개발",
@@ -9896,7 +10046,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/771"
   },
   {
    "case_class": "개인 개발",
@@ -9923,7 +10074,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/772"
   },
   {
    "case_class": "개인 개발",
@@ -9951,7 +10103,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/780"
   },
   {
    "case_class": "개인 개발",
@@ -9979,7 +10132,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/922"
   },
   {
    "case_class": "개인 개발",
@@ -10007,7 +10161,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/805"
   },
   {
    "case_class": "개인 개발",
@@ -10036,7 +10191,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/810"
   },
   {
    "case_class": "개인 개발",
@@ -10065,7 +10221,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/921"
   },
   {
    "case_class": "개인 개발",
@@ -10093,7 +10250,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/812"
   },
   {
    "case_class": "개인 개발",
@@ -10120,7 +10278,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/815"
   },
   {
    "case_class": "개인 개발",
@@ -10147,7 +10306,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/820"
   },
   {
    "case_class": "개인 개발",
@@ -10175,7 +10335,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/824"
   },
   {
    "case_class": "개인 개발",
@@ -10203,7 +10364,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/826"
   },
   {
    "case_class": "개인 개발",
@@ -10231,7 +10393,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/825"
   },
   {
    "case_class": "개인 개발",
@@ -10258,7 +10421,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/830"
   },
   {
    "case_class": "개인 개발",
@@ -10287,7 +10451,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/831"
   },
   {
    "case_class": "개인 개발",
@@ -10316,7 +10481,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/854"
   },
   {
    "case_class": "개인 개발",
@@ -10345,7 +10511,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/833"
   },
   {
    "case_class": "개인 개발",
@@ -10372,7 +10539,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/836"
   },
   {
    "case_class": "개인 개발",
@@ -10458,7 +10626,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/851"
   },
   {
    "case_class": "개인 개발",
@@ -10487,7 +10656,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/855"
   },
   {
    "case_class": "개인 개발",
@@ -10515,7 +10685,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/868"
   },
   {
    "case_class": "개인 개발",
@@ -10543,7 +10714,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/881"
   },
   {
    "case_class": "개인 개발",
@@ -10571,7 +10743,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/890"
   },
   {
    "case_class": "개인 개발",
@@ -10600,7 +10773,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/884"
   },
   {
    "case_class": "개인 개발",
@@ -10629,7 +10803,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/897"
   },
   {
    "case_class": "개인 개발",
@@ -10656,7 +10831,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/878"
   },
   {
    "case_class": "개인 개발",
@@ -10685,7 +10861,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/951"
   },
   {
    "case_class": "개인 개발",
@@ -10713,7 +10890,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/940"
   },
   {
    "org": "공직 커뮤니티",
@@ -10926,7 +11104,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/461"
   },
   {
    "collected_at": "2026-09-11",
@@ -10956,7 +11135,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/519"
   },
   {
    "collected_at": "2026-09-11",
@@ -10985,7 +11165,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/428"
   },
   {
    "collected_at": "2026-09-11",
@@ -11015,7 +11196,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/809"
   },
   {
    "collected_at": "2026-09-11",
@@ -11043,7 +11225,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/701"
   },
   {
    "mirror_url": "https://github.com/pinkshark1/kspo_data_explorer",
@@ -11104,7 +11287,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/813"
   },
   {
    "collected_at": "2026-09-11",
@@ -11135,7 +11319,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/382"
   },
   {
    "collected_at": "2026-09-11",
@@ -11166,7 +11351,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/415"
   },
   {
    "collected_at": "2026-09-11",
@@ -11194,7 +11380,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/664"
   },
   {
    "runtime_env": "설치 필요",
@@ -11223,7 +11410,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/630"
   },
   {
    "task_category": "문서·기안",
@@ -11253,7 +11441,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/633"
   },
   {
    "runtime_env": "AI 도구 설정",
@@ -11286,7 +11475,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/535"
   },
   {
    "task_category": "공통·범용",
@@ -11319,7 +11509,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/898"
   },
   {
    "runtime_env": "설치 필요",
@@ -11347,7 +11538,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/648"
   },
   {
    "task_category": "인사·복무",
@@ -11379,7 +11571,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/441"
   },
   {
    "task_category": "감사·법무",
@@ -11407,7 +11600,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/422"
   },
   {
    "runtime_env": "브라우저만",
@@ -11437,7 +11631,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/593"
   },
   {
    "runtime_env": "설치 필요",
@@ -11466,7 +11661,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/450"
   },
   {
    "date": "2026-05-05",
@@ -11574,7 +11770,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1053"
   },
   {
    "source": "kakao",
@@ -12045,7 +12242,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1000"
   },
   {
    "org": "서울 중구(개인 개발)",
@@ -12078,7 +12276,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1002"
   },
   {
    "org": "서울 중구(개인 개발)",
@@ -12111,7 +12310,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1003"
   },
   {
    "org": "서울 중구(개인 개발)",
@@ -12144,7 +12344,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1015"
   },
   {
    "org": "서울 중구(개인 개발)",
@@ -12176,7 +12377,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1023"
   },
   {
    "org": "서울 중구(개인 개발)",
@@ -12208,7 +12410,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1027"
   },
   {
    "org": "서울 중구(개인 개발)",
@@ -12239,7 +12442,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1028"
   },
   {
    "org": "인천광역시 수산자원연구소",
@@ -12272,7 +12476,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/988"
   },
   {
    "org": "인천광역시 수산자원연구소",
@@ -12305,7 +12510,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/989"
   },
   {
    "org": "인천광역시 수산자원연구소",
@@ -12338,7 +12544,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/993"
   },
   {
    "org": "인천광역시 수산자원연구소",
@@ -12371,7 +12578,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/994"
   },
   {
    "org": "인천광역시 수산자원연구소",
@@ -12404,7 +12612,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1026"
   },
   {
    "org": "인천광역시 수산자원연구소",
@@ -12437,7 +12646,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1024"
   },
   {
    "org": "인천광역시 수산자원연구소(개인 개발)",
@@ -12470,7 +12680,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1011"
   },
   {
    "org": "인천광역시 수산자원연구소(개인 개발)",
@@ -12503,7 +12714,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1034"
   },
   {
    "org": "인천광역시 수산자원연구소(개인 개발)",
@@ -12535,7 +12747,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1021"
   },
   {
    "org": "인천광역시 수산자원연구소(개인 개발)",
@@ -12568,7 +12781,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1033"
   },
   {
    "org": "한국보건사회연구원(개인 개발)",
@@ -12603,7 +12817,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1043"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -12637,7 +12852,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1022"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -12708,7 +12924,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/941"
   },
   {
    "org": "국제방송교류재단(개인 개발)",
@@ -12739,7 +12956,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/738"
   },
   {
    "org": "농촌진흥청(개인 개발)",
@@ -12804,7 +13022,8 @@
    "stars": 5,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1078"
   },
   {
    "org": "부산광역시교육청(개인 개발)",
@@ -12836,7 +13055,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1079"
   },
   {
    "org": "기획예산처(개인 개발)",
@@ -12867,7 +13087,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1083"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -12932,7 +13153,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/785"
   },
   {
    "org": "보건복지부(개인 개발)",
@@ -12963,7 +13185,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1110"
   },
   {
    "org": "서울특별시교육청(개인 개발)",
@@ -12995,7 +13218,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/853"
   },
   {
    "org": "경남 함양군(개인 개발)",
@@ -13031,7 +13255,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/870"
   },
   {
    "org": "법제처(개인 개발)",
@@ -13062,7 +13287,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/957"
   },
   {
    "org": "충남서부보훈지청(개인 개발)",
@@ -13093,7 +13319,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/978"
   },
   {
    "org": "대구광역시교육청(개인 개발)",
@@ -13128,7 +13355,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1016"
   },
   {
    "org": "충청북도충주교육지원청",
@@ -13161,7 +13389,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1091"
   },
   {
    "org": "제주 서귀포시(개인 개발)",
@@ -13196,7 +13425,8 @@
    "stars": 6,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1092"
   },
   {
    "org": "서울특별시교육청 대청중학교(개인 개발)",
@@ -13229,7 +13459,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1029"
   },
   {
    "org": "행정안전부(개인 개발)",
@@ -13260,7 +13491,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1065"
   },
   {
    "org": "한국철도공사",
@@ -13294,7 +13526,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1085"
   },
   {
    "source": "threads",
@@ -13720,7 +13953,8 @@
    "health_checked": "2026-12-21",
    "maintenance": "활발",
    "mirror_url": "https://gitlab.aigov.go.kr/gslee0819/law-orbit",
-   "stars_gitlab": 5
+   "stars_gitlab": 5,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1141"
   },
   {
    "tags": [
@@ -14170,7 +14404,8 @@
    "maintenance": "활발",
    "case_url": "https://ax-rosy-seven.vercel.app/",
    "mirror_url": "https://github.com/kimjs3176-prog/AgriSea-Audit-Ontology",
-   "stars_github": 0
+   "stars_github": 0,
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1162"
   },
   {
    "network_req": "폐쇄망 가능",
@@ -14200,7 +14435,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1161"
   },
   {
    "task_category": "감사·법무",
@@ -14233,7 +14469,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1139"
   },
   {
    "network_req": "로컬 완결",
@@ -14263,7 +14500,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1138"
   },
   {
    "summary": "서구 AI행정혁신 학습팀이 10월 서창억새노을마라톤을 소재로 캐릭터가 억새노을길을 달리며 퀴즈를 푸는 모바일 게임을 Claude와 GPT로 Unity 기반 제작했다. 무예산으로 추석 연휴 약 3일 만에 만들었고, 다른 부서도 행사용 게임을 만들 수 있도록 5단계 제작 과정과 요청문을 별도 사이트로 공개했다.",
@@ -14438,7 +14676,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1228"
   },
   {
    "link": "https://gitlab.aigov.go.kr/publicpeasant/insarang-overtime-reminder",
@@ -14468,7 +14707,8 @@
    "stars": 7,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1234"
   },
   {
    "link": "https://gitlab.aigov.go.kr/haijun93/hwp_autodocfit",
@@ -14579,7 +14819,9 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "정체"
+   "maintenance": "정체",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1241",
+   "mirror_url": "https://gitlab.aigov.go.kr/tyui22/gonggong-ax-local-8"
   },
   {
    "case_class": "개인 개발",
@@ -14839,7 +15081,8 @@
    "stars": 5,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1301"
   },
   {
    "collected_at": "2026-10-09",
@@ -14871,7 +15114,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1222"
   },
   {
    "collected_at": "2026-10-09",
@@ -14901,7 +15145,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1233"
   },
   {
    "collected_at": "2026-10-09",
@@ -14930,7 +15175,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1224"
   },
   {
    "collected_at": "2026-10-09",
@@ -14960,7 +15206,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1211"
   },
   {
    "collected_at": "2026-10-09",
@@ -15023,7 +15270,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1314"
   },
   {
    "collected_at": "2026-10-09",
@@ -15053,7 +15301,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1304"
   },
   {
    "collected_at": "2026-10-09",
@@ -15083,7 +15332,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1302"
   },
   {
    "collected_at": "2026-10-09",
@@ -15142,7 +15392,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1274"
   },
   {
    "collected_at": "2026-10-09",
@@ -15172,7 +15423,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1271"
   },
   {
    "collected_at": "2026-10-09",
@@ -15277,7 +15529,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1348"
   },
   {
    "org": "공직 현장(개인 개발)",
@@ -15311,7 +15564,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1350"
   },
   {
    "date": "2026-10-12",
@@ -15692,7 +15946,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1251"
   },
   {
    "org": "오철칙 개발자(민간)",
@@ -15808,7 +16063,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1323"
   },
   {
    "org": "경기도의회",
@@ -16080,7 +16336,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1035"
   },
   {
    "org": "YOU'RE NEXT(민간)",
@@ -16824,7 +17081,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1536"
   },
   {
    "date": "2026-10-17",
@@ -16854,7 +17112,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1567"
   },
   {
    "link": "https://cosan75.github.io/heritage-course-map/",
@@ -17091,7 +17350,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1566"
   },
   {
    "date": "2026-10-16",
@@ -17122,7 +17382,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1558"
   },
   {
    "date": "2026-10-12",
@@ -17153,7 +17414,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1354"
   },
   {
    "date": "2026-10-12",
@@ -17183,7 +17445,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1372"
   },
   {
    "date": "2026-10-13",
@@ -17213,7 +17476,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1385"
   },
   {
    "date": "2026-10-12",
@@ -17243,7 +17507,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1370"
   },
   {
    "date": "2026-09-30",
@@ -17273,7 +17538,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1214"
   },
   {
    "date": "2026-09-30",
@@ -17303,7 +17569,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1204"
   },
   {
    "date": "2026-09-30",
@@ -17333,7 +17600,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1212"
   },
   {
    "date": "2026-10-22",
@@ -17367,7 +17635,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1620"
   },
   {
    "date": "2026-10-14",
@@ -17427,7 +17696,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1061"
   },
   {
    "date": "2026-10-21",
@@ -17457,7 +17727,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1602"
   },
   {
    "date": "2026-10-14",
@@ -17490,7 +17761,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1397"
   },
   {
    "date": "2026-10-16",
@@ -17522,7 +17794,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1435"
   },
   {
    "date": "2026-10-12",
@@ -17557,7 +17830,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1355"
   },
   {
    "date": "2026-10-20",
@@ -17587,7 +17861,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1598"
   },
   {
    "date": "2026-10-15",
@@ -17619,7 +17894,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1413"
   },
   {
    "date": "2026-10-15",
@@ -17653,7 +17929,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1428"
   },
   {
    "date": "2026-10-15",
@@ -17684,7 +17961,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1412"
   },
   {
    "date": "2026-09-17",
@@ -17713,7 +17991,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1115"
   },
   {
    "date": "2026-09-15",
@@ -17742,7 +18021,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1059"
   },
   {
    "date": "2026-10-17",
@@ -17805,7 +18085,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1266"
   },
   {
    "case_class": "개인 개발",
@@ -17839,7 +18120,8 @@
    "stars": 0,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1393"
   },
   {
    "tags": [
@@ -17870,7 +18152,8 @@
    "license_checked": "2026-11-02",
    "stars_gitlab": 1,
    "stars": 1,
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1712"
   },
   {
    "runtime_env": "브라우저만",
@@ -18038,7 +18321,8 @@
    "stars": 4,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1699"
   },
   {
    "org": "공직 커뮤니티",
@@ -18654,7 +18938,8 @@
    "stars": 5,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1701"
   },
   {
    "date": "2026-10-30",
@@ -18688,7 +18973,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1810"
   },
   {
    "date": "2026-10-23",
@@ -18718,7 +19004,8 @@
    "stars": 3,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1644"
   },
   {
    "date": "2026-10-30",
@@ -18749,7 +19036,8 @@
    "stars": 2,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1832"
   },
   {
    "date": "2026-10-26",
@@ -18783,7 +19071,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1698"
   },
   {
    "date": "2026-10-26",
@@ -18814,7 +19103,8 @@
    "stars": 1,
    "link_ok": true,
    "health_checked": "2026-12-21",
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1682"
   },
   {
    "summary": "구의역에서 내려 구청 본관까지 이동하며 민원 서류를 주고받기만 하는 가상의 공무원들을 뿅망치와 종이비행기로 깨워 업무 각성 실적을 쌓는 브라우저 게임이다. 번호표·엘리베이터 층 이동·명예의 전당·접속자 채팅을 갖췄고 PC와 모바일에서 모두 된다. 공무원이 AI 코딩으로 만들어 민원 현장을 스스로 풍자한 제작물로, 등장 인물과 부서는 지어낸 것이라 밝혔다.",
@@ -19284,7 +19574,8 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-09",
    "link_ok": true,
-   "health_checked": "2026-12-21"
+   "health_checked": "2026-12-21",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1845"
   },
   {
    "summary": "임상도와 행정 경계를 겹쳐 소나무·잣나무·곰솔 분포 면적을 구하고, 청도군 QR 방제 기록을 나무 단위로 합쳐 아직 방제되지 않은 나무를 우선순위별로 뽑는다. 가까운 대상목을 작업지점으로 묶어 등급·이행기한·방제방법을 담은 방제명령 대장과 한글(hwpx) 명령서를 만들고, 경주시·청도군 분포를 지도에서 확인할 수 있다.",
@@ -19311,7 +19602,8 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-09",
    "link_ok": true,
-   "health_checked": "2026-12-21"
+   "health_checked": "2026-12-21",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1778"
   },
   {
    "summary": "사업계획서에서 기능목록과 AI 과업 초안을 뽑는 일은 Claude·ChatGPT가 하고, FP 개발비·AI 커스터마이징비·클라우드비 계산과 규칙 검토·엑셀 산출은 서버가 맡는 원격 MCP다. 금액을 LLM이 직접 계산하지 않아 같은 입력과 기준 버전이면 같은 결과가 나온다. 공식 대가산정을 대신하지 않는 예산 기획용 추정 초안이다.",
@@ -19339,7 +19631,8 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-09",
    "link_ok": true,
-   "health_checked": "2026-12-21"
+   "health_checked": "2026-12-21",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/2023"
   },
   {
    "summary": "회원마다 Claude Code·Codex와 스킬·MCP가 갖춰진 개발환경, 원격 접속, 정적 페이지·서버 앱 공개, 전용 PostgreSQL, HWP 포함 문서 변환, 자동화, 파일 공유를 서버 한 대에 설치하는 셀프호스팅 인프라다. 서비스 이름과 도메인은 설치할 때 정하며 MIT 라이선스 베타로 공개됐다.",
@@ -19370,7 +19663,8 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-09",
    "link_ok": true,
-   "health_checked": "2026-12-21"
+   "health_checked": "2026-12-21",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/2019"
   },
   {
    "case_class": "기관 공식",
@@ -19510,7 +19804,8 @@
    "license_source": "gitlab",
    "license_checked": "2026-11-11",
    "link_ok": true,
-   "health_checked": "2026-12-21"
+   "health_checked": "2026-12-21",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1899"
   },
   {
    "link": "https://github.com/sodam-ai/SoDam-Herdr-Session-Keeper",
@@ -21438,6 +21733,1895 @@
    "org_type": "민간(참고)",
    "title": "공직자 바이브코딩 결과물 실무 적용 가이드 — 업무 반입 전 보안·법령 자체 점검표",
    "id": "c0ccd06958aacd11"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1267",
+   "org_type": "공직 개인",
+   "org": "전남광주통합특별시 서구청 실무자(개인 개발)",
+   "region": "광주",
+   "collected_at": "2026-12-25",
+   "runtime_env": "MCP·CLI 설정",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "MCP",
+    "지방의회",
+    "예산",
+    "자치법규"
+   ],
+   "date": "2026-10-04",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/chgobi/uijeong-mcp",
+   "summary": "지방의정포털 회의록, 지방재정365 예산, 법제처 법령·자치법규 API를 묶어 공개 도구 40개로 제공하는 원격 MCP 서버다. 의회 대응자료 준비, 예산 검산, 조례 근거 확인과 개정문 초안 작성을 돕고, 서버 자체는 생성형 AI를 호출하지 않는다.",
+   "task_category": "기획·정책",
+   "title": "지방의회·예산·조례 통합 MCP — 회의록·지방재정·자치법규 공식 자료를 AI 대화에서 함께 조회하는 서버",
+   "model_dependency": "모델 중립(BYO)",
+   "case_url": "https://uijeong-mcp.onrender.com/mcp",
+   "id": "73b4437243ab973a"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1116",
+   "org_type": "공직 개인",
+   "org": "경상남도의령교육지원청 행정지원과 실무자(개인 개발)",
+   "region": "경남",
+   "collected_at": "2026-12-25",
+   "tags": [
+    "학생수전망",
+    "데이터분석",
+    "교육행정"
+   ],
+   "date": "2026-09-17",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/bobzzone/uiryeong-student-forecast",
+   "summary": "출생등록과 학교별 학생수 집계를 이어 의령군 초1 전환율, 읍면·학교별 학생 수 전망, 광역통학구역 등 정책 시나리오를 비교하는 데이터 분석 시제품이다. 결과 요약과 해석을 돕는 AI 정책분석 기능을 두되 공식 전망이 아닌 참고자료임을 밝힌다.",
+   "task_category": "데이터·통계",
+   "title": "의령군 초등학생 수 전망 — 출생등록·학교 공시로 학교별 학생 수와 정책 시나리오를 추정하는 분석 시제품",
+   "model_dependency": "미상",
+   "id": "3bdb898e96b0e9dd"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1150",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "N2SF",
+    "보안등급",
+    "문서분류"
+   ],
+   "date": "2026-09-22",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/dfdfhdfg1/doc_grading",
+   "summary": "HWPX·HWP·DOCX·PDF 등 문서를 올리면 결정표 규칙에 따라 국가망보안체계(N2SF) C·S·O 등급 후보와 근거, 충돌을 보여 주고 최종 등급은 사용자가 확정하는 프로토타입이다. LLM 없이 문자열 검색과 템플릿으로 동작하며 다중 문서 판정과 CSV 내려받기를 지원한다.",
+   "task_category": "감사·법무",
+   "title": "N2SF 등급판단 도우미 — 문서를 읽어 기밀·민감·공개 등급 후보와 근거를 제안하는 웹앱",
+   "model_dependency": "없음(비LLM)",
+   "id": "c647c27d648ad092"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1319",
+   "org_type": "공직 개인",
+   "org": "경찰청 경기남부경찰청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "파일관리",
+    "백업",
+    "업무도구"
+   ],
+   "date": "2026-10-08",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/ds2lie85/RoboCopy_GUI_Kr",
+   "summary": "윈도우 내장 robocopy를 한국어 데스크톱 화면으로 감싸 멀티스레드 대량 복사, 검증 후 이동, 단방향 백업과 지속 동기화를 쉽게 하도록 만든 프로그램이다. 오류 관리 자동 전환과 파일 잠금 진단, 삭제 검토 통합 기능을 담아 설치판으로 배포한다.",
+   "task_category": "공통·범용",
+   "title": "로보카피 GUI 한글판 — 윈도우 robocopy를 한국어 화면으로 쓰는 대량 복사·백업·동기화 프로그램",
+   "model_dependency": "없음(비LLM)",
+   "id": "c07702563562cf7f"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1218",
+   "org_type": "공직 개인",
+   "org": "병무청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "예산",
+    "재정공개",
+    "대시보드"
+   ],
+   "date": "2026-09-30",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/pilddong/mma-budget-observatory",
+   "summary": "병무청 공개개방포털과 열린재정 자료로 2023~2025년 결산, 2026년 예산·월별 집행, 업무추진비·계약 등 세부 지출을 원문 출처와 함께 보여 주는 비공식 대시보드다. 서버 함수가 매일 연중 집행과 사전정보공표 변동을 확인하고 기관·기간별 검색과 CSV 내려받기를 지원한다.",
+   "task_category": "회계·정산",
+   "title": "병무청 예산 한눈에 — 열린재정·공개자료로 결산·연중 집행·업무추진비를 살펴보는 비공식 대시보드",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://mma-budget-observatory.vercel.app",
+   "id": "e93ea931585b6605"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1248",
+   "org_type": "공직 개인",
+   "org": "경찰청 경기남부경찰청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "번역",
+    "PDF",
+    "업무도구"
+   ],
+   "date": "2026-10-02",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/ds2lie85/PDF_TNK",
+   "models_used": [
+    "ChatGPT",
+    "Claude",
+    "Gemini"
+   ],
+   "summary": "종량제 API 키 없이 이미 쓰는 챗봇 구독이나 무료 AI 서비스로 PDF를 번역하도록 돕는 윈도우 프로그램이다. 채팅창에 PDF를 통째로 올리는 방식보다 토큰 소모를 크게 줄인다고 밝히며, 내부망에서는 로컬 LLM 연결도 가능하다.",
+   "task_category": "공통·범용",
+   "title": "PDF TNK — 정액제 AI 구독이나 무료 AI로 PDF를 번역하게 해 토큰 소모를 줄이는 번역기",
+   "model_dependency": "모델 중립(BYO)",
+   "id": "5eeb18c1f67b804b"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1167",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "region": "제주",
+   "collected_at": "2026-12-25",
+   "tags": [
+    "디자인시스템",
+    "KRDS",
+    "접근성"
+   ],
+   "date": "2026-09-24",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/memory365/jeju-style-ui-ux",
+   "summary": "정부 웹디자인 표준 KRDS를 바탕으로 제주특별자치도 상징색 세 가지를 포인트로 삼은 공통 디자인 시스템이다. 디자인 토큰, 공통 컴포넌트, 접근성 규칙과 검사기, AI 작업 지침을 담아 정적 HTML과 React 서비스 양쪽에 붙일 수 있게 했다.",
+   "task_category": "공통·범용",
+   "title": "제주 스타일 UI·UX 디자인 가이드 — KRDS 기반 제주도 상징색 디자인 토큰·컴포넌트·검사기",
+   "model_dependency": "없음(비LLM)",
+   "id": "5842a40984d74723"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/970",
+   "org_type": "공직 개인",
+   "org": "서울시교육청 대청중학교 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "업무추진비",
+    "지도",
+    "재정공개"
+   ],
+   "date": "2026-09-09",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/senvip/edu-card-map",
+   "summary": "서울특별시교육청 산하 기관의 업무추진비 공개자료를 자동 수집해 사용처 위치를 검색하고 지도와 검토목록으로 보여 주는 웹 도구다. 기관·기준월별로 지도를 만들고 기관-게시글 매칭 검증과 CSV 내려받기를 지원한다.",
+   "task_category": "회계·정산",
+   "title": "서울교육청 법카맵 — 업무추진비 공개자료의 사용처를 찾아 지도와 검토표로 보여 주는 웹 도구",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://edu-card-map.vercel.app/",
+   "id": "0d10ada78a35323a"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/725",
+   "org_type": "공직 개인",
+   "org": "농촌진흥청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "network_req": "폐쇄망 가능",
+   "tags": [
+    "로컬LLM",
+    "RAG",
+    "회의록",
+    "폐쇄망"
+   ],
+   "date": "2026-08-19",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/soonkun/saessagi-NHNcloud",
+   "models_used": [
+    "Gemma 4",
+    "faster-whisper",
+    "BGE-M3"
+   ],
+   "summary": "인터넷이 막힌 사내망에서 로컬 LLM으로 동작하는 캐릭터형 AI 비서 시제품이다. 음성·텍스트 대화, 사내 문서 RAG 검색, 일정 관리, 음성 파일 전사·요약 후 HWPX 결과보고서 작성까지 서버 한 대에 띄워 팀원이 브라우저로 쓴다.",
+   "task_category": "문서·기안",
+   "title": "새싹이 — 폐쇄망에서 완전 오프라인으로 도는 음성 대화·문서 검색·회의록 작성 AI 비서",
+   "model_dependency": "해외 오픈웨이트(로컬)",
+   "id": "d09f03cc3fd2feb0"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/686",
+   "org_type": "공직 개인",
+   "org": "농림수산식품교육문화정보원 정보전략실(AX혁신팀) 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "회의록",
+    "RAG",
+    "n8n",
+    "STT"
+   ],
+   "date": "2026-08-18",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/jmhan0330/ai-rag",
+   "models_used": [
+    "Whisper Large-V3"
+   ],
+   "summary": "회의 영상·음성에서 음성을 추출해 STT로 받아 적고 LLM으로 회의록을 만든 뒤, 내부 자료와 농식품 뉴스를 벡터 DB에 연계해 회의 내용을 검색·질의응답하게 하는 n8n 워크플로다. 저장소에는 워크플로 정의 파일을 공개했다.",
+   "task_category": "문서·기안",
+   "title": "회의록 자동 생성·RAG 검색 — 회의 영상에서 음성을 뽑아 회의록을 만들고 관련 자료와 함께 묻고 답하는 n8n 워크플로",
+   "model_dependency": "미상",
+   "id": "b99160691ee6a445"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/2646",
+   "org_type": "공직 개인",
+   "org": "창업진흥원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "MCP·CLI 설정",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "MCP",
+    "RFP",
+    "공공조달"
+   ],
+   "date": "2026-11-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/bumanee/rfp-detail-mcp",
+   "summary": "공공 AI 사업 상세 요구사항(별지 요구사항 표) 작성을 돕는 원격 MCP 서버다. 기능 유형 선택은 AI 클라이언트가, 요구사항 표 생성·점검·엑셀 산출은 서버가 맡아 같은 입력에 같은 초안을 내며 AI 기본법·개인정보 보호법 요구사항을 반영한다.",
+   "task_category": "계약·조달",
+   "title": "상세 RFP 작성 지원 MCP — 사업계획서에서 요구사항 표 초안을 결정론적으로 만들고 엑셀로 내는 서버",
+   "model_dependency": "모델 중립(BYO)",
+   "case_url": "https://rfp-detail-mcp.vercel.app/mcp",
+   "id": "3acc35a4ab32106a"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/2435",
+   "org_type": "공직 개인",
+   "org": "농촌진흥청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "농촌지도",
+    "상담",
+    "STT",
+    "대시보드"
+   ],
+   "date": "2026-11-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/soonkun/nongdari",
+   "models_used": [
+    "Whisper"
+   ],
+   "summary": "농촌지도사는 팜맵 필지를 눌러 상담·생육·재해·병해충을 기록하고, 농업인은 내 농장 상황을 올려 AI 도우미에게 먼저 물어본 뒤 관할 지도사에게 상담을 신청하는 앱이다. 상담 녹음은 기관 서버 STT로 받아 적어 AI가 보고서로 정리하고, 침수흔적도와 지역 현황판도 제공한다.",
+   "task_category": "민원",
+   "title": "농다리 — 농업인과 농촌지도사를 필지 단위 상담·재해 기록과 AI 보고서로 잇는 소통 앱",
+   "model_dependency": "미상",
+   "id": "73cf9d9cba2f4df9"
+  },
+  {
+   "case_class": "기관 공식",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/2460",
+   "org_type": "기초지자체",
+   "org": "경기도 화성시",
+   "region": "경기",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "도시데이터",
+    "구축시안",
+    "바이브코딩"
+   ],
+   "date": "2026-11-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/aisw/dev-hsdata",
+   "summary": "행정안전부·NIA 공공부문 AI서비스 지원 공모에 선정된 화성시 도시데이터플랫폼을 발주기관이 AI 바이브코딩으로 직접 만든 작동형 구축시안이다. 데이터 통합·총괄목록 AI 검색·파이프라인·GIS 분석 화면을 예시 데이터로 보여 주어 수행업체와 같은 화면을 기준으로 개발·검수하게 한다.",
+   "task_category": "데이터·통계",
+   "title": "화성특례시 도시데이터플랫폼 구축시안 — 발주 전에 바이브코딩으로 만든 작동하는 웹 화면 시제품",
+   "model_dependency": "미상",
+   "case_url": "https://dev-hsdata.netlify.app",
+   "id": "8a3129ae17a494d2"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1168",
+   "org_type": "공직 개인",
+   "org": "서귀포시 실무자(개인 개발)",
+   "region": "제주",
+   "collected_at": "2026-12-25",
+   "runtime_env": "AI 도구 설정",
+   "tags": [
+    "카드뉴스",
+    "AI교육",
+    "스킬"
+   ],
+   "date": "2026-09-24",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/memory365/Jeju-Cardmaker-Skills",
+   "summary": "서귀포시 직원에게 AI 지식을 쉽게 설명하는 카드뉴스를 만드는 Codex 스킬이다. 한 편에 개념 하나와 업무 예시를 담고 제주 상징색 테두리와 캐릭터 포즈를 배치해 PNG·JPEG, 편집형 PPTX, HTML로 출력한다.",
+   "task_category": "공통·범용",
+   "title": "제주 카드메이커 스킬 — 직원용 AI 개념 카드뉴스를 제주 캐릭터와 상징색으로 만드는 Codex 스킬",
+   "model_dependency": "해외 상용 API",
+   "id": "2f1788073433b7c8"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/726",
+   "org_type": "공직 개인",
+   "org": "농촌진흥청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "잔류농약",
+    "변경탐지",
+    "대시보드"
+   ],
+   "date": "2026-08-19",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/soonkun/export-pesticide-safety-monitor",
+   "summary": "농촌진흥청 수출농산물 농약안전사용지침이 배포 중인 해외기준과 수입국이 현재 운영하는 공식 기준을 매일 비교해 수정 필요·확인 필요·대비 필요를 먼저 보여 주는 상황판이다. WTO 통보 예정 변경도 정리하며, 최신성이 확인되지 않으면 이상 없음으로 표시하지 않는다.",
+   "task_category": "데이터·통계",
+   "title": "수출농산물 농약 안전사용기준 변경탐지 — 13개국·EU 기준을 매일 수집해 지침 갱신 필요를 알리는 PoC",
+   "model_dependency": "없음(비LLM)",
+   "id": "d0bd48281e01f754"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/734",
+   "org_type": "공직 개인",
+   "org": "한국사회보장정보원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "network_req": "폐쇄망 가능",
+   "tags": [
+    "MCP",
+    "보안취약점",
+    "폐쇄망"
+   ],
+   "date": "2026-08-19",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/y2kthr/KODA-MCP",
+   "summary": "폐쇄망에서 Continue나 Open WebUI 같은 로컬 LLM 클라이언트가 호출해, 보낸 변경·생성 파일만 요청별 격리 프로세스에서 검사하는 비차단 보안 자문 MCP 서버다. 인터넷 없이 컨테이너로 동작하며 결과는 부분 자문임을 명시한다.",
+   "task_category": "공통·범용",
+   "title": "KODA-MCP — 폐쇄망 코딩 도우미가 변경 파일의 보안취약점을 자문받는 MCP 서버",
+   "model_dependency": "모델 중립(BYO)",
+   "id": "42f9d6e83d662f5b"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/69",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "설문조사",
+    "개인정보보호",
+    "자체호스팅"
+   ],
+   "date": "2026-07-21",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/dotori/survey-platform",
+   "summary": "직원 개인 계정으로 외부 설문 도구를 쓰다 생기는 개인정보 유출 우려를 줄이려고 만든 자체 호스팅 설문 시스템이다. 여러 문항 유형과 관리자·담당자 계정, 자동 개시·마감, 실시간 집계와 CSV 내려받기를 지원하며 IP·식별자를 저장하지 않는다.",
+   "task_category": "공통·범용",
+   "title": "기관 자체 설문조사 플랫폼 — 개인 계정 구글폼 대신 쓰는 자체 호스팅 익명 설문 시스템",
+   "model_dependency": "없음(비LLM)",
+   "id": "40a01fede936b2c8"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1190",
+   "org_type": "공직 개인",
+   "org": "충청북도충주교육지원청 실무자(개인 개발)",
+   "region": "충북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "동향수집",
+    "대시보드",
+    "교육행정"
+   ],
+   "date": "2026-09-29",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/illumsi7/chungju-briefing",
+   "summary": "충주시 공고, 도시계획 고시, 보증사고 자료, 자치법규 입법예고와 지역 뉴스·커뮤니티를 하루 세 번 자동 수집해 한 페이지로 보여 주는 대시보드다. 학생 배치와 통학구역 업무에 필요한 정보를 모으고, 유사 기사 묶기와 위기 키워드 배지를 붙인다.",
+   "task_category": "기획·정책",
+   "title": "충주 동향 브리핑 대시보드 — 개발·부동산·학교 신설 공고와 지역 여론을 매일 모아 보여 주는 페이지",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://illumsi-cloud.github.io/chungju-briefing/",
+   "id": "5c72eea4ae2ef209"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1221",
+   "org_type": "공직 개인",
+   "org": "대구광역시교육청 실무자(개인 개발)",
+   "region": "대구",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "협업",
+    "화이트보드",
+    "교육"
+   ],
+   "date": "2026-10-01",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/soonpyo/whiteboard4share",
+   "summary": "로컬 PC나 LAN에서 띄워 태블릿과 PC가 함께 쓰는 실시간 협업 화이트보드 앱이다. 필압 펜, 이미지·텍스트·표 삽입, 레이어 순서 조정, 자동 저장, 폴더·공유 권한 관리를 지원하고 윈도우 포터블 실행 파일로 배포한다.",
+   "task_category": "공통·범용",
+   "title": "Whiteboard4Share — 로컬 PC·내부망에서 쓰는 필압 지원 실시간 협업 화이트보드",
+   "model_dependency": "없음(비LLM)",
+   "id": "66511f2a0c6a686a"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1203",
+   "org_type": "공직 개인",
+   "org": "군포시 건설과 실무자(개인 개발)",
+   "region": "경기",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "PDF",
+    "문서편집",
+    "업무도구"
+   ],
+   "date": "2026-09-30",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/sura1212/PDF_PRINT",
+   "summary": "첨부·인쇄 직전 PDF를 붙임용, 스테이플러용, 책자용 세 모드로 정리하는 윈도우 포터블 앱이다. 페이지 순서·회전·삭제, 표지·목차·간지·쪽번호, 제본 여백과 앞뒤 인쇄 방향을 다루며 문서를 외부로 보내지 않는다.",
+   "task_category": "문서·기안",
+   "title": "PDF Finish — 위원회 자료·책자용으로 여러 PDF를 정렬·병합하고 표지·목차·쪽번호를 넣는 포터블 앱",
+   "model_dependency": "없음(비LLM)",
+   "id": "a95b5526ad55c134"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/760",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "심사",
+    "평가집계",
+    "웹앱"
+   ],
+   "date": "2026-08-21",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/Ubermensch/evalMasterPro",
+   "summary": "평가위원이 루브릭별 점수와 의견을 실시간 입력하고, 관리자가 위원·대상자·배점표를 관리해 순위와 통계를 즉시 산출하는 심사 웹앱이다. 채점 잠금과 서명란이 있는 A4 심사표 인쇄, 회차별 백업·초기화를 지원한다.",
+   "task_category": "공통·범용",
+   "title": "EvalMaster Pro — 공모전·제안서·면접 심사에서 여러 평가위원 채점을 실시간 집계하는 웹앱",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://studio--evalmaster-pro.us-central1.hosted.app/",
+   "id": "15ed609ce530a03b"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/728",
+   "org_type": "공직 개인",
+   "org": "농촌진흥청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "OCR",
+    "고문서",
+    "디지털화"
+   ],
+   "date": "2026-08-19",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/soonkun/OCR",
+   "models_used": [
+    "PP-OCRv5",
+    "gpt-4o"
+   ],
+   "summary": "1960년대 농업과학 도서처럼 저화질·다단 조판의 한글·한자 혼용 스캔본을 전처리, PaddleOCR 인식, 다단 읽기순서 복원을 거쳐 텍스트로 바꾸는 도구다. 한글·한자 두 모델 결과를 LLM이 문맥에 맞춰 한글 병기 형식으로 보정하며, 페이지별 대조·편집·내려받기를 지원한다.",
+   "task_category": "문서·기안",
+   "title": "고문서 OCR 복원 — 한글·한자가 섞인 옛 농업과학 도서 스캔본을 인식하고 한글 병기로 보정하는 도구",
+   "model_dependency": "해외 상용 API",
+   "id": "0b21387c0f3b3f26"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1160",
+   "org_type": "공직 개인",
+   "org": "한국인터넷진흥원 AI보안분석팀 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "폐쇄망 가능",
+   "tags": [
+    "정보보호교육",
+    "퀴즈",
+    "폐쇄망"
+   ],
+   "date": "2026-09-23",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/kdw3479/quiz-lock",
+   "summary": "망분리 내부망에서 공유폴더 하나로 운영하는 윈도우용 정보보호 교육 프로그램이다. 직원은 매월 보안 문제 5개를 풀어 조직별 리더보드로 공유하고, 평소에는 화면 잠금과 연계한 ISMS-P 퀴즈로 학습하며, 관리자는 문제 게시와 집계·보고서를 맡는다.",
+   "task_category": "인사·복무",
+   "title": "QuizLock — 사이버보안 진단의 날 보안 문제 풀이와 화면 잠금 연계 ISMS-P 퀴즈 프로그램",
+   "model_dependency": "없음(비LLM)",
+   "id": "103fd925e5415519"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1165",
+   "org_type": "공직 개인",
+   "org": "서울특별시교육청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "파일검색",
+    "일정관리",
+    "업무도구"
+   ],
+   "date": "2026-09-24",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/wing1198/workspace",
+   "summary": "파일명·초성·확장자·문서 내용 검색, 다중 탭 탐색기, 반복 일정과 파일 연결을 한 화면에서 쓰는 윈도우 업무 프로그램이다. 찾은 파일을 일정에 붙여 두고 다시 찾아가게 하며 화면 배치를 이름 붙여 저장할 수 있다.",
+   "task_category": "공통·범용",
+   "title": "Sen-Desk — 파일 검색·탐색기·일정 관리를 한 화면에 모은 업무용 데스크톱 프로그램",
+   "model_dependency": "없음(비LLM)",
+   "id": "8925db1c18ff8823"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/57",
+   "org_type": "공직 개인",
+   "org": "보건복지부 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "AI 도구 설정",
+   "tags": [
+    "업무지식",
+    "LLM위키",
+    "기초생활보장"
+   ],
+   "date": "2026-07-15",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/layer/byeori",
+   "summary": "기초생활보장 지침·법령·고시 원문을 LLM이 미리 주제별 위키로 컴파일하고 출처, 개정이력, 지침과 법령의 모순 표시를 붙여 두는 파일 기반 도구다. 실무자는 근거가 달린 즉답을 얻고 처리 기록을 다음 담당자에게 남겨 순환보직으로 사라지는 노하우를 보존하려 한다.",
+   "task_category": "기획·정책",
+   "title": "벼리 — 기초생활보장 지침·법령을 LLM이 출처·개정이력과 함께 위키로 엮어 두는 업무지식 도구",
+   "model_dependency": "해외 상용 API",
+   "id": "d2920eb0714bbe39"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1067",
+   "org_type": "공직 개인",
+   "org": "문화체육관광부 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "연가",
+    "복무관리",
+    "업무도구"
+   ],
+   "date": "2026-09-15",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/sua7725/leave-notice-board",
+   "summary": "공무직 직원의 입사일을 기준으로 연가 가산일수와 근로기준법 제61조 사용촉진 1차·2차 통보 시기를 계산하고, 문자 발송용 안내 문구를 만들어 주는 윈도우 프로그램이다. 관리자 권한 없이 설치되고 직원 정보를 관리할 수 있다.",
+   "task_category": "인사·복무",
+   "title": "연가 사용촉진 안내판 — 공무직 입사일로 연가 가산일수와 1·2차 통보 시기를 계산하고 안내 문구를 만드는 프로그램",
+   "model_dependency": "없음(비LLM)",
+   "id": "7decc2e7acc61a7d"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1268",
+   "org_type": "공직 개인",
+   "org": "서울특별시교육청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "학교공간",
+    "지도",
+    "공공데이터"
+   ],
+   "date": "2026-10-05",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/jennyseong/seoul-school-space-map",
+   "summary": "학교알리미 공시 등 공공데이터로 서울 학교 1,368곳의 시설 개방, 학생 수 추이, 교지 면적을 지도에서 찾고 비교해 집계표·엑셀로 받게 하는 웹 지도다. 과밀·유휴 같은 판정은 하지 않고 값과 비교 기준만 보여 준다.",
+   "task_category": "데이터·통계",
+   "title": "서울 학교 공간 지도 — 학교 1,368곳의 시설 개방·학생 수 추이·교지 면적을 찾고 비교하는 지도",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://seoul-school-map.github.io/",
+   "id": "7b6cb86c824d0813"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/2879",
+   "org_type": "공직 개인",
+   "org": "서울시 관악구 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "초과근무",
+    "급량비",
+    "복무관리"
+   ],
+   "date": "2026-11-11",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/jualee0402/chogeunbap",
+   "summary": "출퇴근을 기록하면 지방공무원 수당 규정과 보수업무 처리지침, 구 운영시간 안내에 따라 초과근무 인정 시간과 급량비를 계산하고 장부 식당 잔액까지 보여 주는 웹앱이다. 2026년 10월 개정사항을 반영했고 계산 근거를 앱 안에서 확인할 수 있다.",
+   "task_category": "인사·복무",
+   "title": "초근밥 — 주민센터 공무원의 초과근무 시간과 급량비를 규정대로 계산하는 앱",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://seowonjangbu.vercel.app",
+   "id": "35d6a1cc63c6a72e"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/2881",
+   "org_type": "공직 개인",
+   "org": "서울시 관악구 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "업무학습",
+    "민원",
+    "주민등록"
+   ],
+   "date": "2026-11-11",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/jualee0402/pyeonram-cards",
+   "summary": "주민등록 사무편람, 질의·회신 사례집, 인감증명·확정일자 편람 등에서 뽑은 카드 1,341장을 간격 반복 방식으로 학습하는 안드로이드 앱이다. 카드마다 편람명·쪽수·법조문 근거를 달아 원문 PDF 해당 쪽을 열 수 있고 서버 없이 기기 안에만 저장한다.",
+   "task_category": "민원",
+   "title": "편람 암기카드 — 주민센터 업무편람·질의회신을 간격 반복으로 익히는 안드로이드 앱",
+   "model_dependency": "없음(비LLM)",
+   "id": "2f6967efe6482c79"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1182",
+   "org_type": "공직 개인",
+   "org": "농촌진흥청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "로컬 완결",
+   "tags": [
+    "농업연구",
+    "육종",
+    "통계분석"
+   ],
+   "date": "2026-09-28",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/olivetti90/rice-breeding-tools",
+   "summary": "코딩 비전공 연구자가 AI 코딩 도구와의 대화로 만든 벼 육종·생육조사 현장용 단일 HTML 도구 4종이다. 조사양식·라벨 생성과 분산분석·DMRT, 반복친 유전체 회복률 시각화, KASP 마커 판정표, 표찰 일괄 인쇄를 설치 없이 브라우저에서 처리한다.",
+   "task_category": "데이터·통계",
+   "title": "벼 육종 연구 지원 도구 4종 — 조사양식·통계, 백그라운드 셀렉션, KASP 마커 분석, 표찰 인쇄 단일 HTML",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://olivettirda.github.io/rda/createphenotypingform.html",
+   "id": "28e27ca95aa5f1e5"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/246",
+   "org_type": "공직 개인",
+   "org": "완주소방서 실무자(개인 개발)",
+   "region": "전북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "객체탐지",
+    "재난안전",
+    "드론영상"
+   ],
+   "date": "2026-08-02",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/tenmoo/ai-page",
+   "models_used": [
+    "YOLO(COCO 기본 가중치)"
+   ],
+   "summary": "YOLO 기반으로 사진, 영상 파일, 캡처보드 외부영상에서 사람과 차량을 탐지하는 윈도우 프로그램이다. 탐지 결과를 실행별로 저장하고 GPS 정보가 있는 사진은 지도에 표시하며, 실시간 알림과 상황판 연계 내보내기로 현장 수색을 돕는다.",
+   "task_category": "시설·안전",
+   "title": "AI 객체탐지 프로그램 — 사진·영상·캡처보드에서 사람과 차량을 찾아 GPS 지도에 표시하는 수색 지원 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "043002f01fab85b8"
+  },
+  {
+   "case_class": "기관 공식",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1193",
+   "org_type": "기초지자체",
+   "org": "양평군",
+   "region": "경기",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "공공데이터",
+    "데이터개방",
+    "추천"
+   ],
+   "date": "2026-09-29",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/raral4862/datafinder",
+   "summary": "지자체 부서를 고르면 그 부서가 공공데이터포털에 올린 자료와 갱신 예정을 보여 주고, 다른 기관 유사 부서가 올린 자료를 추천해 양식까지 받게 하는 웹 도구다. 양평군 데이터정보과가 군 업무에 맞춰 만들어 내부망에서 운영하며, 다른 시군도 설정만 바꿔 쓸 수 있다.",
+   "task_category": "데이터·통계",
+   "title": "공공데이터 탐색기 — 부서별 등록 데이터와 다른 기관 유사 부서 자료를 추천해 개방 준비를 돕는 웹 도구",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://yp-explorer.cjfwoqkr0105.workers.dev/",
+   "id": "6572139d6cc61008"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1753",
+   "org_type": "공직 개인",
+   "org": "충청남도 실무자(개인 개발)",
+   "region": "충남",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "문서작성",
+    "업무도구",
+    "자동입력"
+   ],
+   "date": "2026-10-28",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/soyoung776/shortcut_manager",
+   "summary": "자주 쓰는 인사 문구, 공문식 날짜 표기, 특수문자를 단축어나 단축키로 입력해 주는 트레이 상주 윈도우 프로그램이다. 설정 창에서 단축어를 추가·수정하고 숫자 날짜를 지정 형식으로 바꾸며, 목록 백업과 가져오기를 지원한다.",
+   "task_category": "문서·기안",
+   "title": "단축어 매니저 — 자주 쓰는 문구·공문 날짜 형식·특수문자를 단축어로 입력하는 윈도우 프로그램",
+   "model_dependency": "없음(비LLM)",
+   "id": "0662700366124e63"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/40",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "정책동향",
+    "보도자료",
+    "데이터수집"
+   ],
+   "date": "2026-07-09",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/k8soon/policy-radar",
+   "summary": "과기정통부·행정안전부·보건복지부 등 부처 보도자료를 공식 RSS로 수집해 기관·발표일·원문 링크와 함께 저장하고, 키워드·기관·기간 검색과 주제별 동향, 보고서형 보기를 제공하는 파일럿이다. 현 단계는 AI 요약 없이 사실 데이터 수집·구조화에 집중한다.",
+   "task_category": "기획·정책",
+   "title": "Policy Radar — 부처 보도자료를 공식 RSS로 수집해 검색·주제별 동향·보고서형 보기로 탐색하는 서비스",
+   "model_dependency": "없음(비LLM)",
+   "id": "97f7aebb98ab7dd1"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1187",
+   "org_type": "공직 개인",
+   "org": "한국건설기술연구원 한반도인프라연구센터 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "북한자료",
+    "용어변환",
+    "연구지원"
+   ],
+   "date": "2026-09-29",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/sjlee/nk-text-conversion",
+   "summary": "통일부 북한용어사전을 바탕으로 로동신문 등 북한 원문의 어휘를 남한어로 치환하고, 원문과 결과를 나란히 검수해 DOCX·HWPX로 저장하는 오프라인 데스크톱 도구다. 단어 뜻 조회와 빈도 분석을 제공하며 문맥 정리는 AI 없이 규칙으로 처리한다.",
+   "task_category": "문서·기안",
+   "title": "북한 원문자료 남한어 변환 도구 — 공개 남북 어휘사전으로 원문을 치환·검수하고 뜻을 조회하는 오프라인 앱",
+   "model_dependency": "없음(비LLM)",
+   "id": "942f34bcaa1c3e86"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1258",
+   "org_type": "공직 개인",
+   "org": "국립농업과학원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "일정관리",
+    "대시보드",
+    "취합"
+   ],
+   "date": "2026-10-04",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/dlwogud/weekly-field-plan",
+   "summary": "연구 포장의 주간 작업계획을 구성원별로 모으고 월간 달력에서 계획과 실제 작업 결과를 함께 관리하는 대시보드다. 일정 겹침 점검, 제출 현황, 보완 요청문, 공지문과 CSV 내보내기를 갖췄고 로컬 서버(SQLite)나 단일 HTML로 실행한다.",
+   "task_category": "공통·범용",
+   "title": "포장계획 — 시험포장 주간 작업계획 취합·달력·결과 기록 대시보드",
+   "model_dependency": "없음(비LLM)",
+   "id": "759039c93d255042"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1069",
+   "org_type": "공직 개인",
+   "org": "전남광주통합특별시 서구청 실무자(개인 개발)",
+   "region": "광주",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "로컬 완결",
+   "tags": [
+    "여비",
+    "계산기",
+    "회계"
+   ],
+   "date": "2026-09-15",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/chgobi/foreign",
+   "summary": "직위별 지급구분과 국가·도시 지역등급을 적용해 국외출장 일비·숙박비·식비·운임·준비금을 계산하는 단일 HTML 계산기다. 다국가 일정, 식사 공제, 숙박비 정산 방식 선택, 산출서 인쇄·CSV 저장과 13단계 화면 안내를 담았고 입력은 외부로 나가지 않는다.",
+   "task_category": "회계·정산",
+   "title": "공무원 국외여비 계산기 — 직위·지역등급별 국외출장 여비 자동 산출",
+   "model_dependency": "없음(비LLM)",
+   "id": "87eb994016071a20"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1237",
+   "org_type": "공직 개인",
+   "org": "광양시 실무자(개인 개발)",
+   "region": "전남",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "글꼴",
+    "문서점검",
+    "저작권"
+   ],
+   "date": "2026-10-02",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/publicpeasant/font-police",
+   "summary": "HWP·HWPX·DOCX·DOC 문서에 쓰인 글꼴을 찾아 내 PC 설치 여부, 사용 조건, 공식 배포처를 확인해 주는 Windows 도구다. 설치 없이 브라우저에서 글꼴 선언을 읽는 웹버전도 있으며 문서는 서버로 보내지 않는다.",
+   "task_category": "문서·기안",
+   "title": "폰트 경찰 — 한글·워드 문서 글꼴의 설치 상태와 사용 조건 확인 도구",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://klocal.solvonluchs.com/tools/font-police/",
+   "id": "bceb93b5e130f39c"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1219",
+   "org_type": "공직 개인",
+   "org": "병무청 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "정책홍보",
+    "게임",
+    "병역"
+   ],
+   "date": "2026-09-30",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/pilddong/career-planning-runner",
+   "summary": "입영 예정자가 군 복무 기간을 진로 설계에 활용하도록 병역진로설계지원센터, 군 적성분류, 지원병·전문특기병 제도를 진로 카드 15장으로 안내하는 휴대폰 브라우저용 러닝게임 시제품이다. 단일 HTML로도 실행된다.",
+   "task_category": "기획·정책",
+   "title": "내일로 달리기 — 병역진로설계 정보를 카드로 소개하는 모바일 러닝게임",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://career-planning-runner-2026.vercel.app/",
+   "id": "6307d67cd7d84b67"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1117",
+   "org_type": "공직 개인",
+   "org": "울산광역시 실무자(개인 개발)",
+   "region": "울산",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "엑셀취합",
+    "명단",
+    "자동화"
+   ],
+   "date": "2026-09-17",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/jang324/mouso",
+   "summary": "부서별로 받은 엑셀 명단 최대 100개를 기준 양식의 열 순서에 맞춰 합치고 부서·직렬·급수·성명 순으로 정렬해 서식을 유지한 결과 파일로 저장한다. 내 PC에서만 도는 웹 화면으로, 수식·매크로가 든 파일은 거부한다.",
+   "task_category": "데이터·통계",
+   "title": "모으소(MOUSO) — 여러 엑셀 명단을 기준 양식으로 취합·정렬하는 로컬 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "e142d5c2532d7b07"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1183",
+   "org_type": "공직 개인",
+   "org": "전북특별자치도교육청 정책국 미래교육과 실무자(개인 개발)",
+   "region": "전북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "정보보안",
+    "악성코드분석",
+    "리버싱"
+   ],
+   "date": "2026-09-28",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/couh83/webghidrax-professional-suite",
+   "summary": "Ghidra 엔진과 FastAPI를 묶어 브라우저에서 디스어셈블리, C 디컴파일, 제어 흐름·호출 그래프, 엔트로피, 임포트·익스포트 표를 보는 분석 서버다. 악성 행위 패턴 탐지와 디컴파일 함수를 AI가 해석해 위험도를 요약하는 기능을 넣었다.",
+   "task_category": "공통·범용",
+   "title": "WebGhidraX — Ghidra 기반 웹 바이너리 리버싱·악성코드 분석 플랫폼",
+   "model_dependency": "미상",
+   "id": "01757b8e793f30ce"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1005",
+   "org_type": "공직 개인",
+   "org": "통일부 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "로컬 완결",
+   "tags": [
+    "통일교육",
+    "게임",
+    "공공데이터"
+   ],
+   "date": "2026-09-11",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/jhoh9505/tongil-game",
+   "summary": "공공데이터의 행정구역 경계로 남북한 도 조각을 맞추고 도시 위치에 깃발을 꽂는 통일교육 게임이다. 초등·중등 난이도, 실루엣 퀴즈, 위성지도 둘러보기를 담았고 인터넷 없이 단일 HTML로 실행된다.",
+   "task_category": "기획·정책",
+   "title": "한반도를 완성해요 — 초·중학생용 통일 지도 퍼즐 게임",
+   "model_dependency": "없음(비LLM)",
+   "id": "c7862897ea498813"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/998",
+   "org_type": "공직 개인",
+   "org": "광양시 실무자(개인 개발)",
+   "region": "전남",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "화면녹화",
+    "교육영상",
+    "매뉴얼"
+   ],
+   "date": "2026-09-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/publicpeasant/heukcap",
+   "models_used": [
+    "Whisper(whisper.cpp)"
+   ],
+   "summary": "화면과 음성, 커서 이동·클릭을 함께 기록해 클릭 지점 자동 확대, 클립 편집, 자막을 넣은 교육·시연 영상을 만드는 Windows 도구다. 로컬 한국어 자막 전사를 지원하고 작업파일을 AI 코딩 도구에 넘겨 편집을 맡길 수 있으며 기관용 MSI도 낸다.",
+   "task_category": "공통·범용",
+   "title": "흙캡 — 교육·시연 영상과 단계별 매뉴얼을 만드는 로컬 화면 녹화 도구",
+   "model_dependency": "해외 오픈웨이트(로컬)",
+   "id": "196b342d041891a2"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/991",
+   "org_type": "공직 개인",
+   "org": "한국방송통신전파진흥원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "AI 도구 설정",
+   "tags": [
+    "지식관리",
+    "LLM위키",
+    "Claude Code"
+   ],
+   "date": "2026-09-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/zephyr23/claudian",
+   "summary": "Obsidian 볼트와 Claude Code 규칙 문서 한 장으로, 조사한 자료를 원천·위키·스키마 세 층으로 나눠 LLM이 위키 페이지로 정리하고 다음 질문에 재사용하게 하는 템플릿이다. 검토·승인을 통과한 조사만 볼트에 남긴다.",
+   "task_category": "공통·범용",
+   "title": "claudian — 조사 결과를 위키로 쌓아 재사용하는 개인 LLM 위키 볼트",
+   "model_dependency": "해외 상용 API",
+   "id": "6a53fd8440b841f9"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/244",
+   "org_type": "공직 개인",
+   "org": "완주소방서 실무자(개인 개발)",
+   "region": "전북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "RAG",
+    "소방",
+    "교육훈련"
+   ],
+   "date": "2026-08-02",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/tenmoo/rescueAI",
+   "summary": "소방 구조 교육자료를 색인해 출처와 쪽수를 붙여 답하는 AI 튜터, 훈련계획·교안 생성, 원본 자료 관리, 체력단련 기록을 묶은 구조대원 업무지원 플랫폼 PoC다. 근거가 없으면 확인되지 않는다고 답하고, 학습 답변은 원문과 다시 대조한 뒤 보여 준다.",
+   "task_category": "시설·안전",
+   "title": "전북소방 구조 교육훈련 AI — 교육자료 근거 질의응답과 훈련계획·교안 생성 플랫폼",
+   "model_dependency": "미상",
+   "id": "aa4350c462689c26"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/975",
+   "org_type": "공직 개인",
+   "org": "중앙노동위원회 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "판정서",
+    "문서구조화",
+    "위키"
+   ],
+   "date": "2026-09-09",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/suya1974/judgment-wiki",
+   "models_used": [
+    "Claude"
+   ],
+   "summary": "노동위원회 판정서 PDF를 올리면 AI가 사건번호, 판정결과, 쟁점 등 핵심 항목을 뽑아 GitLab 위키 페이지로 저장하고, 담당자가 웹 화면에서 검색·조회·편집하게 하는 시스템이다.",
+   "task_category": "감사·법무",
+   "title": "판정서 위키 — 노동위원회 판정서 PDF를 AI로 구조화해 위키로 관리하는 시스템",
+   "model_dependency": "해외 상용 API",
+   "id": "ae9105925b4a6313"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/913",
+   "org_type": "공직 개인",
+   "org": "강원특별자치도 실무자(개인 개발)",
+   "region": "강원",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "PDF",
+    "문서편집"
+   ],
+   "date": "2026-09-04",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/darkvodun/my-pdf-merge",
+   "summary": "윈도우 탐색기에서 PDF 여러 개를 골라 우클릭 한 번으로 합치는 도구다. 순서 조정, 파일명 표지 삽입, 진행 표시를 지원하고 Python·관리자 권한·인터넷 없이 동작하며 소스를 모두 공개했다.",
+   "task_category": "문서·기안",
+   "title": "PDF 병합(우클릭) — 탐색기에서 여러 PDF를 한 번에 합치는 독립 실행 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "f7394a95578c9483"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/31",
+   "org_type": "공직 개인",
+   "org": "서울특별시 중구청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "기안문",
+    "한글",
+    "사용자스크립트"
+   ],
+   "date": "2026-07-06",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/dreamingw/draft_web_for_1row",
+   "summary": "Tampermonkey로 한글 웹 기안기에 버튼을 띄워 선택한 글의 자간을 줄 변화가 생길 때까지 최대 4칸 줄이거나 2칸 늘리고, 어절 단위 줄나눔을 자동 적용한다. 반복되는 단축키 조작을 한 번의 클릭으로 바꾼다.",
+   "task_category": "문서·기안",
+   "title": "기안문 자간 줄이기 — 한글 웹 기안기 자간 조정을 버튼으로 하는 사용자 스크립트",
+   "model_dependency": "없음(비LLM)",
+   "id": "970fa9e97d4d20e0"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/613",
+   "org_type": "공직 개인",
+   "org": "전남광주통합특별시 반도체산업지원실 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "PDF",
+    "문서편집",
+    "보안"
+   ],
+   "date": "2026-08-16",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/kimosed/pdfhelper",
+   "summary": "PDF 합치기·나누기, 페이지 추출·삭제·회전, 이미지와 PDF 상호 변환, 스캔 PDF 용량 축소를 사용자 PC에서만 처리하는 Windows 기능검증 시제품이다. 네트워크 기능을 넣지 않았고 보안점검표·시험결과를 함께 공개했다.",
+   "task_category": "문서·기안",
+   "title": "PDF 문서도우미 — 외부 업로드 없이 PDF 병합·분할·변환·용량 축소를 하는 로컬 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "d6c90bf1b36b951a"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/224",
+   "org_type": "공직 개인",
+   "org": "과학기술정보통신부 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "로컬 완결",
+   "tags": [
+    "PDF",
+    "문서편집",
+    "오프라인"
+   ],
+   "date": "2026-07-31",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/tyui22/local-pdf-organizer",
+   "summary": "PDF 페이지를 눈으로 보며 끌어서 순서를 바꾸고 필요 없는 쪽을 지운 뒤 하나로 저장하는 오프라인 편집 도구다. 설치·로그인·서버 업로드 없이 압축을 풀어 HTML 파일을 열면 된다.",
+   "task_category": "문서·기안",
+   "title": "PDF 정리함 — 미리보기·순서 변경·페이지 삭제·병합을 브라우저 안에서 하는 오프라인 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "9a56ed46046d40d6"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/424",
+   "org_type": "공직 개인",
+   "org": "과학기술정보통신부 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "PC관리",
+    "디스크정리"
+   ],
+   "date": "2026-08-08",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/tyui22/Hassle-Reduction-series-1-diskclean",
+   "summary": "디스크의 큰 폴더와 파일을 찾아 용량순으로 보여 주는 설치 없는 Windows 앱이다. 읽기 전용으로 동작하고 삭제·이동 기능은 넣지 않아 사용자가 직접 확인한 뒤 정리하게 하며, 요청 시 CSV 보고서를 저장한다.",
+   "task_category": "공통·범용",
+   "title": "내 컴퓨터 용량 지도 — 큰 폴더·파일을 용량순으로 보여 주는 Windows 앱",
+   "model_dependency": "없음(비LLM)",
+   "id": "ff7a5ec9939a0b6f"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/362",
+   "org_type": "공직 개인",
+   "org": "서울시교육청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "도서관",
+    "PWA",
+    "대민서비스"
+   ],
+   "date": "2026-08-06",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/h19h19/modos",
+   "summary": "교육청 공공도서관 이용자가 모바일 회원증 바코드, 대출 도서와 반납 임박 표시, 연장·예약 관리, 평생학습 신청 정보를 한 화면에서 보는 PWA다. 공식 사이트와 연동하며 관리자 콘솔을 두고 다른 도서관으로 넓힐 수 있게 설계했다.",
+   "task_category": "민원",
+   "title": "모도스 — 공공도서관 회원증·대출·예약을 한곳에서 보는 도서관 지갑 앱",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://modos.h19h19.com",
+   "id": "a81fc05dea17fdf7"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/218",
+   "org_type": "공직 개인",
+   "org": "과학기술정보통신부 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "발표자료",
+    "웹PPT",
+    "템플릿"
+   ],
+   "date": "2026-07-31",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/tyui22/gonggong-frame",
+   "summary": "공공기관 업무보고, 성과보고, 주민설명회 자료를 브라우저에서 편집하고 전체화면으로 발표하는 웹 슬라이드 제작기다. 공공기관 템플릿 5종과 등장 효과, 핵심 지표·막대 차트 요소를 갖췄고 인터넷 없이 열리는 단일 HTML 발표 파일로 내보낸다.",
+   "task_category": "문서·기안",
+   "title": "공공프레임 — 업무보고·주민설명회용 웹PPT를 브라우저에서 만들고 발표하는 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "829c7dcfc187f431"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/239",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "RAG",
+    "평가",
+    "벤치마크",
+    "환각"
+   ],
+   "date": "2026-08-01",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/gimhae-si/koground-bench",
+   "models_used": [
+    "KoGround 교사 186M",
+    "gemma-4 26B",
+    "mDeBERTa-v3-xnli"
+   ],
+   "summary": "행정문서·공공민원·행정법 개방데이터에서 유도한 평가셋 4종과 채점 하네스로, RAG 답변 문장이 검색 근거에 지지되는지 측정한다. 환각 누수와 과잉 기권을 지표로 삼아 소형 특화 판정 모델과 대형 생성형 모델을 비교한 리더보드와 환언 진단 트랙을 공개했다.",
+   "task_category": "공통·범용",
+   "title": "KoGround-Bench — 한국어 행정·법령 RAG 답변의 근거지지 여부를 재는 벤치마크",
+   "model_dependency": "모델 중립(BYO)",
+   "id": "111ad7ce7391f16f"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/92",
+   "org_type": "공직 개인",
+   "org": "전북특별자치도 군산시 실무자(개인 개발)",
+   "region": "전북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "민원안내",
+    "정적사이트",
+    "템플릿",
+    "KRDS"
+   ],
+   "date": "2026-07-24",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/anms0214/gov-guide-kit",
+   "summary": "공공기관이 복사해 쓰는 안내 사이트 템플릿으로, 기관명·색상·로고만 설정하면 KRDS 스타일 정적 사이트가 만들어진다. 로컬 GUI 편집기로 마크다운을 몰라도 페이지·캘린더·첨부를 작성하고, 저장하면 Vercel·GitHub Pages·GitLab Pages로 자동 배포된다. 군산시 예시 페이지가 공개돼 있다.",
+   "task_category": "민원",
+   "title": "gov-guide-kit — 기관 민원·사업 안내 사이트를 마크다운으로 만드는 템플릿",
+   "model_dependency": "미상",
+   "id": "c13bff940d97e416"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/183",
+   "org_type": "공직 개인",
+   "org": "광양시 실무자(개인 개발)",
+   "region": "전남",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "폐쇄망 가능",
+   "tags": [
+    "신규자교육",
+    "지식카드",
+    "행정망",
+    "재사용"
+   ],
+   "date": "2026-07-30",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/publicpeasant/hwaseong-kb",
+   "summary": "화성특례시 신규자 지식창고를 바탕으로 광양시 조례·조직·담당부서를 다시 대조하고 자체 신규직원 가이드북 내용을 더한 단일 파일 웹 안내서다. 답마다 법령·조례 근거와 소관부서, 신뢰 등급을 붙였고, 자치법규를 법제처 API로 대조하며 외부 통신을 걷어낸 행정망 배포본도 만든다.",
+   "task_category": "공통·범용",
+   "title": "광양시 신규자 지식창고 — 신규 공무원 실무 질문을 근거 등급 카드 226장으로 안내",
+   "model_dependency": "없음(비LLM)",
+   "id": "9e89a0b87fe9d326"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/64",
+   "org_type": "공직 개인",
+   "org": "서울특별시 중구청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "웹접근성",
+    "대체텍스트",
+    "비전모델",
+    "로컬AI"
+   ],
+   "date": "2026-07-16",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/dreamingw/make_alt_text",
+   "models_used": [
+    "qwen3-vl:4b-instruct",
+    "qwen3-vl:2b-instruct",
+    "OpenAI(사용자 지정 모델)"
+   ],
+   "summary": "이미지나 PDF 첫 쪽을 올리면 웹 접근성 지침을 반영한 프롬프트로 대체텍스트와 긴 설명 필요 여부를 만들어 준다. OpenAI API 또는 로컬 Ollama 비전 모델 중 골라 쓰며, 로컬 방식은 이미지를 외부로 보내지 않는다. 결과를 복사하거나 JSON으로 저장할 수 있다.",
+   "task_category": "문서·기안",
+   "title": "웹 대체텍스트 생성기 — 포스터·이미지의 시각장애인용 대체텍스트를 AI로 생성",
+   "model_dependency": "혼합",
+   "id": "c18c464e9b376733"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/67",
+   "org_type": "공직 개인",
+   "org": "부산광역시 동구 실무자(개인 개발)",
+   "region": "부산",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "전결규정",
+    "결재",
+    "LLM",
+    "BYOK"
+   ],
+   "date": "2026-07-20",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/hanjjaem/jeongyeol-finder",
+   "summary": "위임전결규정 169개 항목을 검색용 표 하나로 정규화하고, 업무명을 입력하면 전결권자와 원문 근거를 함께 보여 준다. 표로 풀리면 바로 답하고, 아니면 사용자 키로 LLM에 표 전체만 근거로 묻게 해 없는 답을 지어내지 않도록 했다. 금액·직급 분기는 화면에서 한 번 더 고르게 한다.",
+   "task_category": "문서·기안",
+   "title": "결재자를 단순하게 — 위임전결규정을 자연어로 검색해 전결권자를 알려주는 웹앱",
+   "model_dependency": "모델 중립(BYO)",
+   "id": "b69dead61fd9180b"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/54",
+   "org_type": "공직 개인",
+   "org": "서울특별시 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "업무추진비",
+    "대시보드",
+    "지도",
+    "공공데이터"
+   ],
+   "date": "2026-07-15",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/suyoung.kang/seoul-expense",
+   "summary": "서울 열린데이터광장의 본청 업무추진비 16만여 건을 수집·정제하고 VWORLD로 지오코딩해 장소별 지도와 연·월·부서별 대시보드로 보여 준다. 장소를 누르면 집계와 개별 내역이 나오고 연쇄 필터·요일×시간 히트맵을 제공하며, 공개본에는 익명 집계 데이터만 담는다.",
+   "task_category": "데이터·통계",
+   "title": "서울시 업무추진비 대시보드 — 공개 집행내역을 장소 중심 지도와 추이 차트로 시각화",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://seoul-expense.vercel.app/",
+   "id": "39ac71a1dcf8e096"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1060",
+   "org_type": "공직 개인",
+   "org": "한국인터넷진흥원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "업무비서",
+    "의미검색",
+    "RAG",
+    "PoC"
+   ],
+   "date": "2026-09-15",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/morning-coffee/kisa_workmate",
+   "models_used": [
+    "bge-m3"
+   ],
+   "summary": "네트워크 드라이브 파일과 사내 게시판 공지를 하나의 의미 색인으로 묶어, 담당 업무 대시보드와 메일 열람 시 관련 규정·교육자료 추천을 제공하려는 공모전용 PoC다. 규정·교육자료·공지 순 신뢰도 정렬과 기존 드라이브 권한 필터를 쓰며, 시연은 외부 API로 하고 내부망 온프레미스 LLM 전환을 예정한다.",
+   "task_category": "공통·범용",
+   "title": "KISA WorkMate — 메일·드라이브·게시판 자료를 미리 색인해 관련 자료를 먼저 제안하는 업무비서",
+   "model_dependency": "혼합",
+   "id": "3af1043f53674ded"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1081",
+   "org_type": "공직 개인",
+   "org": "한국인터넷진흥원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "상담지원",
+    "RAG",
+    "법령검색",
+    "로컬LLM"
+   ],
+   "date": "2026-09-16",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/118/118ai-agent",
+   "models_used": [
+    "gemma4:e2b",
+    "embeddinggemma-2:270m"
+   ],
+   "summary": "118 상담 매뉴얼과 관련 법령을 조문 단위로 정제·청킹해 BM25와 벡터 검색을 섞은 하이브리드 검색으로 근거를 찾고, 로컬 Ollama 모델로 인용이 달린 답을 만든다. 근거가 없으면 답하지 않고, 인용 검증과 단계별 평가 도구를 갖췄으며 클라우드 API는 쓰지 않는다.",
+   "task_category": "민원",
+   "title": "118 실시간 상담지원 에이전트 — 상담 매뉴얼·법령 RAG로 상담사에게 근거 답변 제시",
+   "model_dependency": "해외 오픈웨이트(로컬)",
+   "id": "bbd587b836d2a9db"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/91",
+   "org_type": "공직 개인",
+   "org": "사천소방서 실무자(개인 개발)",
+   "region": "경남",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "언론모니터링",
+    "소방",
+    "데스크톱위젯"
+   ],
+   "date": "2026-07-23",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/gusdn1129/4000firestation_press_monitor",
+   "summary": "경남소방본부와 관할 18개 소방서 관련 뉴스를 시간 범위별로 수집하고, 유사도 비교로 같은 보도자료 전재 기사를 묶어 바탕화면 위젯으로 띄운다. 미디어 대응과 위기 모니터링을 돕기 위한 도구로, 설치 파일과 빌드 스크립트를 함께 공개했다.",
+   "task_category": "기획·정책",
+   "title": "경남소방 언론보도 현황 위젯 — 관할 소방서 관련 보도를 실시간 모아 보여 주는 데스크톱 위젯",
+   "model_dependency": "없음(비LLM)",
+   "id": "76986f88dc800c06"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/3065",
+   "org_type": "공직 개인",
+   "org": "한국지능정보사회진흥원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "로컬 완결",
+   "tags": [
+    "회의준비",
+    "명패",
+    "단일HTML",
+    "오프라인"
+   ],
+   "date": "2026-11-11",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/jbkim/Nameplate-maker",
+   "summary": "회의계획서의 명단 표를 붙여넣으면 소속·직위·성명 열을 찾아 위쪽 면 반전, 글자 크기 자동 조정, 불참자 제외, 재단 표시까지 처리한 명패를 바로 인쇄한다. HTML 파일 하나로 동작하고 외부 통신을 막아 명단을 남기지 않는다.",
+   "task_category": "문서·기안",
+   "title": "명패 만들기 — 회의 참석자 명단 표를 붙여넣으면 접이식 탁상 명패를 A4로 출력",
+   "model_dependency": "없음(비LLM)",
+   "id": "76abae653732c91b"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1340",
+   "org_type": "공직 개인",
+   "org": "고용노동부 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "발표보조",
+    "데스크톱유틸",
+    "재사용"
+   ],
+   "date": "2026-10-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/barkle/moel-spotlight",
+   "summary": "마우스 위치 강조원, 클릭·휠 효과, 포인터 확대를 제공하는 윈도우 트레이 프로그램이다. 사용자용·개발자용 배포 묶음과 검증 보고서를 함께 제공하고, 다른 기관의 사용·공유를 허용한다. 기관 보안 검토는 별도로 관리한다고 밝혔다.",
+   "task_category": "공통·범용",
+   "title": "Spotlight — 화면 발표·교육용 마우스 강조와 포인터 확대 프로그램",
+   "model_dependency": "없음(비LLM)",
+   "id": "4d607461946e009f"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1245",
+   "org_type": "공직 개인",
+   "org": "전북특별자치도교육청 정책국 미래교육과 실무자(개인 개발)",
+   "region": "전북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "HWPX",
+    "문서변환",
+    "일괄처리"
+   ],
+   "date": "2026-10-02",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/couh83/hwp-openshift",
+   "summary": "지정 폴더 아래 모든 HWP 파일을 같은 폴더 구조로 HWPX로 바꾸는 윈도우 프로그램이다. 드래그 앤 드롭, 덮어쓰기·암호 문서 건너뛰기 선택, 진행 상태 색상 표시와 로그를 제공하며, 한글 자동화 보안 승인 창을 줄이는 모듈을 내장했다.",
+   "task_category": "문서·기안",
+   "title": "HWP OpenShift — 하위 폴더째 HWP 문서를 개방형 HWPX로 일괄 변환하는 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "300fea6312609008"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1205",
+   "org_type": "공직 개인",
+   "org": "국립축산과학원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "데이터라벨링",
+    "컴퓨터비전",
+    "연구지원",
+    "오프라인"
+   ],
+   "date": "2026-09-30",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/dh5210/AI_Ideathon",
+   "models_used": [
+    "SAM3"
+   ],
+   "summary": "찾을 객체 이름을 텍스트로 넣으면 SAM3 모델이 위치와 외곽선을 자동 탐지하고, 사람은 드래그로 고치기만 하면 JSON으로 저장된다. 가상환경을 함께 묶어 배치 파일 실행만으로 오프라인에서 쓰며, 돼지 사진 기준 장당 작업 시간이 크게 줄었다고 밝혔다.",
+   "task_category": "데이터·통계",
+   "title": "SAM3 라벨링 보조도구 — 단어만 입력하면 AI가 객체 영역을 먼저 잡는 이미지 라벨링 도구",
+   "model_dependency": "해외 오픈웨이트(로컬)",
+   "id": "baeb03f60b4a5ecd"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1189",
+   "org_type": "공직 개인",
+   "org": "서울특별시교육청 남부교육지원청 학교시설지원과 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "엑셀취합",
+    "여비정산",
+    "초과근무",
+    "교육행정"
+   ],
+   "date": "2026-09-29",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/hdg100/seomu",
+   "summary": "교육지원청에서 매달 반복되는 엑셀 작업을 설치 없는 HTML 도구 5종으로 처리한다. 학교 제출 엑셀을 양식 그대로 취합하고, 나이스 초과근무 목록으로 매식비 내역서와 미입력 시각을, 관내출장 여비 지급내역과 조달청 API 기반 공사대장을 만든다. 자료는 PC 밖으로 나가지 않는다.",
+   "task_category": "회계·정산",
+   "title": "교육지원청 서무·시설 업무 도구 5종 — 엑셀 취합·특근매식비·초과근무·여비·공사대장을 HTML 하나로",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://sen-tool.github.io/",
+   "id": "6993d53db0f0d767"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/363",
+   "org_type": "공직 개인",
+   "org": "서울시교육청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "전기요금",
+    "에너지관리",
+    "학교행정",
+    "문서초안"
+   ],
+   "date": "2026-08-06",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/h19h19/el-bill",
+   "summary": "학교 행정실 담당자가 12개월 한전 고지서 PDF·엑셀을 넣으면 요금제 후보를 비교해 변경·유지 결론과 연간 영향액을 보여 주고, 피크 위험도와 계절별 운영안, 변경계획서·공문·신청서 초안 묶음을 만든다. 브라우저 안에서만 처리하고 저장 자료는 24시간 뒤 지운다.",
+   "task_category": "시설·안전",
+   "title": "서울교육 전기요금 절감 진단 — 학교 고지서로 요금제 변경 효과와 피크관리 방안·제출 문서 초안 생성",
+   "model_dependency": "없음(비LLM)",
+   "id": "517db4ca05bdc08d"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/1098",
+   "org_type": "공직 개인",
+   "org": "경북도청 실무자(개인 개발)",
+   "region": "경북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "정보큐레이션",
+    "정책동향",
+    "자동수집"
+   ],
+   "date": "2026-09-16",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/ryukh16/ai-briefing",
+   "summary": "부처·공공기관·지자체의 AI 관련 뉴스, 언론보도, 사업 공고, 법령·제도, 정책 보고서를 유형·기관·언론사별로 걸러 보는 반응형 홈페이지 시안이다. 공식 API·RSS를 우선하는 수집기와 GitLab 예약 파이프라인으로 매일 수집·배포하도록 했으나, 실제 기관 연동과 AI 요약은 아직 남아 있다.",
+   "task_category": "기획·정책",
+   "title": "AI 브리핑 — 정부·공공기관의 AI 관련 소식·공고·법령을 매일 모아 보여 주는 큐레이션 사이트 시안",
+   "model_dependency": "없음(비LLM)",
+   "id": "68241e9ea4d5e9b2"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/976",
+   "org_type": "공직 개인",
+   "org": "공직 현장(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "출장정산",
+    "영수증",
+    "PDF",
+    "여비"
+   ],
+   "date": "2026-09-09",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/k8soon/trip-certificate",
+   "summary": "코레일과 고속버스 사이트에 연결해 영수증을 모으고, 날짜·구간별로 왕복 짝을 맞춘 뒤 사용자가 실제 출장일만 골라 제출용 PDF로 저장한다. 기차로 가고 버스로 온 출장도 한 묶음으로 처리하며, 실행환경을 포함한 윈도우 설치 파일로 배포한다. 기관 PC 사용 전 보안 승인을 권고한다.",
+   "task_category": "회계·정산",
+   "title": "월간 출장 정산 — 코레일·고속버스 영수증을 모아 출장별 왕복 증빙을 A4 한 장으로",
+   "model_dependency": "없음(비LLM)",
+   "id": "fbb017f2b6871278"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/992",
+   "org_type": "공직 개인",
+   "org": "한국방송통신전파진흥원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "tags": [
+    "기업평가",
+    "환각방지",
+    "공공데이터",
+    "LLM검증"
+   ],
+   "date": "2026-09-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/zephyr23/businessTrace",
+   "models_used": [
+    "Anthropic Claude(기본)",
+    "OpenAI(선택)"
+   ],
+   "summary": "뉴스와 공공데이터 9종(재무·휴폐업·조달·벤처·고용 등)을 모아 LLM으로 기업별 다차원 분석을 만들고, 출처 인용률·사실 부합·원문 실재 세 기준을 코드가 판정해 통과한 것만 검증으로 표시한다. ICT기금사업 우수기업 평가위원회에 대시보드·엑셀·월간 문서를 제공하는 관리자 도구다.",
+   "task_category": "기획·정책",
+   "title": "성과돋보기 — 뉴스·공공데이터를 AI로 분석하고 원문 대조로 검증해 우수기업 선정 근거를 만드는 도구",
+   "model_dependency": "해외 상용 API",
+   "id": "7485a9b273041331"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/990",
+   "org_type": "공직 개인",
+   "org": "한국방송통신전파진흥원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "AI 도구 설정",
+   "tags": [
+    "보고서작성",
+    "HWPX",
+    "LLM위키",
+    "망분리"
+   ],
+   "date": "2026-09-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/zephyr23/report-harness",
+   "summary": "조사 자료를 마크다운으로 모아 LLM 위키에 쌓고, 다음 보고서는 그 위키에서 출발해 분석·초안·HWPX 변환까지 잇는 작성 파이프라인이다. 변환 스크립트는 표준 라이브러리만 써서 웹앱 샌드박스에서도 돌고, 업무망 반입 반려 사례 같은 규칙을 쌓아 동료용 웹앱 스킬로 다시 배포한다.",
+   "task_category": "문서·기안",
+   "title": "report-harness — 망분리 환경에서 한 번 찾은 자료를 위키에 쌓아 HWPX 보고서까지 잇는 파이프라인",
+   "model_dependency": "해외 상용 API",
+   "id": "a841c91973cf5604"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/966",
+   "org_type": "공직 개인",
+   "org": "한국과학기술정보연구원 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "로컬 완결",
+   "tags": [
+    "계정관리",
+    "비밀번호",
+    "단일HTML"
+   ],
+   "date": "2026-09-08",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/naturaly/password-generator",
+   "summary": "길이와 대문자·숫자·특수문자 개수, 사용할 특수문자와 제외 문자를 지정해 비밀번호를 만드는 HTML 파일 하나짜리 도구다. 첫 글자를 영문으로 맞추고 문자를 고르게 섞으며, 처리는 브라우저 안에서만 해 사내 계정 발급·초기 비밀번호 배포에 맞췄다.",
+   "task_category": "공통·범용",
+   "title": "비밀번호 생성기 — 헷갈리는 문자를 빼고 구성을 지정해 초기 비밀번호를 만드는 단일 HTML 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "b1a8d53e071cc3f9"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/959",
+   "org_type": "공직 개인",
+   "org": "행정안전부 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "서버 구축",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "교육운영",
+    "과제제출",
+    "웹앱"
+   ],
+   "date": "2026-09-08",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/buddy/projects",
+   "summary": "교육 과정 운영자가 과제를 개설하고 교육생이 결과물을 올려 스스로 고치거나 지울 수 있게 한 회원제 사이트다. 우수작 상호 투표, 소통 게시판, 강의자료 배포, 제출·미제출 현황과 CSV 내려받기를 함께 제공한다. 서버는 Cloudflare Worker와 R2 저장소만 쓰고 별도 데이터베이스를 두지 않는다.",
+   "task_category": "공통·범용",
+   "title": "AI 리더스 아카데미 지원센터 — 교육과정 과제 제출·상호투표·강의자료 배포 웹사이트",
+   "model_dependency": "없음(비LLM)",
+   "id": "16b9f9a3745f632e"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/887",
+   "org_type": "공직 개인",
+   "org": "한국광해광업공단 실무자(개인 개발)",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "폐쇄망 가능",
+   "tags": [
+    "업무연속성",
+    "PC자동화",
+    "폐쇄망"
+   ],
+   "date": "2026-09-01",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/mkmoon/workonoff",
+   "summary": "퇴근 전에 열려 있던 한글·오피스·PDF 문서, 탐색기 폴더, 브라우저 탭 주소를 모아 세션으로 저장하고 다음 날 클릭 한 번으로 모두 다시 연다. 인터넷이 막힌 내부망을 전제로 무설치·무의존성 단일 실행파일로 만들었고 관리자 권한 없이 돈다.",
+   "task_category": "공통·범용",
+   "title": "WorkOnOFF — 전날 열어 둔 문서·폴더·업무 페이지를 다음 날 한 번에 다시 여는 PC 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "ff630c1c0693c3de"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/850",
+   "org_type": "공직 개인",
+   "org": "전남광주통합특별시 반도체산업지원실 실무자(개인 개발)",
+   "region": "광주",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "회의준비",
+    "문서자동화",
+    "폐쇄망"
+   ],
+   "date": "2026-08-30",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/kimosed/meeting-seat-layout-assistant",
+   "summary": "회의명·주재자 직위와 참석자 명단을 넣으면 ㅁ자형·타원형·원탁형 등 탁자 형태에 맞춰 좌석을 자동 배치하고, 수동 교환 뒤 PDF·PNG로 내보낸다. 행정자료 유출을 막으려 네트워크 기능 없이 로컬 PC에서만 동작하며 MIT 라이선스로 공개됐다.",
+   "task_category": "문서·기안",
+   "title": "회의 좌석배치 도우미 — 참석자 명단으로 회의 좌석배치도를 자동 작성하는 PC 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "7030c18f4b6618c9"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/829",
+   "org_type": "공직 개인",
+   "org": "서울시교육청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "교육",
+    "자세인식",
+    "PWA"
+   ],
+   "date": "2026-08-27",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/work-flow/net-study-time",
+   "models_used": [
+    "MediaPipe Pose"
+   ],
+   "summary": "스마트폰 카메라와 MediaPipe 자세 인식으로 졸음·딴짓·자리 이탈을 판정해 몰입한 시간만 순공부시간으로 누적한다. 교사가 학교를 만들고 초대코드를 주면 학생끼리 일간·주간·월간 랭킹을 보고, 영상은 브라우저 안에서만 분석해 서버로 보내지 않는다.",
+   "task_category": "공통·범용",
+   "title": "Net Study Time — 웹캠 자세 분석으로 학생 순공부시간을 재고 학교 랭킹을 매기는 웹앱",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://net-study-time.vercel.app",
+   "id": "33df99b1b763a0ca"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/827",
+   "org_type": "공직 개인",
+   "org": "서울시교육청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "문서파싱",
+    "자동게시",
+    "급식"
+   ],
+   "date": "2026-08-27",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/work-flow/yeonsuwon-menu",
+   "summary": "교육연수원 구내식당 식단을 날짜별로 보여 주는 정적 웹앱으로, 주간업무 PDF를 폴더에 저장하면 표를 파싱해 검증한 뒤 자동으로 다시 배포한다. 기간 표기·인원 합계 불일치 등 이상이 있으면 배포를 멈추고 문제 날짜를 알려 준다.",
+   "task_category": "시설·안전",
+   "title": "연수원 주간 식단 — 주간업무 PDF에서 구내식당 식단을 뽑아 자동 게시하는 웹앱",
+   "model_dependency": "없음(비LLM)",
+   "id": "7ffe9a5f2a25afda"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/773",
+   "org_type": "공직 개인",
+   "org": "전북특별자치도 군산시 실무자(개인 개발)",
+   "region": "전북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "로컬 완결",
+   "tags": [
+    "브라우저확장",
+    "가독성",
+    "행정시스템"
+   ],
+   "date": "2026-08-21",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/anms0214/insa-darkmode",
+   "summary": "원본 시스템을 건드리지 않고 브라우저 확장으로 인사랑과 e-호조 화면만 다크모드·확대 글꼴로 바꿔 장시간 사용 피로를 줄인다. 벤더 테마 CSS를 파싱해 다크 규칙을 자동 생성하고 명암비가 모자라면 글자색을 보정하며, 외부 통신 없이 설정 저장 권한 하나만 쓴다.",
+   "task_category": "인사·복무",
+   "title": "인사랑 다크모드 — 인사랑·e-호조 화면을 다크모드와 읽기 쉬운 글꼴로 바꾸는 크롬 확장",
+   "model_dependency": "없음(비LLM)",
+   "id": "57b8e6aa5697e881"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/761",
+   "org_type": "공직 개인",
+   "org": "경산시 디지털정책과 실무자(개인 개발)",
+   "region": "경북",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "PC정책배포",
+    "IE모드",
+    "전산운영"
+   ],
+   "date": "2026-08-21",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/puntion/ie-mode-policy",
+   "summary": "IE 모드 사이트 목록 XML을 고르면 Edge 정책 레지스트리 등록, 정책 템플릿 복사, 필요 시 Edge 종료까지 수행하는 설치용 실행파일을 만들어 준다. 사이트 목록 버전을 자동 추출해 표시하고, 기관 패치 시스템으로 업무 PC에 일괄 배포하는 용도다.",
+   "task_category": "공통·범용",
+   "title": "IEModePolicy 배포 파일 생성기 — Edge IE 모드 사이트 목록 정책을 배포 EXE로 묶는 도구",
+   "model_dependency": "없음(비LLM)",
+   "id": "5f91dbabd926e54f"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/442",
+   "org_type": "공직 개인",
+   "org": "서울행당초 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "교육운영",
+    "해커톤",
+    "실시간협업"
+   ],
+   "date": "2026-08-10",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/combi456/seongjang",
+   "summary": "주최자가 슬라이드와 단계별 타이머를 실시간으로 조정하고, 참여자는 닉네임과 개인 입장코드로 들어와 단계별 답변과 최종 작품을 제출한다. 반응·채팅 집계, 작품 전시, 수합 대시보드와 JSON·CSV·Markdown 내보내기를 한 흐름으로 제공하며 Firebase로 운영된다.",
+   "task_category": "공통·범용",
+   "title": "VibeCoding Hackathon — 해커톤 진행·참여자 답변 수합·작품 전시를 잇는 웹앱",
+   "model_dependency": "없음(비LLM)",
+   "case_url": "https://vibecoding-a3ada.web.app",
+   "id": "0893eb7291bd81a4"
+  },
+  {
+   "case_class": "개인 개발",
+   "axstore_url": "https://axstore.aigov.go.kr/#/app/364",
+   "org_type": "공직 개인",
+   "org": "서울시교육청 실무자(개인 개발)",
+   "region": "서울",
+   "collected_at": "2026-12-25",
+   "runtime_env": "설치 필요",
+   "network_req": "인터넷 필수",
+   "tags": [
+    "급식",
+    "식습관",
+    "공공데이터"
+   ],
+   "date": "2026-08-06",
+   "source": "axstore",
+   "link": "https://gitlab.aigov.go.kr/h19h19/naymnaym",
+   "summary": "NEIS 급식 정보를 불러와 오늘·주간 식단과 영양·알레르기 정보를 보여 주고, 아이가 먹은 정도와 한 입 도전을 기록하면 캐릭터가 성장한다. 부모 모드는 초대코드로 자녀를 연결해 공유를 허락한 기록만 받아 보며, 회원가입·광고 없이 기기 안 저장을 기본으로 한다.",
+   "task_category": "데이터·통계",
+   "title": "냠냠레벨업 — 학교 급식 데이터로 아이의 편식 개선을 돕는 iPhone 앱",
+   "model_dependency": "없음(비LLM)",
+   "id": "202082ce22a9b3b0"
   }
  ]
 }

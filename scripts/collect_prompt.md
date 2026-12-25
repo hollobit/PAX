@@ -177,6 +177,12 @@ PYTHONPATH=scripts python3 -m pax.run post-collect   # 순서만 보려면 --dry
   포함 기준(§4)에 미달하는 저장소(실체 없는 테스트·포크 등)만 제외 사유와 함께 log에 기록한다.
   API가 JSON 대신 HTML(공공 GitLab 점검 안내)을 돌려주면 점검 기간이다(2026-11-12 시작, 재개 미정) — 조사를 건너뛰고
   log에 "깃랩 점검 중"만 적는다. 이때 헬스 점검의 깃랩 링크는 점검 페이지가 200이라 link_ok가 참으로 남고, 스타·유지보수는 이전 값이 유지된다.
+- **AX혁신 스토어 미등재 조사**(사용자 지시 2026-12-25 — 깃랩 API 점검 중에도 된다): 스토어(axstore.aigov.go.kr)는 공공 깃랩
+  저장소를 기관별로 소개하는 목록이다. `python3 scripts/sync_axstore.py --candidates data/private/axstore/candidates.json`으로
+  PAX에 없는 앱을 뽑고, 그중 **스타 1개 이상·README 500자 이상**만 README를 읽어(스토어 `/api/projects/<id>/readme`) 선별 등재한다.
+  등재 형식은 `source: "axstore"`, `link`=깃랩 주소, `axstore_url`=스토어 앱 페이지(출처 배지가 이 값으로 붙는다), 평가 항목·썸네일·changelog 포함.
+  교육·실습 과제 사본, 빈 템플릿, 같은 내용 사본은 제외하고 사유를 log에 남긴다. 판정 기준은 `data/private/axstore/BRIEF.md`.
+  (매 회차 `pax.run post-collect`의 `axstore` 단계가 기존 사례에 스토어 출처 주소를 붙이고 관측소 현황을 갱신한다 — 등재는 하지 않는다.)
 
 ## 6. 커밋·푸시
 ```bash

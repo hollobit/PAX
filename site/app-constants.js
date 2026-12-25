@@ -4,7 +4,23 @@ import { ORG_TYPES as VOCAB_ORG_TYPES, TASK_CATEGORIES } from './pax-vocab.js?v=
 
 // 분류 어휘의 정본은 pax-vocab.js(→ scripts/pax/schema.py) — 여기서는 '전체' 선택지만 덧붙인다
 export const ORG_TYPES = ['전체', ...VOCAB_ORG_TYPES];
-export const SOURCES = ['전체', 'Threads', '오픈채팅'];
+// 'AX혁신 스토어'는 수집 채널이 아니라 출처 표시(axstore_url)로 거른다 — 오픈채팅·Threads로 들어온
+// 사례라도 스토어에 같은 저장소가 소개돼 있으면 함께 잡힌다.
+export const SOURCES = ['전체', 'Threads', '오픈채팅', 'AX혁신 스토어'];
+
+const SOURCE_LABELS = { threads: 'Threads', kakao: '오픈채팅', axstore: 'AX혁신 스토어' };
+
+/** 사례의 수집 채널 이름(카드·표·내보내기 공통). */
+export function sourceLabel(c) {
+  return SOURCE_LABELS[c.source] || '오픈채팅';
+}
+
+/** 필터 선택지와 사례가 맞는지 — 'AX혁신 스토어'는 스토어 소개 여부로 본다. */
+export function matchesSource(c, choice) {
+  if (choice === '전체') return true;
+  if (choice === 'AX혁신 스토어') return Boolean(c.axstore_url) || c.source === 'axstore';
+  return sourceLabel(c) === choice;
+}
 
 export const ORG_TYPE_BADGE_CLASS = {
   중앙행정기관: 'badge--org-type-중앙',

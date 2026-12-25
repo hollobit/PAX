@@ -95,3 +95,9 @@ def test_failure_leaves_marker_and_success_clears_it(tmp_path):
 
     assert r.post_collect(root=tmp_path, runner=lambda cmd, **kw: Done(0), start="index") == 0
     assert not marker.exists()
+
+
+def test_axstore_sync_before_publish():
+    """스토어 출처(axstore_url)는 원장을 고치므로 사이트 사본을 만드는 publish보다 먼저 돈다."""
+    names = _names(POST_COLLECT)
+    assert names.index("ledger") < names.index("axstore") < names.index("publish")

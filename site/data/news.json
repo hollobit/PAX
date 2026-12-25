@@ -1,12 +1,90 @@
 {
- "updated_at": "2026-12-24T22:34:11Z",
- "count": 2031,
+ "updated_at": "2026-12-25T03:45:11Z",
+ "count": 2050,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/amp/view/AKR20261224068300061",
+   "title": "경기광주시, AI비서 전화 민원 제한…응대 기준 마련",
+   "outlet": "연합뉴스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.shanghai.gov.cn/nw31406/20261224/8832c4fe639e49fe8e7f8674cb0020c4.html",
+   "title": "政府采购监管智能体入选市“一网通办”建设运营 服务体验暨政务智能工作案例",
+   "outlet": "shanghai.gov.cn",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.moneycontrol.com/news/business/information-technology/meity-draft-rejects-blanket-ai-regulation-prioritises-innovation-with-safeguards-14111117.html",
+   "title": "MeitY draft rejects blanket AI regulation, prioritises innovation with safeguards- Moneycontrol.com",
+   "outlet": "Moneycontrol",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mk.co.kr/en/society/12242292",
+   "title": "Daegu TP Uses Public Agency Moves to Build One-Team Daegu, Boost Future Industry Competitiveness - MK",
+   "outlet": "매일경제",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121804",
+   "title": "フィジカルAI実証事業 ドローン警備実証開始|12月|都庁総合ホームページ",
+   "outlet": "都庁総合",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325526",
    "title": "충남 자치경찰위, AI·행정실무 맞춤형 교육 3528명 이수",
    "outlet": "jeonmae.co.kr",
    "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.jachinews.kr/news/articleView.html?idxno=459",
+   "title": "공공 AI 서비스 1,118건, 권리·정책 영향 표시는 0건",
+   "outlet": "지방자치혁신뉴스",
+   "published": "2026-12-24",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-25",
@@ -55,6 +133,32 @@
    ]
   },
   {
+   "url": "https://www.etnews.com/20261224000185",
+   "title": "서울시, 청년 AI 성장권 일정 2주 앞당긴다…1월 4일부터 모든 청년 신청 가능",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261223000447",
+   "title": "씨에스리, 공공AX 프로젝트 우수사례 선정…조세불복 AI 서비스 성과 입증",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725297",
    "title": "오픈AI, 인텔 맥과 결별…챗GPT·코덱스 지원 종료",
    "outlet": "디지털투데이 (DigitalToday)",
@@ -68,9 +172,48 @@
    ]
   },
   {
+   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019783",
+   "title": "심평원, AX혁신본부 신설·약제관리실 기능 분화...심사·급여 혁신",
+   "outlet": "의학신문",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.bloter.net/news/articleView.html?idxno=682425",
    "title": "데이터라이즈, 챗GPT·클로드서 자사몰 데이터 분석하는 'MCP' 출시",
    "outlet": "블로터",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.atnnews.co.kr/news/articleView.html?idxno=112525",
+   "title": "청양군, AI 전화민원 대응 기준 마련",
+   "outlet": "에이티엔뉴스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218834",
+   "title": "“공공데이터, 이제 AI 에이전트 위한 개방체계로 전환돼야\"…NIA, 내년 1분기 가이드라인 개정안 발표",
+   "outlet": "AI타임스",
    "published": "2026-12-24",
    "kind": "기사",
    "shares": 1,
@@ -120,10 +263,114 @@
    ]
   },
   {
+   "url": "https://onthewire.ai/article/can-civil-servants-use-ai-agents-none-of-the-14-uk-departments-that-had-answered",
+   "title": "Can civil servants use AI agents? None of the 14 UK departments that had answered an MP by 23 December says no, and seven gave near-identical replies",
+   "outlet": "On The Wire",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://news.hada.io/topic?id=39545",
    "title": "SIHo-K200 - 알리에서 9만 원에 파는 AI 가속기로 CPU 모델 연산 없이 27B",
    "outlet": "GeekNews",
    "published": "2026-12-23",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/mnews/article/031/0001086963?sid=001",
+   "title": "AI 비서가 건 민원전화, 직접 걸어달라 안내 후 종료… 경주시, 전 부서 응대 기준 시행",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://files.newsis.com/view/NISX20261224_0003923139",
+   "title": "동작구, 공무원 AI 활용 '10대 수칙' 마련…원칙·금지 규정",
+   "outlet": "뉴시스",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://english.kyodonews.net/articles/-/95524",
+   "title": "Japan targets 160 trillion yen in public-private investment over 5 years",
+   "outlet": "Japan Wire by Kyodo News",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://dailykiran.com/maharashtra-to-launch-online-government-services-by-january-26-says-chief-minister-fadnavis",
+   "title": "Maharashtra to Launch Online Government Services by January 26, Says Chief Minister Fadnavis",
+   "outlet": "Daily Kiran",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439036",
+   "title": "상주시 이수현 주무관, 공공AX 언컨퍼런스 '최우수상'",
+   "outlet": "데일리한국",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-25",
+   "title": "회의에서 약속한 일까지 미리 준비하는 OpenAI 닷츠",
+   "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-25",
+   "last_shared": "2026-12-25",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://app.inews24.com/v/9991704",
+   "title": "청주시, AI 행정혁신 강화…시민 체감 서비스 확대",
+   "outlet": "아이뉴스24",
+   "published": "2026-12-24",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-25",

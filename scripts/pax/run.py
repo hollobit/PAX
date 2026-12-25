@@ -36,6 +36,8 @@ class Step:
 POST_COLLECT: tuple[Step, ...] = (
     Step("ledger", ("pax.ledger", "--stage", "inputs"),
          "원장 교차 점검(사례·평가 추가분·MCP) — 깨졌거나 추가분을 잊었으면 여기서 멈춘다"),
+    Step("axstore", ("scripts/sync_axstore.py",),
+         "AX혁신 스토어 목록 대조 → 사례 axstore_url(출처)·관측소 현황(조회 실패 시 최근 스냅숏)"),
     Step("licenses", ("scripts/tag_licenses.py",), "새 저장소 라이선스 태깅(기존은 건너뜀)"),
     Step("eval_data", ("scripts/build_eval_data.py", EVAL_XLSX), "평가 원본 + 추가분 → evaluations.json"),
     Step("eval_check", ("pax.ledger",), "빌드된 평가에 모든 사례가 들어갔는지 — 공개 전에 멈춘다"),

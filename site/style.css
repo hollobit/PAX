@@ -3690,3 +3690,38 @@ a.dash-tile:hover, a.dash-tile:focus-visible {
   .neon-title .neon-char { animation: none !important; transition: none; opacity: 1 !important; }
 }
 
+
+/* ---- AX혁신 스토어 출처 배지 (sync_axstore.py → axstore_url) ----------- */
+.case-card__store-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.12rem 0.5rem;
+  border: 1px solid rgba(49, 87, 213, 0.35);
+  border-radius: 999px;
+  background: rgba(49, 87, 213, 0.08);
+  color: #2747b8;
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.case-card__store-badge:hover { background: rgba(49, 87, 213, 0.16); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .case-card__store-badge {
+    color: #a9bbff; background: rgba(120, 146, 255, 0.14); border-color: rgba(169, 187, 255, 0.35);
+  }
+}
+:root[data-theme="dark"] .case-card__store-badge {
+  color: #a9bbff; background: rgba(120, 146, 255, 0.14); border-color: rgba(169, 187, 255, 0.35);
+}
+
+/* ---- 관측소 · AX혁신 스토어 겹침 막대 (observatory-axstore.js) -------------- */
+.axstore-overlap { display: flex; align-items: center; gap: 0.6rem; min-width: 12rem; }
+.axstore-overlap__track { flex: 1; height: 0.5rem; border-radius: 999px; background: var(--bg-inset); overflow: hidden; }
+.axstore-overlap__fill { display: block; height: 100%; background: var(--accent-2); border-radius: 999px; }
+.axstore-overlap__val { font-size: 0.8rem; color: var(--ink-soft); white-space: nowrap; }
+#axstore .table-wrap + .table-wrap { margin-top: 1rem; }
+.obs-source { font-size: 0.8rem; color: var(--ink-faint); }
+.case-card__footer { flex-wrap: wrap; }
+.case-card__sources { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.35rem 0.5rem; margin-left: auto; }
+.case-card__source-link { white-space: nowrap; }

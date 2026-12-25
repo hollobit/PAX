@@ -1,0 +1,167 @@
+{
+ "source": {
+  "name": "AX혁신 스토어",
+  "url": "https://axstore.aigov.go.kr/",
+  "api": "https://axstore.aigov.go.kr/api/projects",
+  "store_synced_at": "2026-12-24T10:25:57.342Z",
+  "snapshot": "projects-2026-12-25.json",
+  "note": "스토어 공개 조회 API 기준. 기관명은 스토어 등록 정보에서 기관 부분만 표시."
+ },
+ "repo_counts": {
+  "public": 836,
+  "internal": 167,
+  "private": 1549,
+  "total": 2552
+ },
+ "listed": 839,
+ "in_pax": 374,
+ "not_in_pax": 465,
+ "pax_with_axstore": 371,
+ "pax_from_axstore": 82,
+ "fields": [
+  {
+   "field": "공공행정",
+   "listed": 543,
+   "in_pax": 180
+  },
+  {
+   "field": "문서·업무자동화",
+   "listed": 129,
+   "in_pax": 90
+  },
+  {
+   "field": "재난안전",
+   "listed": 37,
+   "in_pax": 21
+  },
+  {
+   "field": "도시·시설",
+   "listed": 27,
+   "in_pax": 18
+  },
+  {
+   "field": "교육",
+   "listed": 27,
+   "in_pax": 19
+  },
+  {
+   "field": "복지",
+   "listed": 23,
+   "in_pax": 9
+  },
+  {
+   "field": "민원",
+   "listed": 19,
+   "in_pax": 14
+  },
+  {
+   "field": "재정·감사",
+   "listed": 16,
+   "in_pax": 10
+  },
+  {
+   "field": "개인정보·보안",
+   "listed": 15,
+   "in_pax": 12
+  },
+  {
+   "field": "데이터",
+   "listed": 1,
+   "in_pax": 0
+  },
+  {
+   "field": "업무자동화",
+   "listed": 1,
+   "in_pax": 0
+  },
+  {
+   "field": "AI",
+   "listed": 1,
+   "in_pax": 1
+  }
+ ],
+ "orgs": [
+  {
+   "org": "국립농업과학원",
+   "listed": 99,
+   "in_pax": 5
+  },
+  {
+   "org": "충청남도",
+   "listed": 39,
+   "in_pax": 2
+  },
+  {
+   "org": "과학기술정보통신부",
+   "listed": 27,
+   "in_pax": 14
+  },
+  {
+   "org": "행정안전부",
+   "listed": 23,
+   "in_pax": 12
+  },
+  {
+   "org": "서울시교육청",
+   "listed": 18,
+   "in_pax": 14
+  },
+  {
+   "org": "광양시",
+   "listed": 15,
+   "in_pax": 11
+  },
+  {
+   "org": "산림청",
+   "listed": 12,
+   "in_pax": 1
+  },
+  {
+   "org": "병무청",
+   "listed": 11,
+   "in_pax": 9
+  },
+  {
+   "org": "서울특별시 광진구",
+   "listed": 11,
+   "in_pax": 11
+  },
+  {
+   "org": "한국사회보장정보원",
+   "listed": 10,
+   "in_pax": 5
+  },
+  {
+   "org": "통일부",
+   "listed": 10,
+   "in_pax": 9
+  },
+  {
+   "org": "서울시교육청 대청중학교",
+   "listed": 10,
+   "in_pax": 10
+  },
+  {
+   "org": "조달청",
+   "listed": 9,
+   "in_pax": 4
+  },
+  {
+   "org": "안전관리자",
+   "listed": 9,
+   "in_pax": 8
+  },
+  {
+   "org": "한국학중앙연구원",
+   "listed": 9,
+   "in_pax": 9
+  }
+ ],
+ "status": {
+  "탐색중": 650,
+  "인기": 182,
+  "AI추천": 40,
+  "검토중": 3,
+  "눈에띔": 3
+ }
+}

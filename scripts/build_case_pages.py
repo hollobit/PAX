@@ -225,11 +225,15 @@ def main():
         if target:
             links.append(f'<a href="{esc(target)}" target="_blank" rel="noopener">사례 대상 바로가기</a>')
         if safe_href(c.get("link")):
-            label = "원문 게시물" if "threads.com" in c["link"] else "공유 링크"
+            label = ("원문 게시물" if "threads.com" in c["link"]
+                     else "소개 저장소" if c.get("source") == "axstore" else "공유 링크")
             links.append(f'<a href="{esc(c["link"])}" target="_blank" rel="noopener">{label}</a>')
         if safe_href(c.get("mirror_url")):
             mlabel = "공공 깃랩 미러" if "gitlab.aigov" in c["mirror_url"] else "미러 저장소"
             links.append(f'<a href="{esc(c["mirror_url"])}" target="_blank" rel="noopener">{mlabel}</a>')
+        if safe_href(c.get("axstore_url")):
+            links.append(f'<a href="{esc(c["axstore_url"])}" target="_blank" rel="noopener">'
+                         'AX혁신 스토어 소개 페이지</a>')
         og_image, thumb = thumb_parts(c, target, esc(c["title"]))
         links.append(f'<a href="../?case={esc(c["id"])}">아카이브에서 보기</a>')
         review = mcp_reviews.get(c["id"])

@@ -59,6 +59,9 @@ PAX = Threads `공공AX` 태그 + 카카오톡 오픈채팅 "공공AX 네트워�
 기념일 배경(크리스마스 눈 풍경 등)은 `site/season.js`의 `SEASONS` 날짜표와 `site/style.css` "기념일 배경" 구역에서 고친다 — 배경만 바꾸고 본문은 건드리지 않는다(사례 상세 페이지·3D PAX 포함). 미리보기 `?season=이름`, 끄기 `?season=none`.
 화면 모드(자동·밝게·어둡게)는 `site/theme.js`가 머리글 오른쪽 위 버튼으로 고르게 하고 `<html data-theme>`로 건다 — 다크 색을 새로 넣을 때는 `@media (prefers-color-scheme: dark)`만 쓰지 말고 `:root[data-theme="dark"]` 짝도 함께 둔다(시스템 설정과 사이트 선택 둘 다 따르도록).
 원장 교차 점검: `PYTHONPATH=scripts python3 -m pax.ledger`.
+AX혁신 스토어 출처: `scripts/sync_axstore.py`(후처리 `axstore` 단계)가 스토어 공개 목록을 받아 같은 저장소 사례에 `axstore_url`을 붙이고
+`site/data/axstore.json`(관측소 "AX혁신 스토어와 PAX")을 쓴다 — 카드 배지·목록 출처 필터('AX혁신 스토어')가 이 값을 쓴다. 스토어 `namespace`에는 실명이 있어
+공개 산출물에는 기관 부분만 쓴다. 스토어에서 선별 등재한 사례는 `source: "axstore"`(절차는 `collect_prompt.md` 주간 점검).
 디자인 패턴 자료(PAX-DP 사례별 태깅·카탈로그) 갱신: `PYTHONPATH=scripts python3 scripts/sync_patterns.py --src <원본 작업 저장소>` → `data/patterns/` — 책이 개정될 때만 손으로 돌리고, 상세 페이지는 다음 후처리에서 반영된다. 카카오 워치독 등록(새 기기): `bash scripts/launchd/install_watchdog.sh`.
 오픈톡 현황 알림: `bash scripts/kakao_digest.sh` — 전날까지의 현황(사례·챔피언·가입자·동영상·뉴스)과 전날 변경 기록을
 "공공AX 네트워크" 방에 하루 한 번 보낸다(세션 크론 06:00, 사용자 지시 2026-10-21). 본문은 `scripts/kakao_digest.py`,
