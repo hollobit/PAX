@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T06:34:56Z",
- "count": 2086,
+ "updated_at": "2026-12-26T14:34:12Z",
+ "count": 2087,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261225038052002",
@@ -176,6 +176,19 @@
    "title": "LH “임대주택 유지보수 신청 AI로 간단히”",
    "outlet": "aptn.co.kr",
    "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+   "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
+   "outlet": "AI타임스",
+   "published": "2026-12-26",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-26",
