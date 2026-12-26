@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-25T14:34:14Z",
- "count": 212,
+ "updated_at": "2026-12-26T06:34:50Z",
+ "count": 213,
  "videos": [
+  {
+   "id": "hadwzl5yyts",
+   "title": "챗GPT가 찾아 준 법이 세상에 없었다: 단편 애니 「근데, 누가 쓸까?」",
+   "channel": "딴짓하는 류주임",
+   "url": "https://www.youtube.com/watch?v=hadwzl5yyts",
+   "thumb": "https://i.ytimg.com/vi/hadwzl5yyts/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "aoahIYG-oN0",
    "title": "코딩을 모르던 구청 공무원이 만든 오픈소스, 100만 다운로드를 넘기다 | AutoRAG Agent Open-source Conference 2026 | 류승인 발표📁",

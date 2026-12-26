@@ -21334,5 +21334,33 @@
   "confidence": "낮음",
   "rationale": "공개된 상황판은 여러 공공데이터를 모아 계산으로 눈에 띄는 지표를 고르는 도구라 AI-Ready로 본다. 바탕이 된 연구자용 MCP 서버는 공개되지 않아 확인하지 못했다. 비공식 시제품으로 밝혀 두었고 자료별 이용조건을 정리한 점이 눈에 띈다.",
   "service_url": "https://today-culture-data.web.app/"
+ },
+ {
+  "ax_prev": "AI-Enabled",
+  "ax": "AI-Enabled",
+  "s": "S2",
+  "s_name": "Tool bundle",
+  "c": "C1",
+  "c_name": "결과 제공",
+  "m": "해당 없음",
+  "m_name": "비-MCP 사례",
+  "native_scope": "해당 없음",
+  "mcp_role": "Unknown/None",
+  "gate": "상위 관문 미충족/해당 없음",
+  "post_url": "",
+  "risk": "R1 낮음",
+  "human": "검토 후 사용(시각 검수 결과 확인)",
+  "feedback": "미확인",
+  "resilience": "미확인(공개 당일, 오프라인 렌더 지원)",
+  "status": "Published tool",
+  "scope": "External",
+  "no": 835,
+  "id": "7bfddff09ddad51b",
+  "org": "솔로잉랩스(민간 오픈소스)",
+  "title": "hwpx-agent-toolkit — 한컴오피스 없이 AI 에이전트가 HWPX 보고서를 만들고 HWP 양식을 채운 뒤 표 넘침까지 검수하는 오픈소스",
+  "evidence": "E1 코드·도구 확인",
+  "confidence": "중간",
+  "rationale": "AI 에이전트가 쓰도록 스킬 문서와 결정적 빌더·검수 도구를 묶은 저장소라 AI-Enabled로 본다. 공공 보고서 서식 프리셋을 기본으로 두어 공공 문서 업무에 바로 닿는다. 공개 당일이라 실사용·기관 도입은 확인되지 않았다.",
+  "service_url": ""
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T15:34:23+09:00",
+ "updated_at": "2026-12-26T15:33:49+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -23645,6 +23645,33 @@
    "collected_at": "2026-12-25",
    "title": "문화체육관광 연구자를 위한 데이터 — 통계·예산·법안·회의록을 한곳에 모은 연구자용 MCP 기반 상황판",
    "id": "3a7dd12b52a88b49"
+  },
+  {
+   "date": "2026-12-26",
+   "tags": [
+    "HWP",
+    "HWPX",
+    "AI 에이전트",
+    "에이전트 스킬",
+    "문서 자동화",
+    "오픈소스"
+   ],
+   "network_req": "폐쇄망 가능",
+   "summary": "맥·리눅스·도커에서 AI 코딩 에이전트가 마크다운을 공공기관 보고서 서식의 HWPX로 만들고, 기존 HWP 양식은 구조를 유지한 채 칸을 채우도록 한 MIT 오픈소스 도구 모음이다. 오프라인 렌더러로 쪽마다 그림을 만들어 셀 잘림·표 겹침·A4 넘침을 자동 검사하며, 보고서 작성과 양식 기입용 에이전트 스킬 문서를 함께 담았다.",
+   "case_class": "참고",
+   "model_dependency": "모델 중립(BYO)",
+   "source": "kakao",
+   "link": "https://github.com/soloinglabs/hwpx-agent-toolkit",
+   "org_type": "민간(참고)",
+   "task_category": "문서·기안",
+   "collected_at": "2026-12-26",
+   "runtime_env": "설치 필요",
+   "title": "hwpx-agent-toolkit — 한컴오피스 없이 AI 에이전트가 HWPX 보고서를 만들고 HWP 양식을 채운 뒤 표 넘침까지 검수하는 오픈소스",
+   "org": "솔로잉랩스(민간 오픈소스)",
+   "id": "7bfddff09ddad51b",
+   "license": "MIT",
+   "license_source": "github",
+   "license_checked": "2026-12-26"
   }
  ]
 }

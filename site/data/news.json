@@ -1,12 +1,64 @@
 {
- "updated_at": "2026-12-25T22:33:59Z",
- "count": 2064,
+ "updated_at": "2026-12-26T06:34:56Z",
+ "count": 2086,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261225038052002",
+   "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+   "outlet": "연합뉴스",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261225036800001",
+   "title": "李대통령 \"잘 키우면 열 끌로드 안부럽다\"…'모두의AI' 독려",
+   "outlet": "연합뉴스",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261223084500009",
    "title": "[사이테크+] \"AI가 만들어낸 가짜 논문, 진짜 과학 논문에 다수 인용돼\"",
    "outlet": "연합뉴스",
    "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.segye.com:443/newsView/20261224515898",
+   "title": "[청와대 24시] 李 “靑 참모진들, 업무에 AI 활용해야”…맞춤형 교육·테스트 나선다",
+   "outlet": "세계일보",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.joongang.co.kr/article/25490766",
+   "title": "[단독] AI비서, 나 대신 예약·쇼핑…개인정보 동의 절차 간소화된다",
+   "outlet": "중앙일보",
+   "published": "2026-12-25",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-26",
@@ -42,6 +94,19 @@
    ]
   },
   {
+   "url": "https://www.hsj.co.kr/news/articleView.html?idxno=58561",
+   "title": "화성특례시, 직원이 AI로 직접 업무 혁신...  ‘우리부서 업무혁신 프로젝트 공모전’ 성료",
+   "outlet": "화성저널",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.hani.co.kr/arti/economy/it/1293700.html",
    "title": "오픈AI 에이전트 ‘가상 결혼식’, 우연 아니었다…다른 연구 40%서도 ‘딴짓’",
    "outlet": "한겨레",
@@ -55,10 +120,62 @@
    ]
   },
   {
+   "url": "https://www.etnews.com/20261225000143",
+   "title": "휴가 없는 AI 해커에…호주, 연말연시 정부 온라인서비스 중단",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.etnews.com/20261225000023",
    "title": "오픈AI, 첫 AI 기기 출시 채비…서울서도 마케팅 인력 채용",
    "outlet": "미래를 보는 창 - 전자신문",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442",
+   "title": "ガバメントAI 源内におけるAIエージェント等の利用状況を公表します｜",
+   "outlet": "デジタル庁",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b",
+   "title": "第7回先進的AI利活用アドバイザリーボード｜",
+   "outlet": "デジタル庁",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aptn.co.kr/news/articleView.html?idxno=113600",
+   "title": "LH “임대주택 유지보수 신청 AI로 간단히”",
+   "outlet": "aptn.co.kr",
+   "published": "2026-12-25",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-26",
@@ -107,10 +224,127 @@
    ]
   },
   {
+   "url": "https://view.asiae.co.kr/article/2026122518385598025",
+   "title": "고양시, AI가 교통신호 알아서 바꾼다…주엽로 일대 7곳 시범 적용",
+   "outlet": "아시아경제",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://nwww.newsis.com/view/NISX20261225_0003923980",
+   "title": "포항시, 경북 AX 성과공유회…우수 AI 솔루션 사례 확산",
+   "outlet": "뉴시스",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://note.com/mocchan/n/nc76a5ffcca86?hl=ko&hl=ko-KR",
+   "title": "MOA Interfaces MOA AI 패치 최신 정보 요약: 귀 뒤에 붙이는 음성 입력 장치의 가격과 출하 시기｜ガジェット沼｜デスクすっきり環境",
+   "outlet": "note（ノート）",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.tf.co.kr/read/life/2405581.htm",
+   "title": "'풍덩' 소리에 구명튜브 싣고 드론 출동…5분 만에 구조 완료 - 사회 | 기사",
+   "outlet": "더팩트",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127137",
+   "title": "농어촌공사, 2027년 인공지능 전환 ‘체감 성과’ 창출 집중",
+   "outlet": "불교방송",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://innovateindia.mygov.in/ai-consultation",
+   "title": "Consultation Paper on AI",
+   "outlet": "innovateindia.mygov.in",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://indianexpress.com/article/business/budget/government-seeks-views-on-mandatory-access-to-cyber-capable-ai-models-safeguards-for-encryption-11020254",
+   "title": "Government seeks views on mandatory access to cyber-capable AI models, safeguards for encryption",
+   "outlet": "The Indian Express",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://ceoeconomy.com/kr/article/g2b-2026-12-25",
+   "title": "[공공 AX 사업] 12월 25일 공공 AI·디지털 사업 공고 37건… 최대 '부산대학교 AI 허브 센터(AIHC) 구축 사업' 119억4,564만원",
+   "outlet": "CEO경제신문",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://biz.heraldcorp.com/article/10980240",
    "title": "강원, 공무원시험 대책 수립 한달만에 AI 탐지기 시범 도입 완료",
    "outlet": "헤럴드경제",
    "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-26",
+   "title": "애플, 맥북에서 사진 한 장을 3초 만에 입체 모형으로",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-26",
@@ -163,6 +397,58 @@
    "title": "[에이전트코리아·공공AX 네트워크] 문명부터 수영까지 성탄절에 AI로 게임을 만든 두 방",
    "outlet": "akwiki.agentofu.com",
    "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://aisourcenow.com/feed/en/s/20261225-jp-gov-genai-systems-305",
+   "title": "Generative AI systems reported by Japan's ministries and agencies rise to 305",
+   "outlet": "AI Source Now",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://aisourcenow.com/feed/en/s/20261225-jp-gov-ai-agent-guideline-draft",
+   "title": "Japan drafts plan to revise guidelines so government AI agents cannot expand their own permissions",
+   "outlet": "AI Source Now",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://aiciety.net/japan-gennai-government-ai-agents-overtake-chat-guideline-agent-rules",
+   "title": "Japan's civil servants now use AI agents more than chat",
+   "outlet": "aiciety",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-26",
+   "last_shared": "2026-12-26",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://aiciety.net/japan-ai-act-revision-binding-safety-duties-incident-reporting",
+   "title": "Japan moves to make AI safety duties binding",
+   "outlet": "aiciety",
+   "published": "2026-12-25",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-26",

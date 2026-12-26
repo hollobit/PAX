@@ -9253,6 +9253,12 @@
    "title": "문화체육관광 연구자를 위한 데이터 — 통계·예산·법안·회의록을 한곳에 모은 연구자용 MCP 기반 상황판",
    "org": "문화체육관광 분야 연구자(개인 개발)",
    "url": "https://today-culture-data.web.app/"
+  },
+  {
+   "id": "7bfddff09ddad51b",
+   "title": "hwpx-agent-toolkit — 한컴오피스 없이 AI 에이전트가 HWPX 보고서를 만들고 HWP 양식을 채운 뒤 표 넘침까지 검수하는 오픈소스",
+   "org": "솔로잉랩스(민간 오픈소스)",
+   "url": "https://github.com/soloinglabs/hwpx-agent-toolkit"
   }
  ]
 }

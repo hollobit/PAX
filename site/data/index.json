@@ -2,26 +2,26 @@
  "generated_at": "2026-12-26",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 832,
+ "total_cases": 833,
  "total_champions": 309,
  "community": {
-  "members": 3268,
-  "kakao_week": 2848,
-  "kakao_total_observed": 91605,
+  "members": 3274,
+  "kakao_week": 3000,
+  "kakao_total_observed": 91757,
   "threads_observed": 500
  },
  "certified_champions": 5,
- "unattributed_cases": 238,
+ "unattributed_cases": 239,
  "ax_distribution": {
   "AI-Ready": 515,
-  "AI-Enabled": 268,
+  "AI-Enabled": 269,
   "AX 단계 외": 44,
   "AI-First": 5
  },
  "c_axis_mean": 0.97,
  "p_distribution": {
   "P0": 244,
-  "P1": 554,
+  "P1": 555,
   "P2": 34
  },
  "model_dependency": {
@@ -30,7 +30,7 @@
   "해외 오픈웨이트(로컬)": 39,
   "혼합": 24,
   "해외 상용 API": 86,
-  "모델 중립(BYO)": 126,
+  "모델 중립(BYO)": 127,
   "국산 독자모델": 11,
   "미상": 54,
   "국산 오픈웨이트": 1
@@ -1199,7 +1199,7 @@
     "specified": 65
    },
    "모델 중립(BYO)": {
-    "n": 126,
+    "n": 127,
     "specified": 17
    },
    "국산 독자모델": {
@@ -2535,7 +2535,7 @@
  "domestic_model_rate": 0.075,
  "local_model_rate": 0.248,
  "model_known": 161,
- "license_tagged": 519,
+ "license_tagged": 520,
  "license_stated_rate": 0.513,
  "gitlab_cases": 410,
  "gitlab_mirror_pairs": 50,
@@ -2543,7 +2543,7 @@
  "mcp_cases": 116,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 750,
+  "미확인": 751,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2652,7 +2652,7 @@
    ]
   },
   "github": {
-   "count": 221,
+   "count": 222,
    "starred": 217,
    "stars_sum": 1057382,
    "maintenance": {
@@ -2746,7 +2746,7 @@
  },
  "license_distribution": {
   "명시 없음": 253,
-  "MIT": 169,
+  "MIT": 170,
   "Apache-2.0": 49,
   "Other": 24,
   "AGPL-3.0": 5,
@@ -2768,7 +2768,7 @@
    "gitlab": 179
   },
   "MIT": {
-   "github": 101,
+   "github": 102,
    "gitlab": 67
   },
   "Apache-2.0": {
@@ -2830,8 +2830,8 @@
  },
  "license_by_source": {
   "github": {
-   "total": 206,
-   "stated": 151
+   "total": 207,
+   "stated": 152
   },
   "github-pages": {
    "total": 26,
