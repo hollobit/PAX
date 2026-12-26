@@ -1,7 +1,163 @@
 {
- "updated_at": "2026-12-26T14:34:12Z",
- "count": 2087,
+ "updated_at": "2026-12-26T22:34:05Z",
+ "count": 2099,
  "articles": [
+  {
+   "url": "https://www.wikitree.co.kr/articles/1186644",
+   "title": "AI가 지어낸 가짜 참고문헌 2025년 12만 건 넘어…동료 심사는 절반 놓쳤다",
+   "outlet": "위키트리",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.tokenpost.kr/news/ai/459848",
+   "title": "앤트로픽, 클로드 코드 프로젝트 간 메시징 베타 공개",
+   "outlet": "토큰포스트",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.sijung.co.kr/news/articleView.html?idxno=444573",
+   "title": "동작구, 공무원 AI 사용에 안전장치…개인정보 입력·무단 연동 금지",
+   "outlet": "시정일보",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612260927089233",
+   "title": "\"美 대중 반도체 통제법, 中과 AI 격차 2.5개월 더 벌릴 것\"",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etoday.co.kr/news/view/2665323",
+   "title": "李 대통령 “공무원 AI 역량 강화해야”…靑, 교육·테스트 실시",
+   "outlet": "이투데이",
+   "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43430",
+   "title": "中 딥시크, 검색 API에 멀티모달 검색 기능 추가...AI 에이전트의 검색 능력, 이미지로 확",
+   "outlet": "인공지능신문",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+   "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+   "outlet": "AI타임스",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218854",
+   "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
+   "outlet": "AI타임스",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-27-px-쉬운-과제에서-바짝-따라붙은-로컬-모델과-구독료-셈법",
+   "title": "[공공AX 네트워크] 쉬운 과제에서 바짝 따라붙은 로컬 모델과 구독료 셈법",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-27-px-구성원-3천-명-기관의-불편을-앱-하나로-풀려는-고민",
+   "title": "[공공AX 네트워크] 구성원 3천 명 기관의 불편을 앱 하나로 풀려는 고민",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-27-cross-코덱스-연속-초기화-앞에서-쓸-일을-찾아-나선-두-방",
+   "title": "[에이전트코리아·공공AX 네트워크] 코덱스 연속 초기화 앞에서 쓸 일을 찾아 나선 두 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-27-cross-작은-보드에-AI를-얹는-서로-다른-두-갈래-길",
+   "title": "[에이전트코리아·공공AX 네트워크] 작은 보드에 AI를 얹는 서로 다른 두 갈래 길",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261225038052002",
    "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
