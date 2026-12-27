@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-27T14:34:20Z",
- "count": 2118,
+ "updated_at": "2026-12-27T22:35:14Z",
+ "count": 2127,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261227012000030",
+   "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+   "outlet": "연합뉴스",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261224137800530",
+   "title": "AI로 수업 도구 만드는 교사들…서울교육청, 지침서 발간",
+   "outlet": "연합뉴스",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095679",
+   "title": "경북도, 내년 공직자 AI 교육 전면 확대…매주 실습교육 운영",
+   "outlet": "경북일보",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43434",
+   "title": "한컴유디엠, 광고 제작 전 과정에 AI 도입…콘텐츠 자동화 컨설팅 사업 확대",
+   "outlet": "인공지능신문",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43433",
+   "title": "LG전자, B2B 전용 AI홈 솔루션 ‘씽큐 프로’ 글로벌 확대…북미 이어 한국·유럽 공략",
+   "outlet": "인공지능신문",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
+   "title": "중국, AI 학습·추론용 데이터 규정 마련 속도...이용·보상 기준 구체화",
+   "outlet": "AI타임스",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+   "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+   "outlet": "AI타임스",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+   "title": "오픈AI, 내부 모델 7종 성능 공개...드러나는 '내부 AI' 경쟁",
+   "outlet": "AI타임스",
+   "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.4th.kr/news/articleView.html?idxno=2124975",
+   "title": "AI 안경에 초소형 카메라까지…지자체 ‘첨단 부정행위’와 전쟁",
+   "outlet": "포쓰저널",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=132045",
    "title": "공공기관 인공지능 활용 서비스 목록 공표",
