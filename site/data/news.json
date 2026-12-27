@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T06:33:55Z",
- "count": 2117,
+ "updated_at": "2026-12-27T14:34:20Z",
+ "count": 2118,
  "articles": [
   {
    "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=132045",
@@ -254,6 +254,19 @@
    "title": "Ukraine’s AI court assistant pilot: drivers would use Diia, judges would rule",
    "outlet": "WUA",
    "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/article/586/0000145158?sid=100",
+   "title": "[단독] '독자 모델' 강조 '모두의 AI', '미국 GPT'로 이미지 생성",
+   "outlet": "네이버 뉴스",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-27",
