@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-26T22:34:05Z",
- "count": 2099,
+ "updated_at": "2026-12-27T06:33:55Z",
+ "count": 2117,
  "articles": [
+  {
+   "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=132045",
+   "title": "공공기관 인공지능 활용 서비스 목록 공표",
+   "outlet": "행정안전부",
+   "published": "",
+   "kind": "공고·안내",
+   "shares": 3,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.wikitree.co.kr/articles/1186644",
    "title": "AI가 지어낸 가짜 참고문헌 2025년 12만 건 넘어…동료 심사는 절반 놓쳤다",
@@ -29,10 +42,127 @@
    ]
   },
   {
+   "url": "https://www.thearabianstories.com/2026/12/26/oman-launches-ai-platform-to-track-municipal-election-results",
+   "title": "Oman launches AI platform to track municipal election results",
+   "outlet": "The Arabian Stories News",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.sijung.co.kr/news/articleView.html?idxno=444573",
    "title": "동작구, 공무원 AI 사용에 안전장치…개인정보 입력·무단 연동 금지",
    "outlet": "시정일보",
    "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.rokanews.com/articles/india-ai-regulation-public-consultation-safety-december-2026",
+   "title": "India weighs AI safeguards as IT minister calls for adaptable regulation",
+   "outlet": "ROKA NEWS",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261226_0003924271",
+   "title": "이 대통령 \"국민AI역량 교육 시스템 개발…학습비용 지급 구상\"",
+   "outlet": "뉴시스",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.news1.kr/local/daegu-gyeongbuk/6396551",
+   "title": "문경시 \"6명 이상 신청하면 마을회관서 무료 AI 교육\"",
+   "outlet": "뉴스1",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.news1.kr/it-science/internet-platform/6398948",
+   "title": "네이버클라우드 공공기관 서비스 해킹…관리자 정보 유출",
+   "outlet": "뉴스1",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.ndrc.gov.cn/fzggw/wld/zsj/zyhd/202612/t20261226_1410825.html",
+   "title": "【奋力推动数字中国建设再上新台阶 以实际行动迎接党的二十一大胜利召开——2027年全国数据工作会议在京召开】-国家发展和改革委员会",
+   "outlet": "ndrc.gov.cn",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.nbnnews.co.kr/news/articleView.html?idxno=1080662",
+   "title": "고양특례시, 주민참여위원 대상 생성형 AI 정책제안 교육",
+   "outlet": "내외뉴스통신",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.kgnews.net/news/articleView.html?idxno=437558",
+   "title": "안양시, ‘지역노사민정협력 유공’ 국무총리 표창",
+   "outlet": "광교신문",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.kgnews.net/news/articleView.html?idxno=437370",
+   "title": "시흥도시공사, 공영주차장에 AI 화재감지 시스템 도입",
+   "outlet": "광교신문",
+   "published": "2026-12-26",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-27",
@@ -59,6 +189,19 @@
    "title": "李 대통령 “공무원 AI 역량 강화해야”…靑, 교육·테스트 실시",
    "outlet": "이투데이",
    "published": "2026-12-24",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.casenews.co.kr/news/articleView.html?idxno=20407",
+   "title": "공공 AI 서비스 1,118건 첫 전수조사…568건이 상용 구매·구독",
+   "outlet": "사례뉴스",
+   "published": "2026-12-26",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-27",
@@ -98,6 +241,84 @@
    "title": "[AI 이슈트렌드] 조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
    "outlet": "AI타임스",
    "published": "2026-12-25",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://wua.life/en/wua-ua-en-04cbf9df63441beb35252668",
+   "title": "Ukraine’s AI court assistant pilot: drivers would use Diia, judges would rule",
+   "outlet": "WUA",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.newspim.com/news/view/20261227000071",
+   "title": "네이버클라우드 침해사고로 고객사 200여곳 영향…해커에 법적 대응",
+   "outlet": "뉴스핌",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://imnews.imbc.com/news/2026/politics/article/10003272_36911.html",
+   "title": "이 대통령 \"AI는 생존 도구‥교육 성과 비례해 학습비 지급 구상\"",
+   "outlet": "MBC 뉴스",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://finance.sina.com.cn/wm/2026-12-26/doc-inkfmpup6613561.shtml",
+   "title": "顺德再出 “场景实招”！首批24类政府端机器人场景开放",
+   "outlet": "finance.sina.com.cn",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://en.investoregy.com/nti-ai-ambassadors-safe-responsible-level",
+   "title": "NTI Adds Safe AI Use Level to Ambassadors Programme",
+   "outlet": "Investor",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-27",
+   "title": "MS가 윈도우 사진 앱을 AI로 다시 만든 방법",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-27",
@@ -150,6 +371,32 @@
    "title": "[에이전트코리아·공공AX 네트워크] 작은 보드에 AI를 얹는 서로 다른 두 갈래 길",
    "outlet": "akwiki.agentofu.com",
    "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://aiweekly.co/alerts/chinas-nda-to-speed-up-rules-for-ai-training-on-lawful-data",
+   "title": "China's NDA to Speed Up Rules for AI Training on Lawful Data",
+   "outlet": "AI Weekly",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-27",
+   "last_shared": "2026-12-27",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://agenccy.ai/news/russia-drafts-a-local-ai-mandate-for-four-sectors-but-calls-it-only-a-priority",
+   "title": "Russia drafts a local-AI mandate for four sectors, but calls it only a priority",
+   "outlet": "agenccy.ai",
+   "published": "2026-12-26",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-27",
@@ -1051,19 +1298,6 @@
    "shares": 1,
    "first_shared": "2026-12-25",
    "last_shared": "2026-12-25",
-   "sources": [
-    "kakao"
-   ]
-  },
-  {
-   "url": "https://www.mois.go.kr/frt/bbs/type013/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000006&nttId=132045",
-   "title": "공공기관 인공지능 활용 서비스 목록 공표",
-   "outlet": "행정안전부",
-   "published": "",
-   "kind": "공고·안내",
-   "shares": 2,
-   "first_shared": "2026-12-24",
-   "last_shared": "2026-12-24",
    "sources": [
     "kakao"
    ]
