@@ -3910,6 +3910,41 @@
     "npm": "11.20.0",
     "pip_audit": "2.9.0"
    }
+  },
+  {
+   "case_id": "12de923f6a4eccc4",
+   "axes": {
+    "permission_surface": {
+     "verdict": "통과",
+     "note": "셸·파일 쓰기 패턴 없음(네트워크 조회 중심)"
+    },
+    "secrets": {
+     "verdict": "통과",
+     "note": "하드코딩 자격증명 패턴 없음"
+    },
+    "supply_chain": {
+     "verdict": "주의",
+     "note": "High 이상 CVE 4건"
+    },
+    "hygiene": {
+     "verdict": "주의",
+     "note": "라이선스 명시 없음"
+    },
+    "injection": {
+     "verdict": "주의",
+     "note": "도구 인자의 형식·길이를 모두 검증하고 셸·파일 접근이 없음. 일부 검색 조건 처리에 보완 여지가 있으나 읽기 전용 공개 자료 범위 (근거: src/tools/topics.ts:200, src/tools/search.ts:33)"
+    },
+    "data_flow": {
+     "verdict": "주의",
+     "note": "의미 검색어는 OpenAI 임베딩 API로 전송되나 이용자 안내에는 뚜렷하지 않음. 호출 집계는 도구 이름·국가·응답 시간만 남기고 검색어·IP는 저장하지 않음 (근거: src/services/embeddings.ts:36, src/services/usage.ts:4-10)"
+    }
+   },
+   "disclosure": null,
+   "checked_at": "2026-12-28",
+   "tools": {
+    "npm": "11.20.0",
+    "pip_audit": "2.9.0"
+   }
   }
  ]
 }

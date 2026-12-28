@@ -1,10 +1,49 @@
 {
- "updated_at": "2026-12-27T22:35:14Z",
- "count": 2127,
+ "updated_at": "2026-12-28T00:22:25Z",
+ "count": 2144,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261224173700530",
+   "title": "정부, 재난안전 CCTV 학습데이터 9만4천장 무료 공개",
+   "outlet": "연합뉴스",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 2,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.etnews.com/20261227000004",
+   "title": "'모두의 AI'에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 2,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261227012000030",
    "title": "CU, 챗GPT·클로드 등 AI 연동…상품 추천부터 재고 조회까지",
+   "outlet": "연합뉴스",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261224171700530",
+   "title": "정부, 공공기관 민간 업무용 프로그램 도입 촉진…초기이용료 지원",
    "outlet": "연합뉴스",
    "published": "2026-12-27",
    "kind": "기사",
@@ -29,10 +68,101 @@
    ]
   },
   {
+   "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/26/cambodia-approves-2026-2030-national-ai-strategy-to-boost-economy",
+   "title": "Cambodia approves 2026-2030 national AI strategy to boost economy",
+   "outlet": "The Star",
+   "published": "2026-12-26",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mt.co.kr/politics/2026/12/27/2026122716445651141",
+   "title": "이해민 靑 수석 \"AI는 안보자산…모두의 AI, 내년 더 나은 서비스 될 것\"",
+   "outlet": "머니투데이",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mt.co.kr/amp/society/2026/12/27/2026122702100738617",
+   "title": "통화 녹음 받아쓰고 수사서류도 작성…경찰 '수사지원AI 2.0' 가동",
+   "outlet": "머니투데이",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095679",
    "title": "경북도, 내년 공직자 AI 교육 전면 확대…매주 실습교육 운영",
    "outlet": "경북일보",
    "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.khan.co.kr/article/202612271504001",
+   "title": "“사람이 아닌가요? 전화 끊습니다” AI비서에 강경대응 나선 지자체들",
+   "outlet": "경향신문",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.kantei.go.jp/jp/105/actions/202612/25security.html",
+   "title": "サイバーセキュリティ戦略本部 | 総理の一日",
+   "outlet": "首相官邸",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261227000013",
+   "title": "국세청, 내부망에 AI 서비스 4종 구축…업무 효율 높인다",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
+   "title": "暗号安全確保およびPQC移行に向けたタスクフォース（PQC TF）を開催しました（2026年12月25日）｜",
+   "outlet": "デジタル庁",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-28",
@@ -111,6 +241,97 @@
    "title": "AI 안경에 초소형 카메라까지…지자체 ‘첨단 부정행위’와 전쟁",
    "outlet": "포쓰저널",
    "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://techupscale.com/hong-kong-cuts-vehicle-licence-wait-from-10-days-to-one-with-ai",
+   "title": "Hong Kong Cuts Vehicle Licence Wait From 10 Days to One With AI",
+   "outlet": "TechUpscale",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://saudimarketbrief.com/saudi-ai-first-policy-public-sector-value-sdaia",
+   "title": "Saudi AI-First Policy Puts Public Sector on Notice: Prove Value",
+   "outlet": "Saudi MarketBrief",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/mnews/article/001/0016522141",
+   "title": "세차장에 걸어가라던 '모두의 AI'…답변 오류 개선 나서",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://menastartupdigest.com/ankabut-airev-and-khalifa-university-to-pilot-sovereign-agentic-ai",
+   "title": "Ankabut, AIREV and Khalifa University to Pilot Sovereign Agentic AI",
+   "outlet": "menastartupdigest.com",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.etnews.com/20261227000013",
+   "title": "국세청, 내부망에 AI 서비스 4종 구축…업무 효율 높인다",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://katharos.ai/news/egypt-and-bahrain-deepen-strategic-cooperation-in-ai-and-data-center-infrastructure",
+   "title": "Egypt and Bahrain Deepen Strategic Cooperation in AI and Data Center Infrastructure",
+   "outlet": "Katharos",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-28",
+   "title": "챗GPT에서 CU 편의점 재고를 매장별로 확인해요",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-28",

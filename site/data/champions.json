@@ -3633,10 +3633,11 @@
    "category_basis": "cases",
    "cases": [
     "afef30356a841dac",
+    "12de923f6a4eccc4",
     "f0a4485ba99e1417"
    ],
    "stats": {
-    "case_count": 2,
+    "case_count": 3,
     "top_ax": 2,
     "stars": 0
    }
@@ -9259,6 +9260,36 @@
    "title": "hwpx-agent-toolkit — 한컴오피스 없이 AI 에이전트가 HWPX 보고서를 만들고 HWP 양식을 채운 뒤 표 넘침까지 검수하는 오픈소스",
    "org": "솔로잉랩스(민간 오픈소스)",
    "url": "https://github.com/soloinglabs/hwpx-agent-toolkit"
+  },
+  {
+   "id": "f53c8dbcf282f096",
+   "title": "손맛 — 새벽 동해로 나가 열두 어종을 단계별로 배우며 낚는 3D 브라우저 낚시 시뮬레이터",
+   "org": "레퍼런스에이치알디(민간 개발)",
+   "url": "https://fishing-simul.rinooks.workers.dev/"
+  },
+  {
+   "id": "6dd77025b35d8dc5",
+   "title": "내리막 AFTER RAIN — 제주 1100고지·서울 남산·대관령의 실제 도로를 롱보드로 달리는 3D 브라우저 게임",
+   "org": "제작자 미상(민간 개발)",
+   "url": "https://after-rain-skate.pages.dev/"
+  },
+  {
+   "id": "6d0cf455682f9c10",
+   "title": "서울 2호선 운전 시뮬레이터 — 본선과 두 지선 51개 역을 직접·자동 운전으로 달리는 비공식 웹 게임",
+   "org": "개인 개발자(민간)",
+   "url": "https://github.com/freeboxwork/seoul-line-2"
+  },
+  {
+   "id": "33bbe674ba3c0eb5",
+   "title": "한국 기차 시뮬레이터 — 경부선·경의선·동해선에 달까지 가는 상상 노선을 더한 비공식 열차 운전 게임",
+   "org": "개인 개발자(민간)",
+   "url": "https://korearail.pages.dev/"
+  },
+  {
+   "id": "5355600b686e6570",
+   "title": "설악산 등정 — 오색·천불동계곡·공룡능선·울산바위 네 코스를 걸어 오르는 3D 브라우저 등산 게임",
+   "org": "개인 개발자(민간)",
+   "url": "https://freeboxwork.github.io/seoraksan/"
   }
  ]
 }

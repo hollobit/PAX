@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:33:49+09:00",
+ "updated_at": "2026-12-28T09:20:32+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -23672,6 +23672,154 @@
    "license": "MIT",
    "license_source": "github",
    "license_checked": "2026-12-26"
+  },
+  {
+   "tags": [
+    "MCP",
+    "국회",
+    "법안",
+    "의미검색",
+    "읽기전용"
+   ],
+   "model_dependency": "해외 상용 API",
+   "date": "2026-09-21",
+   "runtime_env": "MCP·CLI 설정",
+   "case_url": "https://bills.gqai.kr/",
+   "link": "https://github.com/yongkyu4803/NA-bills-mcp",
+   "task_category": "기획·정책",
+   "source": "kakao",
+   "case_class": "개인 개발",
+   "org_type": "공직 개인",
+   "deployment_env": "인터넷망",
+   "network_req": "인터넷 필수",
+   "collected_at": "2026-12-28",
+   "models_used": [
+    "text-embedding-3-small(질의 임베딩)"
+   ],
+   "title": "국회 법안 조회 MCP — 22대 국회 법안 약 2만 건의 요약·제안이유 원문·처리 단계를 찾는 읽기 전용 서버",
+   "summary": "22대 국회 발의 법안을 뜻이 비슷한 말, 위원회와 기간, 대표발의 의원으로 찾고 네 단계 쉬운 요약과 제안이유 원문, 본회의까지의 처리 단계를 돌려주는 MCP 서버다. 대안반영폐기를 부결로 세지 말라는 해석 주의를 도구 응답에 함께 실었고, 공동발의자와 조문 전문은 제공하지 않는다고 범위를 밝혔다. 같은 자료를 쓰는 검색 웹사이트도 열려 있다.",
+   "org": "공직 현장(개인 개발)",
+   "id": "12de923f6a4eccc4",
+   "license": "명시 없음",
+   "license_source": "github",
+   "license_checked": "2026-12-28"
+  },
+  {
+   "tags": [
+    "게임",
+    "3D",
+    "동해",
+    "바이브코딩"
+   ],
+   "model_dependency": "없음(비LLM)",
+   "date": "2026-12-27",
+   "runtime_env": "브라우저만",
+   "link": "https://fishing-simul.rinooks.workers.dev/",
+   "task_category": "공통·범용",
+   "source": "kakao",
+   "case_class": "참고",
+   "org_type": "민간(참고)",
+   "network_req": "인터넷 필수",
+   "collected_at": "2026-12-28",
+   "title": "손맛 — 새벽 동해로 나가 열두 어종을 단계별로 배우며 낚는 3D 브라우저 낚시 시뮬레이터",
+   "summary": "새벽 항구에서 배를 띄워 참가자미부터 대방어까지 열두 어종을 한 단계씩 배우며 낚는 브라우저 게임이다. Claude로 만들어 오픈톡에 공유한 제작물로, 항구와 바다 풍경을 설치 없이 3D로 보여 준다. 업무 기능은 없으며 지역 해양 관광·체험 콘텐츠의 표현 수준을 가늠하는 참고 자료다.",
+   "org": "레퍼런스에이치알디(민간 개발)",
+   "id": "f53c8dbcf282f096"
+  },
+  {
+   "tags": [
+    "게임",
+    "3D",
+    "관광",
+    "제주",
+    "OpenStreetMap"
+   ],
+   "model_dependency": "없음(비LLM)",
+   "date": "2026-12-28",
+   "runtime_env": "브라우저만",
+   "link": "https://after-rain-skate.pages.dev/",
+   "task_category": "공통·범용",
+   "source": "kakao",
+   "case_class": "참고",
+   "org_type": "민간(참고)",
+   "network_req": "인터넷 필수",
+   "collected_at": "2026-12-28",
+   "title": "내리막 AFTER RAIN — 제주 1100고지·서울 남산·대관령의 실제 도로를 롱보드로 달리는 3D 브라우저 게임",
+   "summary": "비 그친 오후의 제주 1100고지와 서울 남산, 강원 대관령을 롱보드로 내려오는 브라우저 게임이다. 공개 지도 자료의 실제 도로를 코스로 옮겨 구간 길이와 경사를 표시하고, 자동 주행으로 풍경만 감상할 수도 있다. 업무 기능은 없지만 지역 명소를 직접 달려 보게 하는 관광 홍보 콘텐츠의 참고가 된다.",
+   "org": "제작자 미상(민간 개발)",
+   "id": "6dd77025b35d8dc5"
+  },
+  {
+   "tags": [
+    "게임",
+    "3D",
+    "지하철",
+    "시뮬레이터",
+    "OpenStreetMap"
+   ],
+   "model_dependency": "없음(비LLM)",
+   "date": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "case_url": "https://github.com/freeboxwork/seoul-line-2",
+   "link": "https://freeboxwork.github.io/seoul-line-2/",
+   "task_category": "공통·범용",
+   "source": "kakao",
+   "case_class": "참고",
+   "org_type": "민간(참고)",
+   "network_req": "인터넷 필수",
+   "collected_at": "2026-12-28",
+   "title": "서울 2호선 운전 시뮬레이터 — 본선과 두 지선 51개 역을 직접·자동 운전으로 달리는 비공식 웹 게임",
+   "summary": "눈 내리는 강변역에서 출발해 서울 지하철 2호선 본선과 두 지선의 51개 역을 달리는 브라우저 게임이다. 제동 단계를 조절해 정지선에 맞추고, 객실을 걸어 다니거나 공개 지도 기반 노선도에서 역을 찾을 수 있다. 서울교통공사와 무관한 비상업 작품으로 실제 운전 훈련에는 쓸 수 없으며, 무단 수정과 재배포를 금지한다고 밝혔다.",
+   "org": "개인 개발자(민간)",
+   "id": "6d0cf455682f9c10",
+   "license": "Other",
+   "license_source": "github",
+   "license_checked": "2026-12-28"
+  },
+  {
+   "tags": [
+    "게임",
+    "3D",
+    "철도",
+    "시뮬레이터"
+   ],
+   "model_dependency": "없음(비LLM)",
+   "date": "2026-12-25",
+   "runtime_env": "브라우저만",
+   "link": "https://korearail.pages.dev/",
+   "task_category": "공통·범용",
+   "source": "kakao",
+   "case_class": "참고",
+   "org_type": "민간(참고)",
+   "network_req": "인터넷 필수",
+   "collected_at": "2026-12-28",
+   "title": "한국 기차 시뮬레이터 — 경부선·경의선·동해선에 달까지 가는 상상 노선을 더한 비공식 열차 운전 게임",
+   "summary": "서울에서 부산, 신의주, 동해로 가는 노선과 달까지 가는 상상 노선에서 고속열차를 운전하는 브라우저 게임이다. 실제 417km인 경부선을 약 51km로 줄여 정차역을 골라 달리고, 신호를 지키며 정지선에 정확히 설수록 점수가 높다. 한국철도공사와 무관하다고 화면에 밝혔고 업무 기능은 없다.",
+   "org": "개인 개발자(민간)",
+   "id": "33bbe674ba3c0eb5"
+  },
+  {
+   "tags": [
+    "게임",
+    "3D",
+    "관광",
+    "설악산",
+    "등산"
+   ],
+   "model_dependency": "없음(비LLM)",
+   "date": "2026-12-26",
+   "runtime_env": "브라우저만",
+   "link": "https://freeboxwork.github.io/seoraksan/",
+   "task_category": "공통·범용",
+   "source": "kakao",
+   "case_class": "참고",
+   "org_type": "민간(참고)",
+   "network_req": "인터넷 필수",
+   "collected_at": "2026-12-28",
+   "title": "설악산 등정 — 오색·천불동계곡·공룡능선·울산바위 네 코스를 걸어 오르는 3D 브라우저 등산 게임",
+   "summary": "오색과 천불동계곡, 공룡능선, 울산바위 네 갈래 산길을 골라 걸으며 설악산 풍경을 만나는 브라우저 등산 게임이다. 코스마다 출발 지점과 거리, 예상 시간을 보여 주고 눈과 비 날씨를 고를 수 있으며 걷던 곳에서 이어 할 수 있다. 업무 기능은 없지만 국립공원·지역 관광을 미리 체험하게 하는 콘텐츠의 참고가 된다.",
+   "org": "개인 개발자(민간)",
+   "id": "5355600b686e6570"
   }
  ]
 }
