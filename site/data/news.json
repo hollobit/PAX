@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T00:29:00Z",
- "count": 2144,
+ "updated_at": "2026-12-28T06:34:30Z",
+ "count": 2146,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261224173700530",
@@ -172,6 +172,19 @@
    ]
   },
   {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43444",
+   "title": "행안부, CCTV 영상데이터·AI 위험 탐지모델 무료 공개…재난안전 AI 기술 개발 지원",
+   "outlet": "인공지능신문",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43434",
    "title": "한컴유디엠, 광고 제작 전 과정에 AI 도입…콘텐츠 자동화 컨설팅 사업 확대",
    "outlet": "인공지능신문",
@@ -331,6 +344,19 @@
    "url": "https://baeksang.dev/daily/2026-12-28",
    "title": "챗GPT에서 CU 편의점 재고를 매장별로 확인해요",
    "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://antigravity.google/docs/apps",
+   "title": "Deploy and host apps",
+   "outlet": "Google Antigravity Docs",
    "published": "",
    "kind": "기사",
    "shares": 1,
@@ -4306,7 +4332,7 @@
    ]
   },
   {
-   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73308",
+   "url": "https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73307",
    "title": "알림마당 : KISA 보호나라&KrCERT/CC",
    "outlet": "boho.or.kr",
    "published": "",

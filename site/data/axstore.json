@@ -3,7 +3,7 @@
   "name": "AX혁신 스토어",
   "url": "https://axstore.aigov.go.kr/",
   "api": "https://axstore.aigov.go.kr/api/projects",
-  "store_synced_at": "2026-12-27T10:25:57.954Z",
+  "store_synced_at": "2026-12-28T00:48:44.993Z",
   "snapshot": "projects-2026-12-28.json",
   "note": "스토어 공개 조회 API 기준. 기관명은 스토어 등록 정보에서 기관 부분만 표시."
  },
@@ -13,20 +13,20 @@
   "private": 1549,
   "total": 2552
  },
- "listed": 839,
- "in_pax": 374,
- "not_in_pax": 465,
+ "listed": 832,
+ "in_pax": 372,
+ "not_in_pax": 460,
  "pax_with_axstore": 371,
  "pax_from_axstore": 82,
  "fields": [
   {
    "field": "공공행정",
-   "listed": 543,
+   "listed": 542,
    "in_pax": 180
   },
   {
    "field": "문서·업무자동화",
-   "listed": 129,
+   "listed": 128,
    "in_pax": 90
   },
   {
@@ -35,14 +35,14 @@
    "in_pax": 21
   },
   {
-   "field": "도시·시설",
-   "listed": 27,
-   "in_pax": 18
-  },
-  {
    "field": "교육",
    "listed": 27,
    "in_pax": 19
+  },
+  {
+   "field": "도시·시설",
+   "listed": 26,
+   "in_pax": 18
   },
   {
    "field": "복지",
@@ -51,8 +51,8 @@
   },
   {
    "field": "민원",
-   "listed": 19,
-   "in_pax": 14
+   "listed": 18,
+   "in_pax": 13
   },
   {
    "field": "재정·감사",
@@ -63,21 +63,6 @@
    "field": "개인정보·보안",
    "listed": 15,
    "in_pax": 12
-  },
-  {
-   "field": "데이터",
-   "listed": 1,
-   "in_pax": 0
-  },
-  {
-   "field": "업무자동화",
-   "listed": 1,
-   "in_pax": 0
-  },
-  {
-   "field": "AI",
-   "listed": 1,
-   "in_pax": 1
   }
  ],
  "orgs": [
@@ -112,11 +97,6 @@
    "in_pax": 11
   },
   {
-   "org": "산림청",
-   "listed": 12,
-   "in_pax": 1
-  },
-  {
    "org": "병무청",
    "listed": 11,
    "in_pax": 9
@@ -125,6 +105,11 @@
    "org": "서울특별시 광진구",
    "listed": 11,
    "in_pax": 11
+  },
+  {
+   "org": "산림청",
+   "listed": 11,
+   "in_pax": 1
   },
   {
    "org": "한국사회보장정보원",
@@ -158,10 +143,9 @@
   }
  ],
  "status": {
-  "탐색중": 647,
-  "인기": 182,
-  "AI추천": 43,
-  "눈에띔": 7,
-  "검토중": 3
+  "탐색중": 645,
+  "인기": 181,
+  "AI추천": 41,
+  "눈에띔": 7
  }
 }
