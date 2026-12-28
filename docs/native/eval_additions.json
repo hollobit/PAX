@@ -21698,5 +21698,33 @@
   "id": "8165163067367266",
   "org": "국내 개인 개발자",
   "title": "STROKE! — 25m 레인을 헤엄쳐 기록을 겨루는 브라우저 수영 게임"
+ },
+ {
+  "ax_prev": "AI-Enabled",
+  "ax": "AI-Enabled",
+  "s": "S3",
+  "s_name": "System",
+  "c": "C1",
+  "c_name": "결과 제공",
+  "m": "해당 없음",
+  "m_name": "비-MCP 사례",
+  "native_scope": "해당 없음",
+  "status": "Live service",
+  "scope": "External",
+  "mcp_role": "Unknown/None",
+  "risk": "R2 보통(CCTV 영상 학습데이터, 가명처리 후 공개)",
+  "human": "해당 없음(민간 개발 지원)",
+  "evidence": "E2 언론·기관 공식 확인",
+  "confidence": "중간",
+  "gate": "상위 관문 미충족/해당 없음",
+  "feedback": "미확인",
+  "resilience": "미확인(2027년 1분기 추가 공개 예정)",
+  "post_url": "",
+  "service_url": "https://aicctv.go.kr/",
+  "rationale": "중앙부처가 학습데이터 구축·가공과 탐지모델 공개를 한 포털로 묶은 플랫폼이라 S3·AI-Enabled로 본다. 개통과 공개 규모는 공식 발표로 확인했고 포털 접속은 되지만 데이터 내려받기는 시험하지 않았다. 침수 탐지모델은 4개 지방정부 120개 지점 실증이 보고됐다.",
+  "no": 848,
+  "id": "0a1b338721ecb102",
+  "org": "행정안전부",
+  "title": "AICCTV포털 — 지방정부 CCTV로 만든 재난안전 AI 학습데이터와 침수·약취유인 탐지모델을 민간에 무료로 여는 포털"
  }
 ]

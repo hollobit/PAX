@@ -9342,6 +9342,12 @@
    "title": "STROKE! — 25m 레인을 헤엄쳐 기록을 겨루는 브라우저 수영 게임",
    "org": "국내 개인 개발자",
    "url": "https://strokegame.app/"
+  },
+  {
+   "id": "0a1b338721ecb102",
+   "title": "AICCTV포털 — 지방정부 CCTV로 만든 재난안전 AI 학습데이터와 침수·약취유인 탐지모델을 민간에 무료로 여는 포털",
+   "org": "행정안전부",
+   "url": "https://aicctv.go.kr/"
   }
  ]
 }

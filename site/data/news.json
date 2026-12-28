@@ -1,7 +1,124 @@
 {
- "updated_at": "2026-12-28T14:35:31Z",
- "count": 2153,
+ "updated_at": "2026-12-28T22:35:48Z",
+ "count": 2161,
  "articles": [
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43444",
+   "title": "행안부, CCTV 영상데이터·AI 위험 탐지모델 무료 공개…재난안전 AI 기술 개발 지원",
+   "outlet": "인공지능신문",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 2,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503114",
+   "title": "누림센터, 발달장애인 대상 생성형 AI 안내서 500부 배부·PDF 무료 배포",
+   "outlet": "스페셜타임스",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=513670",
+   "title": "군포시, '군포 AI 주무관' 도입  3천3백여 명 AI 교육 완료",
+   "outlet": "글로벌뉴스통신GNA",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261228000276",
+   "title": "'모두의 AI' 출시 2주…에이닷올 하루 30만명·이음큐브 6만명 이용",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143254",
+   "title": "웅진, 생성형 AI에서 에이전틱 AI까지…기업 AX 기술력 인정받아",
+   "outlet": "이코노미사이언스",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143193",
+   "title": "SK브로드밴드 B tv로 본 올해 시청 트렌드…고화질·정주행·AI 검색",
+   "outlet": "이코노미사이언스",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218932",
+   "title": "'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발",
+   "outlet": "AI타임스",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218908",
+   "title": "트럼프, AI 칩 수출통제법에 강력 반발...\"3차 세계대전 초래할 수도\"",
+   "outlet": "AI타임스",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://aimatters.co.kr/news-report/69287",
+   "title": "日 대일본인쇄와 게셸, 챗GPT 속 브랜드 노출 분석 서비스 출시",
+   "outlet": "AI 매터스 - AI 전문 정보 플랫폼",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261224173700530",
    "title": "정부, 재난안전 CCTV 학습데이터 9만4천장 무료 공개",
@@ -176,19 +293,6 @@
    "title": "暗号安全確保およびPQC移行に向けたタスクフォース（PQC TF）を開催しました（2026年12月25日）｜",
    "outlet": "デジタル庁",
    "published": "",
-   "kind": "기사",
-   "shares": 1,
-   "first_shared": "2026-12-28",
-   "last_shared": "2026-12-28",
-   "sources": [
-    "kakao"
-   ]
-  },
-  {
-   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43444",
-   "title": "행안부, CCTV 영상데이터·AI 위험 탐지모델 무료 공개…재난안전 AI 기술 개발 지원",
-   "outlet": "인공지능신문",
-   "published": "2026-12-28",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-28",
