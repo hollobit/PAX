@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T06:34:30Z",
- "count": 2146,
+ "updated_at": "2026-12-28T14:35:31Z",
+ "count": 2153,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261224173700530",
@@ -98,6 +98,19 @@
    "title": "통화 녹음 받아쓰고 수사서류도 작성…경찰 '수사지원AI 2.0' 가동",
    "outlet": "머니투데이",
    "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mk.co.kr/news/it/12244068",
+   "title": "AI에 개인정보 맡기는 시대…정부, 대리 업무 처리 기준 마련",
+   "outlet": "매일경제",
+   "published": "2026-12-28",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-28",
@@ -302,6 +315,19 @@
    ]
   },
   {
+   "url": "https://n.news.naver.com/article/092/0002451091?sid=105",
+   "title": "\"에이전틱 AI 사고시 책임은 사업자가\"...개보위, 안내서 발간",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://menastartupdigest.com/ankabut-airev-and-khalifa-university-to-pilot-sovereign-agentic-ai",
    "title": "Ankabut, AIREV and Khalifa University to Pilot Sovereign Agentic AI",
    "outlet": "menastartupdigest.com",
@@ -328,10 +354,75 @@
    ]
   },
   {
+   "url": "https://m.etnews.com/20261227000010?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtzOjIyOiJodHRwczovL2wudGhyZWFkcy5jb20vIjtzOjc6ImZvcndhcmQiO3M6MTM6IndlYiB0byBtb2JpbGUiO30%3D",
+   "title": "CU, '포켓CU MCP' 오픈…챗GPT부터 카카오툴즈까지 연동",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.edaily.co.kr/News/Read?newsId=03998326645683112&mediaCodeNo=257",
+   "title": "카카오클라우드 뚫렸다…관리자 계정 탈취에 개인정보 유출",
+   "outlet": "이데일리",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://katharos.ai/news/egypt-and-bahrain-deepen-strategic-cooperation-in-ai-and-data-center-infrastructure",
    "title": "Egypt and Bahrain Deepen Strategic Cooperation in AI and Data Center Infrastructure",
    "outlet": "Katharos",
    "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/rfc9449",
+   "title": "RFC 9449: OAuth 2.0 Demonstrating Proof of Possession (DPoP)",
+   "outlet": "IETF Datatracker",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/rfc9396",
+   "title": "RFC 9396: OAuth 2.0 Rich Authorization Requests",
+   "outlet": "IETF Datatracker",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-28",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://datatracker.ietf.org/doc/html/rfc8693",
+   "title": "RFC 8693: OAuth 2.0 Token Exchange",
+   "outlet": "IETF Datatracker",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-28",

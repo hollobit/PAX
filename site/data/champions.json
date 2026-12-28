@@ -1,5 +1,5 @@
 {
- "total": 309,
+ "total": 310,
  "champions": [
   {
    "id": "gitlab:118",
@@ -1778,6 +1778,28 @@
    "stats": {
     "case_count": 1,
     "top_ax": 2,
+    "stars": 0
+   }
+  },
+  {
+   "id": "github:gk2ylsd-ux",
+   "name": "gk2ylsd-ux",
+   "accounts": [
+    {
+     "platform": "github",
+     "id": "gk2ylsd-ux",
+     "url": "https://github.com/gk2ylsd-ux"
+    }
+   ],
+   "affiliation": null,
+   "category": "공직(소속 미상)",
+   "category_basis": "cases",
+   "cases": [
+    "b024ef1653fc706d"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 1,
     "stars": 0
    }
   },
@@ -9314,6 +9336,12 @@
    "title": "Low Sun — 해 질 녘 굽잇길을 미끄러져 내려가는 Claude 아티팩트 게임",
    "org": "해외 개인 개발자",
    "url": "https://claude.ai/artifact/Ad1AgixsAzWAp4y6p6zkCA"
+  },
+  {
+   "id": "8165163067367266",
+   "title": "STROKE! — 25m 레인을 헤엄쳐 기록을 겨루는 브라우저 수영 게임",
+   "org": "국내 개인 개발자",
+   "url": "https://strokegame.app/"
   }
  ]
 }
