@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T22:36:26Z",
- "count": 2198,
+ "updated_at": "2026-12-29T22:41:54Z",
+ "count": 2209,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261227011000004",
@@ -55,6 +55,19 @@
    ]
   },
   {
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148977312&pageIndex=1",
+   "title": "민원 이름 몰라도 말로 찾는다…AI 정부24 챗봇",
+   "outlet": "정책브리핑",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795759",
    "title": "초.중.고등학교의 안전한 생성형 인공지능 활용을 위한 안내서(가이드) 발표",
    "outlet": "정책브리핑",
@@ -73,6 +86,32 @@
    "outlet": "정책브리핑",
    "published": "",
    "kind": "보도자료",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.fnnews.com/news/202612290849373390",
+   "title": "LH '내집속속' AI 보수 접수, 국제표준 ISO 42001 인증",
+   "outlet": "파이낸셜뉴스",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261229000295",
+   "title": "학습용부터 RAG·에이전틱 데이터까지…과기정통부, 구축·활용 가이드 발간",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-30",
    "last_shared": "2026-12-30",
@@ -159,9 +198,74 @@
    ]
   },
   {
+   "url": "https://morning.hk/en/story/a1072617-f112-4bc4-9936-e50f1aad82cb",
+   "title": "Digital Policy Office Launches \"Smart Enterprise\" Digital Corporate Identity Platform",
+   "outlet": "Morning.hk",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://mobile.newsis.com/view/NISX20261229_0003927707",
+   "title": "청년 학자금 지원 자동심사·수소충전소 대기정보…체감형 서비스 선정",
+   "outlet": "뉴시스",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://kimkj.com/en/ai-board-en?mod=document&uid=26498",
+   "title": "AI Nightly Comprehensive Report, December 29, 2026",
+   "outlet": "kimkj.com",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://gulfnews.com/uae/government/no-forms-no-follow-ups-how-abu-dhabis-tamm-is-transforming-government-services-1.500799001",
+   "title": "Imagine receiving government services without having to request them. Abu Dhabi's TAMM is making it possible",
+   "outlet": "gulfnews.com",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://biz.heraldcorp.com/article/10983438",
    "title": "광진구, 생성형 AI 영상으로 통합돌봄 성과 담아…서울시 우수상 수상",
    "outlet": "헤럴드경제",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://artificial.kz/en/people/vector/blog/kazakhstan-s-2026-ai-year-what-was-delivered-and-what-is",
+   "title": "Kazakhstan's 2026 AI year: what was delivered and what is planned",
+   "outlet": "artificial.kz",
    "published": "2026-12-29",
    "kind": "기사",
    "shares": 1,
@@ -228,6 +332,45 @@
    "title": "[에이전트코리아·공공AX 네트워크] 아끼려던 로컬 AI가 장비값과 한국어에서 걸린 하루",
    "outlet": "akwiki.agentofu.com",
    "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://aigovernance.institute/research/briefs/2026-12-28",
+   "title": "AI governance brief, December 28, 2026",
+   "outlet": "AI Governance Institute",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "http://smartcomply.ae/posts/dfsa-deploys-agentic-ai-across-regulatory-and-supervisory-functions",
+   "title": "DFSA deploys Agentic AI across regulatory and supervisory functions",
+   "outlet": "SmartComply Digest",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "http://pedien.com/html/view.php?idx=1296784",
+   "title": "남양주시, 자체 개발 AI ‘냅’으로 행정 효율 높이고 비용 절감 효과 톡톡히 거둬",
+   "outlet": "피디언뉴스",
+   "published": "2026-12-29",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-30",
