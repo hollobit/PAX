@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-28T22:35:48Z",
- "count": 2161,
+ "updated_at": "2026-12-29T06:39:33Z",
+ "count": 2179,
  "articles": [
+  {
+   "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132022",
+   "title": "행안부, 12월 24일(목) ‘공공기관 AI 활용 서비스’ 전수조사 결과 발표",
+   "outlet": "행정안전부",
+   "published": "",
+   "kind": "보도자료",
+   "shares": 3,
+   "first_shared": "2026-12-24",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.aitimes.kr/news/articleView.html?idxno=43444",
    "title": "행안부, CCTV 영상데이터·AI 위험 탐지모델 무료 공개…재난안전 AI 기술 개발 지원",
@@ -16,9 +29,100 @@
    ]
   },
   {
+   "url": "https://m.edaily.co.kr/News/Read?newsId=03998326645683112&mediaCodeNo=257",
+   "title": "카카오클라우드 뚫렸다…관리자 계정 탈취에 개인정보 유출",
+   "outlet": "이데일리",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 2,
+   "first_shared": "2026-12-28",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261228027100530",
+   "title": "개보위 \"AI에 예약·쇼핑 맡겨도 개인정보보호는 사업자 책임\"",
+   "outlet": "연합뉴스",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.trend.az/casia/kazakhstan/4262193.html",
+   "title": "Kazakhstan approves Alatau City development plan targeting $30B economy by 2040",
+   "outlet": "Trend.Az",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=503114",
    "title": "누림센터, 발달장애인 대상 생성형 AI 안내서 500부 배부·PDF 무료 배포",
    "outlet": "스페셜타임스",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.newsis.com/view/NISX20261228_0003926074",
+   "title": "경기소방, 전국 첫 'AI 구급상황관리' 가동…\"골든타임 확보\"",
+   "outlet": "뉴시스",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mk.co.kr/en/economy/12244446",
+   "title": "South Korea Plans to Let Public Counselors Hang Up on AI Assistants - MK",
+   "outlet": "매일경제",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.kado.net/news/articleView.html?idxno=2093931",
+   "title": "동해시 ‘AI 스마트과’ 신설 미래대응 조직개편",
+   "outlet": "강원도민일보",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=652447",
+   "title": "LH, AI로 임대주택 보수 신청 간소화 시범운영",
+   "outlet": "경남일보",
    "published": "2026-12-28",
    "kind": "기사",
    "shares": 1,
@@ -81,6 +185,32 @@
    ]
   },
   {
+   "url": "https://www.digital.go.jp/speech/minister-261225-01",
+   "title": "古川大臣記者会見（令和8年12月25日）｜",
+   "outlet": "デジタル庁",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digital.go.jp/policies/genai/cf9e35b6-77e5-4379-ba20-adcdba5bbb5b",
+   "title": "ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入に係る公募について｜",
+   "outlet": "デジタル庁",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218932",
    "title": "'클로드'로 미출시 게임 20분 만에 모방...인디 개발자 반발",
    "outlet": "AI타임스",
@@ -98,6 +228,136 @@
    "title": "트럼프, AI 칩 수출통제법에 강력 반발...\"3차 세계대전 초래할 수도\"",
    "outlet": "AI타임스",
    "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://view.asiae.co.kr/article/2026122816214162695",
+   "title": "靑 \"내년 'AI 풀스택' 수출 본격화…사우디는 이미 진행 중\"",
+   "outlet": "아시아경제",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://roboco.io/qwen4-agent-benchmark/korean",
+   "title": "로컬 Qwen4는 한국어 문서의 사실을 대체로 정확히 다루지만, 한국어 글에 한자가 자주 섞입니다",
+   "outlet": "roboco.io",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://prtimes.com/main/html/rd/p/000000011.000167005.html",
+   "title": "ユードム、つくば市で個人番号利用事務系向け生成AIが稼働開始　ガバメントクラウド上で実現",
+   "outlet": "prtimes.com",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.hada.io/topic?id=39865",
+   "title": "AI로 일은 빨라졌는데, 나는 완전히 지쳤다",
+   "outlet": "GeekNews",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://n.news.naver.com/mnews/article/016/0002742597",
+   "title": "강서구, 전국 최초 ‘AI 제설 로봇’ 마곡역 일대 첫 투입",
+   "outlet": "네이버 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.etnews.com/20261228000090",
+   "title": "조달청, 주요 업무 AI가 바꿨다…1주일 걸리던 심의안 작성 하루 이틀로 단축",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://customertimes.news/news/new-york-s-raise-act-for-frontier-ai-developers-takes-effect-january-1-2027",
+   "title": "New York's RAISE Act for frontier AI developers takes effect January 1, 2027",
+   "outlet": "Customertimes News",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://cio.eletsonline.com/artificial-intelligence/vaishnaw-ai-service-providers/77499",
+   "title": "Vaishnaw: AI Firms Are Service Providers",
+   "outlet": "Elets CIO",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-29",
+   "title": "티머니GO로 서울 자율주행택시 호출, 강남서 최대 6개월 무료",
+   "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://aisourcenow.com/feed/en/s/20261228-jp-digital-gennai-foundation-model-tender",
+   "title": "Japan's Digital Agency seeks foundation models for government AI \"Gennai,\" aiming to avoid overreliance on specific companies",
+   "outlet": "AI Source Now",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-29",
@@ -462,19 +722,6 @@
    "title": "CU, '포켓CU MCP' 오픈…챗GPT부터 카카오툴즈까지 연동",
    "outlet": "미래를 보는 신문 - 전자신문",
    "published": "",
-   "kind": "기사",
-   "shares": 1,
-   "first_shared": "2026-12-28",
-   "last_shared": "2026-12-28",
-   "sources": [
-    "kakao"
-   ]
-  },
-  {
-   "url": "https://m.edaily.co.kr/News/Read?newsId=03998326645683112&mediaCodeNo=257",
-   "title": "카카오클라우드 뚫렸다…관리자 계정 탈취에 개인정보 유출",
-   "outlet": "이데일리",
-   "published": "2026-12-28",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-28",
@@ -1870,19 +2117,6 @@
    "shares": 1,
    "first_shared": "2026-12-25",
    "last_shared": "2026-12-25",
-   "sources": [
-    "kakao"
-   ]
-  },
-  {
-   "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132022",
-   "title": "행안부, 12월 24일(목) ‘공공기관 AI 활용 서비스’ 전수조사 결과 발표",
-   "outlet": "행정안전부",
-   "published": "",
-   "kind": "보도자료",
-   "shares": 2,
-   "first_shared": "2026-12-24",
-   "last_shared": "2026-12-24",
    "sources": [
     "kakao"
    ]

@@ -3,7 +3,7 @@
   "name": "AX혁신 스토어",
   "url": "https://axstore.aigov.go.kr/",
   "api": "https://axstore.aigov.go.kr/api/projects",
-  "store_synced_at": "2026-12-28T00:48:44.993Z",
+  "store_synced_at": "2026-12-29T00:49:14.757Z",
   "snapshot": "projects-2026-12-29.json",
   "note": "스토어 공개 조회 API 기준. 기관명은 스토어 등록 정보에서 기관 부분만 표시."
  },

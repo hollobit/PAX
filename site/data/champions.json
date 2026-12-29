@@ -4086,6 +4086,7 @@
    "category": "중앙행정기관",
    "category_basis": "affiliation",
    "cases": [
+    "c730406b405cf2df",
     "f0138a7976f8e942",
     "7ad16f34cfb6cca7",
     "75b6a86d91aea955",
@@ -4103,7 +4104,7 @@
     "2c14f2adaa83a00e"
    ],
    "stats": {
-    "case_count": 15,
+    "case_count": 16,
     "top_ax": 2,
     "stars": 0
    }
@@ -9348,6 +9349,12 @@
    "title": "AICCTV포털 — 지방정부 CCTV로 만든 재난안전 AI 학습데이터와 침수·약취유인 탐지모델을 민간에 무료로 여는 포털",
    "org": "행정안전부",
    "url": "https://aicctv.go.kr/"
+  },
+  {
+   "id": "896cc0de9cd79d4a",
+   "title": "서울시 데이터·AI 실무 길라잡이 — 공무원 데이터 분석·생성형 AI 활용 안내서를 PDF·HWPX와 AI용 마크다운으로 공개",
+   "org": "서울특별시",
+   "url": "https://data.seoul.go.kr/dataList/OA-23140/F/1/datasetView.do"
   }
  ]
 }
