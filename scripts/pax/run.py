@@ -19,7 +19,9 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
+from pax import weekly
 from pax.jsonio import read_json
+from pax.timeutil import kst_now
 from pax.urls import preferred_url
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -105,6 +107,10 @@ def post_collect(dry_run: bool = False, start: str | None = None, root: Path = R
             return result.returncode
     if not dry_run:
         marker.unlink(missing_ok=True)
+        # 알리기만 한다 — 주간 점검이 밀렸다고 매 회차 지표 갱신까지 막지는 않는다
+        monday = weekly.due_since(weekly.last_done(root), kst_now())
+        if monday:
+            print(weekly.message(monday), flush=True)
     return 0
 
 
