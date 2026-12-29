@@ -1,7 +1,241 @@
 {
- "updated_at": "2026-12-29T14:36:51Z",
- "count": 2180,
+ "updated_at": "2026-12-29T22:36:26Z",
+ "count": 2198,
  "articles": [
+  {
+   "url": "https://www.yna.co.kr/view/AKR20261227011000004",
+   "title": "녹음 풀고 조서 질문 추천…경찰 '수사지원 AI 2.0' 가동",
+   "outlet": "연합뉴스",
+   "published": "2026-12-27",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html",
+   "title": "上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》的通知",
+   "outlet": "shanghai.gov.cn",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247340",
+   "title": "AI 비서 민원전화에 행정 현장 ‘비상’…공무원 노조 “자동 발신 즉각 차단하라”",
+   "outlet": "한국NGO신문",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.lh.or.kr/gallery.es?act=view&bid=0003&list_no=12254&mid=a10502000000",
+   "title": "한국토지주택공사(LH), AI 경영시스템 국제표준 ‘ISO/IEC 42001’ 인증 획득",
+   "outlet": "lh.or.kr",
+   "published": "",
+   "kind": "보도자료",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795759",
+   "title": "초.중.고등학교의 안전한 생성형 인공지능 활용을 위한 안내서(가이드) 발표",
+   "outlet": "정책브리핑",
+   "published": "",
+   "kind": "보도자료",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795748",
+   "title": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
+   "outlet": "정책브리핑",
+   "published": "",
+   "kind": "보도자료",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726027",
+   "title": "아이폰에 말만 하면 앱이 뚝딱…오픈AI, 코덱스 신기능 공개",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011229",
+   "title": "서산시, 직원 AI 아이디어로 행정 혁신…우수 제안 10건 선정",
+   "outlet": "아시아투데이",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218981",
+   "title": "오픈AI, 챗GPT 대화창서 음악 전체 재생 추진...스포티파이 연동 확대",
+   "outlet": "AI타임스",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218977",
+   "title": "아스테로모프, AI 논문 검색 모델 '아스테로랭크' 개발",
+   "outlet": "AI타임스",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218965",
+   "title": "엔비디아, AI 칩 노린 범죄조직의 '10만달러 뇌물' 의혹 조사",
+   "outlet": "AI타임스",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218953",
+   "title": "앤트로픽, 클로드로 PC·스마트폰 정보 수집...논란 일자 중단",
+   "outlet": "AI타임스",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://biz.heraldcorp.com/article/10983438",
+   "title": "광진구, 생성형 AI 영상으로 통합돌봄 성과 담아…서울시 우수상 수상",
+   "outlet": "헤럴드경제",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-30-px-에이전트-앱을-일마다-나눠-쓰는-사람들",
+   "title": "[공공AX 네트워크] 에이전트 앱을 일마다 나눠 쓰는 사람들",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-30-px-AI-영상에서-도구보다-먼저-꼽힌-기획과-이야기",
+   "title": "[공공AX 네트워크] AI 영상에서 도구보다 먼저 꼽힌 기획과 이야기",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-30-cross-초기화를-쫓느라-쉴-틈이-줄었다는-세-방의-연말",
+   "title": "[3개 방 공통] 초기화를 쫓느라 쉴 틈이 줄었다는 세 방의 연말",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-30-cross-직접-만든-연하장과-복약-사이트를-나누는-연말",
+   "title": "[공공AX 네트워크·에이전트코리아] 직접 만든 연하장과 복약 사이트를 나누는 연말",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-30-cross-아끼려던-로컬-AI가-장비값과-한국어에서-걸린-하루",
+   "title": "[에이전트코리아·공공AX 네트워크] 아끼려던 로컬 AI가 장비값과 한국어에서 걸린 하루",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132022",
    "title": "행안부, 12월 24일(목) ‘공공기관 AI 활용 서비스’ 전수조사 결과 발표",
