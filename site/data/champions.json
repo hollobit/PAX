@@ -9355,6 +9355,12 @@
    "title": "서울시 데이터·AI 실무 길라잡이 — 공무원 데이터 분석·생성형 AI 활용 안내서를 PDF·HWPX와 AI용 마크다운으로 공개",
    "org": "서울특별시",
    "url": "https://data.seoul.go.kr/dataList/OA-23140/F/1/datasetView.do"
+  },
+  {
+   "id": "782f21871c26268f",
+   "title": "새해 퍼즐 연하장 — 흩어진 조각을 맞추면 열리는 브라우저 퍼즐 카드, 받는 사람·문구를 넣어 링크로 보낸다",
+   "org": "리퍼런스HRD(민간)",
+   "url": "https://newyear-puzzle-card.vercel.app/"
   }
  ]
 }

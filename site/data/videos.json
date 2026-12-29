@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-29T06:39:29Z",
- "count": 218,
+ "updated_at": "2026-12-29T14:36:49Z",
+ "count": 220,
  "videos": [
+  {
+   "id": "nyrTpF1egbw",
+   "title": "우리 AI 챔피언은 연탄입니다 | 연탄의 온기로 자란 공무원 이야기",
+   "channel": "삽질말고 AI",
+   "url": "https://www.youtube.com/watch?v=nyrTpF1egbw",
+   "thumb": "https://i.ytimg.com/vi/nyrTpF1egbw/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "j0ynd_ZSmXE",
    "title": "AI가 그려 준 다리를 건너다 떨어졌다: 대사 없는 애니 「실패」",
@@ -34,6 +47,19 @@
    "channel": "대한민국 AI 광고 대상",
    "url": "https://www.youtube.com/watch?v=W2FEm4Pe9yI",
    "thumb": "https://i.ytimg.com/vi/W2FEm4Pe9yI/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "BC8X2LWZ4Zc",
+   "title": "AI 안경은 청각장애인에게 진짜 도움이 될까?",
+   "channel": "괴짜TV",
+   "url": "https://www.youtube.com/watch?v=BC8X2LWZ4Zc",
+   "thumb": "https://i.ytimg.com/vi/BC8X2LWZ4Zc/mqdefault.jpg",
    "shares": 1,
    "first_shared": "2026-12-29",
    "last_shared": "2026-12-29",

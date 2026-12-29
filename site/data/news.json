@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T06:39:33Z",
- "count": 2179,
+ "updated_at": "2026-12-29T14:36:51Z",
+ "count": 2180,
  "articles": [
   {
    "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132022",
@@ -176,6 +176,19 @@
    "title": "SK브로드밴드 B tv로 본 올해 시청 트렌드…고화질·정주행·AI 검색",
    "outlet": "이코노미사이언스",
    "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-29",
+   "last_shared": "2026-12-29",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitalfocus.news/news/articleView.html?idxno=26668",
+   "title": "구글 안티그래비티 모바일 앱 출시, 안드로이드·iOS 모두 지원",
+   "outlet": "디지털포커스",
+   "published": "2026-12-22",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-29",
