@@ -2,25 +2,25 @@
  "generated_at": "2026-12-30",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 853,
+ "total_cases": 854,
  "total_champions": 311,
  "community": {
-  "members": 3339,
-  "kakao_week": 2317,
-  "kakao_total_observed": 93112,
+  "members": 3344,
+  "kakao_week": 2454,
+  "kakao_total_observed": 93249,
   "threads_observed": 500
  },
  "certified_champions": 5,
- "unattributed_cases": 254,
+ "unattributed_cases": 255,
  "ax_distribution": {
-  "AI-Ready": 532,
+  "AI-Ready": 533,
   "AI-Enabled": 272,
   "AX 단계 외": 44,
   "AI-First": 5
  },
  "c_axis_mean": 0.95,
  "p_distribution": {
-  "P0": 247,
+  "P0": 248,
   "P1": 572,
   "P2": 34
  },
@@ -30,7 +30,7 @@
   "해외 오픈웨이트(로컬)": 39,
   "혼합": 24,
   "해외 상용 API": 87,
-  "모델 중립(BYO)": 129,
+  "모델 중립(BYO)": 130,
   "국산 독자모델": 11,
   "미상": 55,
   "국산 오픈웨이트": 1
@@ -1199,7 +1199,7 @@
     "specified": 66
    },
    "모델 중립(BYO)": {
-    "n": 129,
+    "n": 130,
     "specified": 17
    },
    "국산 독자모델": {
@@ -2557,7 +2557,7 @@
  "mcp_cases": 117,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 771,
+  "미확인": 772,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,

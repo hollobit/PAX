@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T06:38:23Z",
- "count": 222,
+ "updated_at": "2026-12-30T14:35:59Z",
+ "count": 224,
  "videos": [
   {
    "id": "vqRuJs0GZNg",
@@ -16,11 +16,37 @@
    ]
   },
   {
+   "id": "W2RIgqcZhag",
+   "title": "블렌더로 아바타를 만들어서 유튜브를 대신하게 했습니다. 클로드 구글GNM 블렌더 비법공개",
+   "channel": "Alex AI",
+   "url": "https://www.youtube.com/watch?v=W2RIgqcZhag",
+   "thumb": "https://i.ytimg.com/vi/W2RIgqcZhag/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "id": "SBf-4J1kzoU",
    "title": "AI의 헌법은 왜 돌아가신 부모의 편지일까 | 앤트로픽 평전 6화",
    "channel": "지방자치혁신뉴스",
    "url": "https://www.youtube.com/watch?v=SBf-4J1kzoU",
    "thumb": "https://i.ytimg.com/vi/SBf-4J1kzoU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "QpmWUCmNBwY",
+   "title": "[한글자막] 해커, 구글 제미나이(Gemini) AI 코드를 훔치다",
+   "channel": "PunkAI",
+   "url": "https://www.youtube.com/watch?v=QpmWUCmNBwY",
+   "thumb": "https://i.ytimg.com/vi/QpmWUCmNBwY/mqdefault.jpg",
    "shares": 1,
    "first_shared": "2026-12-30",
    "last_shared": "2026-12-30",

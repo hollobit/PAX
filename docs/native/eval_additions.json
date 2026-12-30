@@ -21922,5 +21922,33 @@
   "id": "b8420ecae183797b",
   "org": "개발 커뮤니티",
   "title": "문서 빠른검색(DocQuickSearch) — 폰 속 HWP·HWPX·PDF를 인터넷 권한 없이 본문까지 찾고 hwpx를 바로 여는 안드로이드 앱"
+ },
+ {
+  "m": "해당 없음",
+  "m_name": "비-MCP 사례",
+  "native_scope": "해당 없음",
+  "mcp_role": "Unknown/None",
+  "gate": "상위 관문 미충족/해당 없음",
+  "post_url": "",
+  "feedback": "미확인",
+  "ax_prev": "AI-Ready",
+  "ax": "AI-Ready",
+  "s": "S1",
+  "s_name": "Single tool",
+  "c": "C0",
+  "c_name": "기능 제공",
+  "status": "Published tool",
+  "scope": "External",
+  "risk": "R0 최소",
+  "human": "해당 없음",
+  "evidence": "E2 언론·기관 공식 확인",
+  "confidence": "높음",
+  "resilience": "미확인(1회성 데이터, 12월판)",
+  "service_url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=26537&bcIdx=30336&parentSeq=30336",
+  "rationale": "부처·전담기관이 공식 게시판에 낸 실무 안내서라 근거는 기관 공식이다. 게시 페이지와 PDF·마크다운 첨부가 있는 것을 확인했다. 도구가 아닌 문서라 실행 단계는 판단하지 않고 서울시 안내서와 같은 기준으로 평가했다.",
+  "no": 856,
+  "id": "ff6049f112d62f43",
+  "org": "과학기술정보통신부·NIA",
+  "title": "AI 데이터 구축·활용 가이드 — 학습용·검색증강(RAG)·에이전틱 데이터의 구축부터 품질관리·AI허브 개방까지 담은 안내서, 마크다운판 함께 공개"
  }
 ]

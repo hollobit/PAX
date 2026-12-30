@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T15:36:51+09:00",
+ "updated_at": "2026-12-30T23:35:12+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -25225,6 +25225,30 @@
    "license_source": "github",
    "license_checked": "2026-12-30",
    "thumb_v": 1798612693
+  },
+  {
+   "runtime_env": "브라우저만",
+   "model_dependency": "모델 중립(BYO)",
+   "case_class": "기관 공식",
+   "summary": "과기정통부와 NIA가 AI 도입을 추진하는 관리자·실무자를 위해 데이터 전략 수립부터 구축, 품질관리, 활용·개방까지 전 생애주기 절차를 정리한 안내서다. 학습용·검색증강용·에이전틱 데이터의 구축 방법을 업무 시나리오로 설명하고, 품질 자가점검과 AI 기본법에 따른 AI허브 공유 절차를 담았다. PDF와 함께 AI에 넣기 쉬운 마크다운 파일로도 내려받을 수 있다.",
+   "source": "kakao",
+   "task_category": "데이터·통계",
+   "org": "과학기술정보통신부·NIA",
+   "date": "2026-12-29",
+   "title": "AI 데이터 구축·활용 가이드 — 학습용·검색증강(RAG)·에이전틱 데이터의 구축부터 품질관리·AI허브 개방까지 담은 안내서, 마크다운판 함께 공개",
+   "collected_at": "2026-12-30",
+   "link": "https://www.nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=26537&bcIdx=30336&parentSeq=30336",
+   "org_type": "중앙행정기관",
+   "tags": [
+    "AI 데이터",
+    "RAG",
+    "데이터 품질",
+    "실무 안내서",
+    "마크다운"
+   ],
+   "network_req": "인터넷 필수",
+   "id": "ff6049f112d62f43",
+   "thumb_v": 1798641379
   }
  ]
 }

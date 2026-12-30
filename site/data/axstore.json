@@ -13,9 +13,9 @@
   "private": 1549,
   "total": 2552
  },
- "listed": 837,
+ "listed": 838,
  "in_pax": 373,
- "not_in_pax": 464,
+ "not_in_pax": 465,
  "pax_with_axstore": 371,
  "pax_from_axstore": 82,
  "fields": [
@@ -71,7 +71,7 @@
   },
   {
    "field": "업무자동화",
-   "listed": 1,
+   "listed": 2,
    "in_pax": 0
   },
   {
@@ -162,6 +162,6 @@
   "인기": 181,
   "AI추천": 40,
   "눈에띔": 7,
-  "검토중": 5
+  "검토중": 6
  }
 }

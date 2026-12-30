@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T06:38:25Z",
- "count": 2214,
+ "updated_at": "2026-12-30T14:36:01Z",
+ "count": 2219,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261227011000004",
@@ -146,6 +146,19 @@
    ]
   },
   {
+   "url": "https://www.chosun.com/economy/tech_it/2026/12/30/FFTN3BIQYBC7VIFWDJE6WQYTNA",
+   "title": "[단독] 모두의AI, 답변 신뢰도 논란... 출처가 진짜 ‘나무위키’였다",
+   "outlet": "조선일보",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261229010011229",
    "title": "서산시, 직원 AI 아이디어로 행정 혁신…우수 제안 10건 선정",
    "outlet": "아시아투데이",
@@ -224,6 +237,32 @@
    ]
   },
   {
+   "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+   "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+   "outlet": "Vercel Knowledge Base",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://share.google/6Q6kUcxMrjGvdnxBp",
+   "title": "정보보안 공무원이 비인가 장비 무단 사용…서울시 ‘따릉이 사태’ 후 드러난 실태",
+   "outlet": "경향신문",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://morning.hk/en/story/a1072617-f112-4bc4-9936-e50f1aad82cb",
    "title": "Digital Policy Office Launches \"Smart Enterprise\" Digital Corporate Identity Platform",
    "outlet": "Morning.hk",
@@ -237,10 +276,36 @@
    ]
   },
   {
+   "url": "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261229_0003928318",
+   "title": "'스파이웨어' 뭇매 맞은 클로드…모바일서도 기기 정보 빼갔다",
+   "outlet": "뉴시스",
+   "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://mobile.newsis.com/view/NISX20261229_0003927707",
    "title": "청년 학자금 지원 자동심사·수소충전소 대기정보…체감형 서비스 선정",
    "outlet": "뉴시스",
    "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.etnews.com/20261230000092?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtzOjIzOiJodHRwczovL3d3dy5nb29nbGUuY29tLyI7czo3OiJmb3J3YXJkIjtzOjEzOiJ3ZWIgdG8gbW9iaWxlIjt9",
+   "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-30",
