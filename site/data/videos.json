@@ -1,7 +1,33 @@
 {
- "updated_at": "2026-12-29T14:36:49Z",
- "count": 220,
+ "updated_at": "2026-12-30T06:38:23Z",
+ "count": 222,
  "videos": [
+  {
+   "id": "vqRuJs0GZNg",
+   "title": "클로드의 영혼 문서, 무엇이 적혀 있었나 | 앤트로픽 평전 5화",
+   "channel": "지방자치혁신뉴스",
+   "url": "https://www.youtube.com/watch?v=vqRuJs0GZNg",
+   "thumb": "https://i.ytimg.com/vi/vqRuJs0GZNg/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "SBf-4J1kzoU",
+   "title": "AI의 헌법은 왜 돌아가신 부모의 편지일까 | 앤트로픽 평전 6화",
+   "channel": "지방자치혁신뉴스",
+   "url": "https://www.youtube.com/watch?v=SBf-4J1kzoU",
+   "thumb": "https://i.ytimg.com/vi/SBf-4J1kzoU/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "nyrTpF1egbw",
    "title": "우리 AI 챔피언은 연탄입니다 | 연탄의 온기로 자란 공무원 이야기",

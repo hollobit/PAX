@@ -1,5 +1,5 @@
 {
- "total": 310,
+ "total": 311,
  "champions": [
   {
    "id": "gitlab:118",
@@ -1998,6 +1998,29 @@
    "stats": {
     "case_count": 1,
     "top_ax": 1,
+    "stars": 0
+   }
+  },
+  {
+   "id": "github:hjw0000",
+   "name": "hjw0000",
+   "accounts": [
+    {
+     "platform": "github",
+     "id": "hjw0000",
+     "url": "https://github.com/hjw0000"
+    }
+   ],
+   "affiliation": null,
+   "category": "민간·커뮤니티",
+   "category_basis": "cases",
+   "cases": [
+    "4961ba922f1abc1c",
+    "b8420ecae183797b"
+   ],
+   "stats": {
+    "case_count": 2,
+    "top_ax": 2,
     "stars": 0
    }
   },

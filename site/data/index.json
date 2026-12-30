@@ -2,35 +2,35 @@
  "generated_at": "2026-12-30",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 851,
- "total_champions": 310,
+ "total_cases": 853,
+ "total_champions": 311,
  "community": {
-  "members": 3320,
-  "kakao_week": 2118,
-  "kakao_total_observed": 92913,
+  "members": 3339,
+  "kakao_week": 2317,
+  "kakao_total_observed": 93112,
   "threads_observed": 500
  },
  "certified_champions": 5,
  "unattributed_cases": 254,
  "ax_distribution": {
-  "AI-Ready": 531,
-  "AI-Enabled": 271,
+  "AI-Ready": 532,
+  "AI-Enabled": 272,
   "AX 단계 외": 44,
   "AI-First": 5
  },
  "c_axis_mean": 0.95,
  "p_distribution": {
   "P0": 247,
-  "P1": 570,
+  "P1": 572,
   "P2": 34
  },
  "model_dependency": {
   "미확인": 69,
-  "없음(비LLM)": 437,
+  "없음(비LLM)": 438,
   "해외 오픈웨이트(로컬)": 39,
   "혼합": 24,
   "해외 상용 API": 87,
-  "모델 중립(BYO)": 128,
+  "모델 중립(BYO)": 129,
   "국산 독자모델": 11,
   "미상": 55,
   "국산 오픈웨이트": 1
@@ -1183,7 +1183,7 @@
     "specified": 0
    },
    "없음(비LLM)": {
-    "n": 437,
+    "n": 438,
     "specified": 6
    },
    "해외 오픈웨이트(로컬)": {
@@ -1199,7 +1199,7 @@
     "specified": 66
    },
    "모델 중립(BYO)": {
-    "n": 128,
+    "n": 129,
     "specified": 17
    },
    "국산 독자모델": {
@@ -2549,7 +2549,7 @@
  "domestic_model_rate": 0.074,
  "local_model_rate": 0.247,
  "model_known": 162,
- "license_tagged": 525,
+ "license_tagged": 527,
  "license_stated_rate": 0.512,
  "gitlab_cases": 410,
  "gitlab_mirror_pairs": 50,
@@ -2557,7 +2557,7 @@
  "mcp_cases": 117,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 769,
+  "미확인": 771,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2667,7 +2667,7 @@
    ]
   },
   "github": {
-   "count": 226,
+   "count": 228,
    "starred": 224,
    "stars_sum": 1095101,
    "maintenance": {
@@ -2760,8 +2760,8 @@
   }
  },
  "license_distribution": {
-  "명시 없음": 256,
-  "MIT": 170,
+  "명시 없음": 257,
+  "MIT": 171,
   "Apache-2.0": 49,
   "Other": 26,
   "AGPL-3.0": 5,
@@ -2779,11 +2779,11 @@
  },
  "license_matrix": {
   "명시 없음": {
-   "github": 77,
+   "github": 78,
    "gitlab": 179
   },
   "MIT": {
-   "github": 102,
+   "github": 103,
    "gitlab": 67
   },
   "Apache-2.0": {
@@ -2845,8 +2845,8 @@
  },
  "license_by_source": {
   "github": {
-   "total": 211,
-   "stated": 154
+   "total": 213,
+   "stated": 155
   },
   "github-pages": {
    "total": 27,

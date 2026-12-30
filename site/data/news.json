@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T22:41:54Z",
- "count": 2209,
+ "updated_at": "2026-12-30T06:38:25Z",
+ "count": 2214,
  "articles": [
   {
    "url": "https://www.yna.co.kr/view/AKR20261227011000004",
@@ -33,6 +33,19 @@
    "title": "AI 비서 민원전화에 행정 현장 ‘비상’…공무원 노조 “자동 발신 즉각 차단하라”",
    "outlet": "한국NGO신문",
    "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mk.co.kr/news/society/12243206?hl=ko-KR",
+   "title": "분명 아는 얼굴이었는데…5360억원 넘게 털어간 北 해커들의 수법",
+   "outlet": "매일경제",
+   "published": "2026-12-26",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-30",
@@ -146,6 +159,19 @@
    ]
   },
   {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+   "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+   "outlet": "AI타임스",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.aitimes.com/news/articleView.html?idxno=218981",
    "title": "오픈AI, 챗GPT 대화창서 음악 전체 재생 추진...스포티파이 연동 확대",
    "outlet": "AI타임스",
@@ -224,6 +250,19 @@
    ]
   },
   {
+   "url": "https://m.coinreaders.com/266964?hl=ko-KR",
+   "title": "[코인리더스] 바이낸스 8조 원 사상 최대 해킹…테더·서클 3조 원 넘게 동결",
+   "outlet": "코인리더스",
+   "published": "2026-11-03",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://kimkj.com/en/ai-board-en?mod=document&uid=26498",
    "title": "AI Nightly Comprehensive Report, December 29, 2026",
    "outlet": "kimkj.com",
@@ -250,10 +289,36 @@
    ]
   },
   {
+   "url": "https://edu.jachinews.kr/interview",
+   "title": "웹툰으로 보는 작가 초실행관 인터뷰",
+   "outlet": "웹툰연수원",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://biz.heraldcorp.com/article/10983438",
    "title": "광진구, 생성형 AI 영상으로 통합돌봄 성과 담아…서울시 우수상 수상",
    "outlet": "헤럴드경제",
    "published": "2026-12-29",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-30",
+   "last_shared": "2026-12-30",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-30",
+   "title": "맥 없이 아이폰에서 앱 만들고 바로 테스트해요",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-12-30",

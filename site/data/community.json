@@ -2,10 +2,10 @@
  "generated_at": "2026-12-30",
  "note": "카카오 수치는 수집 아카이브 기반 관측치(공백 구간 과소 집계), Threads는 태그 검색 관측 누적",
  "kakao": {
-  "today": 41,
-  "week": 2118,
-  "month": 10948,
-  "total": 92913,
+  "today": 240,
+  "week": 2317,
+  "month": 11147,
+  "total": 93112,
   "observed_days": 147
  },
  "kakao_recent": [
@@ -91,11 +91,11 @@
   ],
   [
    "2026-12-30",
-   41
+   240
   ]
  ],
  "members": {
-  "latest": 3320,
+  "latest": 3339,
   "latest_date": "2026-12-30",
   "first": 1205,
   "first_date": "2026-08-22",
@@ -218,7 +218,7 @@
    ],
    [
     "2026-12-30",
-    3320
+    3339
    ]
   ]
  },
@@ -1101,9 +1101,9 @@
   },
   {
    "date": "2026-12-30",
-   "joins": 18,
-   "leaves": 0,
-   "cumulative": 3320
+   "joins": 44,
+   "leaves": 7,
+   "cumulative": 3339
   }
  ],
  "threads": {
