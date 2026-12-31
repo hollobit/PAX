@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T06:37:02Z",
- "count": 229,
+ "updated_at": "2026-12-31T14:36:27Z",
+ "count": 231,
  "videos": [
   {
    "id": "ut5drG4rH2o",
@@ -55,11 +55,37 @@
    ]
   },
   {
+   "id": "dCbUtl11vjM",
+   "title": "한국의 9조 원 AI 승부수, 일본과 영국은 어떻게 다를까?",
+   "channel": "Alex AI",
+   "url": "https://www.youtube.com/watch?v=dCbUtl11vjM",
+   "thumb": "https://i.ytimg.com/vi/dCbUtl11vjM/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "id": "AE4Ip3C4RGs",
    "title": "AI로 만든 영상이 왜 밋밋할까? 블렌더와 모션그래픽을 한 화면에 섞는 법",
    "channel": "Alex AI",
    "url": "https://www.youtube.com/watch?v=AE4Ip3C4RGs",
    "thumb": "https://i.ytimg.com/vi/AE4Ip3C4RGs/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "0kcKYqhi5QY",
+   "title": "2,500억 원 들인 AI인데 김치 기원이 '중국이라고?' / KNN",
+   "channel": "KNN NEWS",
+   "url": "https://www.youtube.com/watch?v=0kcKYqhi5QY",
+   "thumb": "https://i.ytimg.com/vi/0kcKYqhi5QY/mqdefault.jpg",
    "shares": 1,
    "first_shared": "2026-12-31",
    "last_shared": "2026-12-31",

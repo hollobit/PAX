@@ -21978,5 +21978,33 @@
   "id": "4c46f95d588e7d75",
   "org": "서울대학교병원(보건의료인 직무교육)",
   "title": "NICU 인계 요약 생성·근거 검증 에이전트 — 신생아중환자실 기록으로 인계 요약을 쓰고 문장마다 원자료 근거를 대조하는 파이프라인"
+ },
+ {
+  "ax_prev": "AI-Ready",
+  "ax": "AI-Ready",
+  "s": "S2",
+  "s_name": "Tool bundle",
+  "c": "C1",
+  "c_name": "결과 제공",
+  "m": "해당 없음",
+  "m_name": "비-MCP 사례",
+  "native_scope": "해당 없음",
+  "status": "Live service",
+  "scope": "External",
+  "mcp_role": "Unknown/None",
+  "risk": "R1 낮음",
+  "human": "H2 Human-in-the-loop",
+  "evidence": "E1 화면·서비스 확인",
+  "confidence": "중간",
+  "gate": "상위 관문 미충족/해당 없음",
+  "feedback": "미확인",
+  "resilience": "미확인(개인 운영 사이트)",
+  "post_url": "",
+  "service_url": "https://ghnote.net/note/?type=practice",
+  "rationale": "업무노트·감사사례·AI 검색·엑셀/한글 도구를 묶은 사이트라 S2, 절차 안내를 주는 수준이라 C1이다. 공개 페이지에서 실무 설명 36건·화면 실습 40건 목록을 확인했다. AI 검색 메뉴의 모델은 확인하지 못했다.",
+  "no": 858,
+  "id": "458e4dd19908e25e",
+  "org": "공직 현장(교육행정 개인 개발)",
+  "title": "교행노트 — 급여·세출·계약·교데통 등 교육행정 업무를 화면 따라하기 실습과 개념노트로 묶은 업무 바인더"
  }
 ]
