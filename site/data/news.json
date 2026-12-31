@@ -1,7 +1,85 @@
 {
- "updated_at": "2026-12-31T06:38:09Z",
- "count": 2248,
+ "updated_at": "2026-12-31T22:37:22Z",
+ "count": 2255,
  "articles": [
+  {
+   "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504419",
+   "title": "라이트스피드 스튜디오, AI 기반 3D 모델 제작 효율 크게 향상",
+   "outlet": "스페셜타임스",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=412033",
+   "title": "NIA, ‘2027년 12대 AI·디지털 트렌드’ 발표…AI 활용 성과·신뢰성 주목",
+   "outlet": "테크월드",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726729",
+   "title": "NIA \"내년 AI 투자, 규모보다 성과…에이전트 신뢰 확보 관건\"",
+   "outlet": "디지털투데이 (DigitalToday)",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bloter.net/news/articleView.html?idxno=683009",
+   "title": "월가, 새해 증시 엇갈린 전망 제시…AI 수익성·금리·정치 변수",
+   "outlet": "블로터",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219062",
+   "title": "오라클, 오픈AI 자체 칩 구매에 21조원 대출 확보...브로드컴, 엔비디아 압박",
+   "outlet": "AI타임스",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219057",
+   "title": "카카오, AI 에이전트 안전 기준 강화...AI·기술윤리 보고서 발간",
+   "outlet": "AI타임스",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.ysk.hk/en/news/2772/us-house-energy-and-commerce-committee-official-29-december-announcement-of-a-9-february-2027-ai-hearing-incoming-chair-pallone-says-the-committee-will-hear-from-leaders-of-frontie",
    "title": "US House Energy and Commerce Committee / Official: 29 December announcement of a 9 February 2027 AI hearing — incoming chair Pallone says the committee will hea",
@@ -18987,6 +19065,19 @@
    "title": "서울시와 해외 지자체, AI·도시로봇 기반 과학기술 협력 추진",
    "outlet": "에너지뉴스",
    "published": "2026-10-04",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-10-05",
+   "last_shared": "2026-10-05",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://share.google/QML1IvUeF8CLmM4Hb",
+   "title": "[단독] 정부 AI 챔피언 267명 키웠는데…10명 중 4명은 ‘일반 업무’",
+   "outlet": "세계일보",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2026-10-05",
