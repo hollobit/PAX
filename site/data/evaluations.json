@@ -1,6 +1,6 @@
 {
- "evaluated_at": "2026-12-30",
- "total": 854,
+ "evaluated_at": "2026-12-31",
+ "total": 855,
  "cases": [
   {
    "no": 1,
@@ -28181,6 +28181,39 @@
    "tool_type": "플랫폼·포털",
    "audience": "G2C 공개",
    "p": "P0 읽기 전용(잠정)",
+   "approval_gate": "미확인",
+   "audit_log": "미확인"
+  },
+  {
+   "no": 857,
+   "id": "4c46f95d588e7d75",
+   "org": "서울대학교병원(보건의료인 직무교육)",
+   "title": "NICU 인계 요약 생성·근거 검증 에이전트 — 신생아중환자실 기록으로 인계 요약을 쓰고 문장마다 원자료 근거를 대조하는 파이프라인",
+   "ax_prev": "AI-Enabled",
+   "ax": "AI-Enabled",
+   "s": "S2",
+   "s_name": "Tool bundle",
+   "c": "C2",
+   "c_name": "부분 완결",
+   "m": "해당 없음",
+   "m_name": "비-MCP 사례",
+   "native_scope": "해당 없음",
+   "status": "Prototype",
+   "scope": "Internal",
+   "mcp_role": "Unknown/None",
+   "risk": "R2 보통(환자 임상기록 — 합성·연구용 데이터로 시험)",
+   "human": "H2 Human-in-the-loop",
+   "evidence": "E1 코드·도구 확인",
+   "confidence": "중간",
+   "gate": "상위 관문 미충족/해당 없음",
+   "rationale": "생성·검증·감사 로그를 묶은 파이프라인이라 S2이며, 요약 생성과 근거 검증까지 이어지므로 C2로 봤다. 저장소 코드와 커밋 기록, 합성 데이터 생성 스크립트를 확인했다. 실제 병동에 쓰인 근거는 없어 시제품으로 둔다.",
+   "feedback": "미확인",
+   "resilience": "미확인(라이선스 표기 없음, 2026-10 이후 커밋 없음)",
+   "post_url": "",
+   "service_url": "https://github.com/Aro18161/KCD2026-model",
+   "tool_type": "AI 스킬·에이전트",
+   "audience": "G2E 공직 내부",
+   "p": "P1 산출물 생성(잠정)",
    "approval_gate": "미확인",
    "audit_log": "미확인"
   }

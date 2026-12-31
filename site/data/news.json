@@ -1,7 +1,384 @@
 {
- "updated_at": "2026-12-30T14:36:01Z",
- "count": 2219,
+ "updated_at": "2026-12-31T06:38:09Z",
+ "count": 2248,
  "articles": [
+  {
+   "url": "https://www.ysk.hk/en/news/2772/us-house-energy-and-commerce-committee-official-29-december-announcement-of-a-9-february-2027-ai-hearing-incoming-chair-pallone-says-the-committee-will-hear-from-leaders-of-frontie",
+   "title": "US House Energy and Commerce Committee / Official: 29 December announcement of a 9 February 2027 AI hearing — incoming chair Pallone says the committee will hea",
+   "outlet": "YSK Limited",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.tribuneindia.com/news/business/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/amp",
+   "title": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
+   "outlet": "The Tribune",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.thehindubusinessline.com/info-tech/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/article71872245.ece",
+   "title": "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
+   "outlet": "BusinessLine",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158802",
+   "title": "더존비즈온-포스코DX, 제조 현장과 ERP 잇는다...AI 공동사업 추진",
+   "outlet": "테크M",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.techm.kr/news/articleView.html?idxno=158782",
+   "title": "카카오뱅크 AI, 이용자 700만명 돌파...이체부터 자산관리까지 '척척'",
+   "outlet": "테크M",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mt.co.kr/policy/2026/12/30/2026123014540185920",
+   "title": "양주시, AI로 행정업무 혁신 속도…2027년부터 본격 운영",
+   "outlet": "머니투데이",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=132211",
+   "title": "지방정부 행정 대전환, ‘차세대 지방행정공통시스템’ 구축 본격 시동",
+   "outlet": "행정안전부",
+   "published": "",
+   "kind": "보도자료",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.mk.co.kr/en/business/12246119",
+   "title": "Cognitum Tax Appeals AI Pilot Named South Korean Public AI Transformation Best Practice - MK",
+   "outlet": "매일경제",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.livelaw.in/amp/high-court/delhi-high-court/judge-in-the-loop-is-mandatory-delhi-high-court-says-judges-cannot-abdicate-responsibility-of-verifying-ai-assisted-judgments-564389",
+   "title": "'Judge-In-The-Loop Is Mandatory': Delhi High Court Says Judges Cannot Abdicate Responsibility Of Verifying AI-Assisted Judgments",
+   "outlet": "Live Law",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096122",
+   "title": "AI가 민원 서류 누락 확인…행안부, 지방행정 시스템 개편에 1527억 원",
+   "outlet": "경북일보",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979038",
+   "title": "AI비서 반복·장시간 전화 땐 상담 종료…공공분야 응대 기준 마련",
+   "outlet": "정책브리핑",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.itdaily.kr/news/articleView.html?idxno=244053",
+   "title": "구글 AI 테스트 환경 뚫렸다…‘제미나이 4’ 모델 2종 코드 유출",
+   "outlet": "아이티데일리",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309578",
+   "title": "[현장] 김형철 NIA 원장 \"AI 네트워크, 통신 수단 넘어 스스로 판단하는 시대\"",
+   "outlet": "파이낸셜포스트",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261230000464",
+   "title": "포티투마루, 병무청 등 6개 공공기관 AX 지원…구독형 반복 매출 확대",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20261230000322",
+   "title": "전국 지방행정 시스템 20년 만에 대수술…AI·클라우드 입힌다",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.ddaily.co.kr/page/view/2026123014095473284",
+   "title": "포티투마루, 병무청 등 공공기관 6곳 AI 사업 지원&hellip; 구독형 매출 확대",
+   "outlet": "디지털데일리",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bankingnewsai.com/issues/2026-12-30/eu-publishes-first-harmonised-ai-act-standard",
+   "title": "EU publishes first harmonised AI Act standard, EN 18286, in Official Journal",
+   "outlet": "BankingNewsAI",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.arabnews.com/saudi-arabia/saudi-entities-win-digital-government-awards-3018279",
+   "title": "Saudi entities win digital government awards",
+   "outlet": "arabnews.com",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43489",
+   "title": "퍼펙트, 챗GPT에 뷰티·패션 AI 에이전트 탑재…추천부터 가상 체험·사진 보정까지",
+   "outlet": "인공지능신문",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.etnews.com/20261231000094?obj=Tzo4OiJzdGRDbGFzcyI6Mjp7czo3OiJyZWZlcmVyIjtzOjIzOiJodHRwczovL3d3dy5nb29nbGUuY29tLyI7czo3OiJmb3J3YXJkIjtzOjEzOiJ3ZWIgdG8gbW9iaWxlIjt9",
+   "title": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://m.etnews.com/20261230000450",
+   "title": "연구·행정 돕는 'AI 동료' 원자력연에...출연연 최초로 온프레미스 AI 에이전트 통합 플랫폼 구축",
+   "outlet": "미래를 보는 신문 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://ksgc.co.kr/press/156796076",
+   "title": "글로벌 최상위 AI 개발부터 R&D 성과 창출까지, '대체불가 대한민국' 실현에 속도 — 과학기술정보통신부",
+   "outlet": "정책보도뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://headlinesxtra.com/2026/12/30/five-democratic-governors-propose-joint-ai-safety-rules-as-states-press-for-stronger-oversight",
+   "title": "Five Democratic Governors Propose Joint AI Safety Rules as States Press for Stronger Oversight",
+   "outlet": "HeadlinesXtra",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2026-12-31",
+   "title": "교환·환불과 예약 변경 맡는 AI 비서 ‘모모’ 내년 1월 출시 예정",
+   "outlet": "Mrbaeksang",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-31-px-AI가-건-전화를-상담사가-끊어도-된다는-지침",
+   "title": "[공공AX 네트워크] AI가 건 전화를 상담사가 끊어도 된다는 지침",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-31-cross-회사-자료와-AI-사이에서-보안을-묻는-두-방",
+   "title": "[에이전트코리아·공공AX 네트워크] 회사 자료와 AI 사이에서 보안을 묻는 두 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-31-cross-한-해를-돌아보는-방과-2027년을-그려-본-방",
+   "title": "[더배러·공공AX 네트워크] 한 해를 돌아보는 방과 2027년을 그려 본 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-31-cross-마지막-초기화-뒤-사용량-아끼는-법을-찾은-세-방",
+   "title": "[3개 방 공통] 마지막이라는 초기화 뒤 사용량을 이야기한 세 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2026-12-31-cross-구글-모델-코드-유출-소식에-두-방이-붙인-다른-걱정",
+   "title": "[에이전트코리아·공공AX 네트워크] 구글 모델 코드 유출 소식에 두 방이 붙인 다른 걱정",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.yna.co.kr/view/AKR20261227011000004",
    "title": "녹음 풀고 조서 질문 추천…경찰 '수사지원 AI 2.0' 가동",

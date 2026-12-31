@@ -1,5 +1,5 @@
 {
- "total": 311,
+ "total": 312,
  "champions": [
   {
    "id": "gitlab:118",
@@ -5742,6 +5742,28 @@
    "category_basis": "affiliation",
    "cases": [
     "fae2a34ec3dfd6e0"
+   ],
+   "stats": {
+    "case_count": 1,
+    "top_ax": 2,
+    "stars": 0
+   }
+  },
+  {
+   "id": "github:Aro18161",
+   "name": "신동민",
+   "accounts": [
+    {
+     "platform": "github",
+     "id": "Aro18161",
+     "url": "https://github.com/Aro18161"
+    }
+   ],
+   "affiliation": null,
+   "category": "공직(소속 미상)",
+   "category_basis": "cases",
+   "cases": [
+    "4c46f95d588e7d75"
    ],
    "stats": {
     "case_count": 1,

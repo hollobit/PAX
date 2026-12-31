@@ -1,7 +1,72 @@
 {
- "updated_at": "2026-12-30T14:35:59Z",
- "count": 224,
+ "updated_at": "2026-12-31T06:37:02Z",
+ "count": 229,
  "videos": [
+  {
+   "id": "ut5drG4rH2o",
+   "title": "[AI Agent 시연영상] 환자 맞춤형 수혈 적정성 판단 지원 시스템(T-SAFE)",
+   "channel": "한국보건복지인재원, KOHI",
+   "url": "https://www.youtube.com/watch?v=ut5drG4rH2o",
+   "thumb": "https://i.ytimg.com/vi/ut5drG4rH2o/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "uLEgoy5F72g",
+   "title": "[AI Agent 시연영상] AI 기반 건강검진 통합 운영 및 CRM 상담지원 서비스",
+   "channel": "한국보건복지인재원, KOHI",
+   "url": "https://www.youtube.com/watch?v=uLEgoy5F72g",
+   "thumb": "https://i.ytimg.com/vi/uLEgoy5F72g/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "qnRKhRVdIfc",
+   "title": "[AI Agent 시연영상] Statistics Skill 기반 통계 보고서 자동화 플랫폼",
+   "channel": "한국보건복지인재원, KOHI",
+   "url": "https://www.youtube.com/watch?v=qnRKhRVdIfc",
+   "thumb": "https://i.ytimg.com/vi/qnRKhRVdIfc/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "hH5ouldwvxI",
+   "title": "[AI Agent 시연영상] NICU 인계 요약 생성·근거 검증 AI 에이전트",
+   "channel": "한국보건복지인재원, KOHI",
+   "url": "https://www.youtube.com/watch?v=hH5ouldwvxI",
+   "thumb": "https://i.ytimg.com/vi/hH5ouldwvxI/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "AE4Ip3C4RGs",
+   "title": "AI로 만든 영상이 왜 밋밋할까? 블렌더와 모션그래픽을 한 화면에 섞는 법",
+   "channel": "Alex AI",
+   "url": "https://www.youtube.com/watch?v=AE4Ip3C4RGs",
+   "thumb": "https://i.ytimg.com/vi/AE4Ip3C4RGs/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2026-12-31",
+   "last_shared": "2026-12-31",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "vqRuJs0GZNg",
    "title": "클로드의 영혼 문서, 무엇이 적혀 있었나 | 앤트로픽 평전 5화",

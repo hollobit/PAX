@@ -3,15 +3,15 @@
   "name": "AX혁신 스토어",
   "url": "https://axstore.aigov.go.kr/",
   "api": "https://axstore.aigov.go.kr/api/projects",
-  "store_synced_at": "2026-12-30T06:30:09.239Z",
-  "snapshot": "projects-2026-12-30.json",
+  "store_synced_at": "2026-12-31T06:30:36.328Z",
+  "snapshot": "projects-2026-12-31.json",
   "note": "스토어 공개 조회 API 기준. 기관명은 스토어 등록 정보에서 기관 부분만 표시."
  },
  "repo_counts": {
   "public": 836,
   "internal": 167,
-  "private": 1549,
-  "total": 2552
+  "private": 1550,
+  "total": 2553
  },
  "listed": 838,
  "in_pax": 373,
@@ -158,10 +158,10 @@
   }
  ],
  "status": {
-  "탐색중": 646,
+  "탐색중": 645,
   "인기": 181,
-  "AI추천": 40,
-  "눈에띔": 7,
+  "AI추천": 41,
+  "눈에띔": 8,
   "검토중": 6
  }
 }

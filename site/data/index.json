@@ -1,27 +1,27 @@
 {
- "generated_at": "2026-12-30",
+ "generated_at": "2026-12-31",
  "quarter": "2026Q4",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 854,
- "total_champions": 311,
+ "total_cases": 855,
+ "total_champions": 312,
  "community": {
-  "members": 3344,
-  "kakao_week": 2454,
-  "kakao_total_observed": 93249,
+  "members": 3352,
+  "kakao_week": 2326,
+  "kakao_total_observed": 93535,
   "threads_observed": 500
  },
  "certified_champions": 5,
  "unattributed_cases": 255,
  "ax_distribution": {
   "AI-Ready": 533,
-  "AI-Enabled": 272,
+  "AI-Enabled": 273,
   "AX 단계 외": 44,
   "AI-First": 5
  },
  "c_axis_mean": 0.95,
  "p_distribution": {
   "P0": 248,
-  "P1": 572,
+  "P1": 573,
   "P2": 34
  },
  "model_dependency": {
@@ -30,7 +30,7 @@
   "해외 오픈웨이트(로컬)": 39,
   "혼합": 24,
   "해외 상용 API": 87,
-  "모델 중립(BYO)": 130,
+  "모델 중립(BYO)": 131,
   "국산 독자모델": 11,
   "미상": 55,
   "국산 오픈웨이트": 1
@@ -1199,7 +1199,7 @@
     "specified": 66
    },
    "모델 중립(BYO)": {
-    "n": 130,
+    "n": 131,
     "specified": 17
    },
    "국산 독자모델": {
@@ -2549,15 +2549,15 @@
  "domestic_model_rate": 0.074,
  "local_model_rate": 0.247,
  "model_known": 162,
- "license_tagged": 527,
- "license_stated_rate": 0.512,
+ "license_tagged": 528,
+ "license_stated_rate": 0.511,
  "gitlab_cases": 410,
  "gitlab_mirror_pairs": 50,
  "gitlab_open_rate": 0.122,
  "mcp_cases": 117,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 772,
+  "미확인": 773,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2667,7 +2667,7 @@
    ]
   },
   "github": {
-   "count": 228,
+   "count": 229,
    "starred": 224,
    "stars_sum": 1095101,
    "maintenance": {
@@ -2760,7 +2760,7 @@
   }
  },
  "license_distribution": {
-  "명시 없음": 257,
+  "명시 없음": 258,
   "MIT": 171,
   "Apache-2.0": 49,
   "Other": 26,
@@ -2779,7 +2779,7 @@
  },
  "license_matrix": {
   "명시 없음": {
-   "github": 78,
+   "github": 79,
    "gitlab": 179
   },
   "MIT": {
@@ -2845,7 +2845,7 @@
  },
  "license_by_source": {
   "github": {
-   "total": 213,
+   "total": 214,
    "stated": 155
   },
   "github-pages": {
