@@ -2,35 +2,35 @@
  "generated_at": "2027-01-01",
  "quarter": "2027Q1",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 857,
+ "total_cases": 862,
  "total_champions": 312,
  "community": {
-  "members": 3358,
-  "kakao_week": 2246,
-  "kakao_total_observed": 93838,
+  "members": 3361,
+  "kakao_week": 2481,
+  "kakao_total_observed": 94073,
   "threads_observed": 500
  },
  "certified_champions": 5,
- "unattributed_cases": 257,
+ "unattributed_cases": 261,
  "ax_distribution": {
-  "AI-Ready": 535,
-  "AI-Enabled": 273,
+  "AI-Ready": 539,
+  "AI-Enabled": 274,
   "AX 단계 외": 44,
   "AI-First": 5
  },
  "c_axis_mean": 0.95,
  "p_distribution": {
-  "P0": 249,
-  "P1": 574,
-  "P2": 34
+  "P0": 250,
+  "P1": 577,
+  "P2": 35
  },
  "model_dependency": {
   "미확인": 69,
-  "없음(비LLM)": 438,
+  "없음(비LLM)": 442,
   "해외 오픈웨이트(로컬)": 39,
   "혼합": 24,
   "해외 상용 API": 87,
-  "모델 중립(BYO)": 132,
+  "모델 중립(BYO)": 133,
   "국산 독자모델": 11,
   "미상": 56,
   "국산 오픈웨이트": 1
@@ -1183,7 +1183,7 @@
     "specified": 0
    },
    "없음(비LLM)": {
-    "n": 438,
+    "n": 442,
     "specified": 6
    },
    "해외 오픈웨이트(로컬)": {
@@ -1199,7 +1199,7 @@
     "specified": 66
    },
    "모델 중립(BYO)": {
-    "n": 132,
+    "n": 133,
     "specified": 17
    },
    "국산 독자모델": {
@@ -2549,15 +2549,15 @@
  "domestic_model_rate": 0.074,
  "local_model_rate": 0.247,
  "model_known": 162,
- "license_tagged": 528,
- "license_stated_rate": 0.511,
+ "license_tagged": 529,
+ "license_stated_rate": 0.51,
  "gitlab_cases": 410,
  "gitlab_mirror_pairs": 51,
  "gitlab_open_rate": 0.124,
- "mcp_cases": 117,
+ "mcp_cases": 118,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 775,
+  "미확인": 780,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2565,7 +2565,7 @@
  },
  "unknown_rates": {
   "approval_gate": 1.0,
-  "feedback": 0.831
+  "feedback": 0.832
  },
  "maintenance_distribution": {
   "활발": 297,
@@ -2760,7 +2760,7 @@
   }
  },
  "license_distribution": {
-  "명시 없음": 258,
+  "명시 없음": 259,
   "MIT": 171,
   "Apache-2.0": 49,
   "Other": 26,
@@ -2779,7 +2779,7 @@
  },
  "license_matrix": {
   "명시 없음": {
-   "github": 79,
+   "github": 80,
    "gitlab": 179
   },
   "MIT": {
@@ -2849,7 +2849,7 @@
    "stated": 155
   },
   "github-pages": {
-   "total": 27,
+   "total": 28,
    "stated": 7
   },
   "gitlab": {
@@ -2858,12 +2858,12 @@
   }
  },
  "mcp_stats": {
-  "total": 117,
+  "total": 118,
   "official": 4,
   "unofficial": 56,
   "roles": {
    "Planned": 1,
-   "Server": 102,
+   "Server": 103,
    "Client/Host": 7,
    "Unknown/None": 7
   },
@@ -2871,7 +2871,7 @@
    "C0": 70,
    "C2": 12,
    "C3": 1,
-   "C1": 34
+   "C1": 35
   },
   "maintenance": {
    "정체": 28,

@@ -1,12 +1,25 @@
 {
- "updated_at": "2027-01-01T06:36:15Z",
- "count": 2260,
+ "updated_at": "2027-01-01T14:38:41Z",
+ "count": 2268,
  "articles": [
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504419",
    "title": "라이트스피드 스튜디오, AI 기반 3D 모델 제작 효율 크게 향상",
    "outlet": "스페셜타임스",
    "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.hellodd.com/news/articleView.html?idxno=111064",
+   "title": "알파고 그 후, 대덕 AI 개척자들의 10년 \"함께 해 보자\" 커뮤니티 만들고 창업까지",
+   "outlet": "헬로디디",
+   "published": "2026-03-08",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2027-01-01",
@@ -120,6 +133,19 @@
    ]
   },
   {
+   "url": "https://share.google/zeFS0u4QA2LgjrM0S",
+   "title": "[단독]공무원 초과근무 인증, 1시간→2시간 완화...\"현장 불만 반영\"",
+   "outlet": "머니투데이",
+   "published": "2026-12-30",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8746771",
    "title": "[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
    "outlet": "KBS 뉴스",
@@ -137,6 +163,84 @@
    "title": "네이버 AI ‘버드’에 말하면 매장 쿠폰도 발급해 줘요",
    "outlet": "Mrbaeksang",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2027-01-01-px-프롬프트-요령보다-오래-남는다는-업무-경험",
+   "title": "[공공AX 네트워크] 프롬프트 요령보다 오래 남는다는 업무 경험",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2027-01-01-px-병원과-구조-현장에서-직접-만들어-본-AI-도구들",
+   "title": "[공공AX 네트워크] 병원과 구조 현장에서 직접 만들어 본 AI 도구들",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2027-01-01-cross-한글-문서와-토큰-사이에서-AI-요금제를-고르는-두-방",
+   "title": "[공공AX 네트워크·에이전트코리아] 한글 문서와 토큰 사이에서 AI 요금제를 고르는 두 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2027-01-01-cross-사과-글-다음-날-새해-첫-초기화를-맞은-두-방",
+   "title": "[에이전트코리아·공공AX 네트워크] 사과 글 다음 날 새해 첫 초기화를 맞은 두 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2027-01-01-cross-모델-유출-소문에-놀란-방과-가짜-글을-짚어-낸-방",
+   "title": "[에이전트코리아·공공AX 네트워크] 모델 유출 소문에 놀란 방과 가짜 글을 짚어 낸 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://akwiki.agentofu.com/article/2027-01-01-cross-개인정보가-새는-소식에-보안을-다시-챙긴-두-방",
+   "title": "[공공AX 네트워크·더배러] 개인정보가 새는 소식에 보안을 다시 챙긴 두 방",
+   "outlet": "akwiki.agentofu.com",
+   "published": "2027-01-01",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2027-01-01",

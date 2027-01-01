@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29",
+ "generated_at": "2027-01-01",
  "summary": {
-  "total": 117,
+  "total": 118,
   "counts": {
-   "주의": 89,
+   "주의": 90,
    "양호": 14,
    "부분 검증": 12,
    "미검증": 2
@@ -3016,6 +3016,32 @@
     "data_flow": {
      "verdict": "주의",
      "note": "의미 검색어는 OpenAI 임베딩 API로 전송되나 이용자 안내에는 뚜렷하지 않음. 호출 집계는 도구 이름·국가·응답 시간만 남기고 검색어·IP는 저장하지 않음 (근거: src/services/embeddings.ts:36, src/services/usage.ts:4-10)"
+    }
+   },
+   "dynamic": null,
+   "overall": "주의"
+  },
+  {
+   "case_id": "2dd76cef3aa0c9a4",
+   "title": "AI 2027 전망 MCP — Claude·ChatGPT 등에 주소 하나로 붙여 2027년 AI 전망 1,237건을 확률·근거·출처와 함께 묻는 읽기 전용 커넥터",
+   "stars": null,
+   "checked_at": "2027-01-01",
+   "axes": {
+    "permission_surface": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "secrets": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "supply_chain": {
+     "verdict": "해당 없음",
+     "note": "해당 없음(코드 비공개 — 원격 서비스)"
+    },
+    "hygiene": {
+     "verdict": "주의",
+     "note": "라이선스 명시 없음"
     }
    },
    "dynamic": null,

@@ -6961,6 +6961,7 @@
    "category": "공공기관",
    "category_basis": "affiliation",
    "cases": [
+    "2dd76cef3aa0c9a4",
     "240929fb7c290c6e",
     "7f3158c955cfb337",
     "f11c5798ed99989f",
@@ -6974,8 +6975,8 @@
     "7868cf416d6fe407"
    ],
    "stats": {
-    "case_count": 11,
-    "top_ax": 1,
+    "case_count": 12,
+    "top_ax": 2,
     "stars": 0
    }
   },
@@ -9436,6 +9437,30 @@
    "title": "데이터에서 출발하는 공공기관 AX 실행 안내서 — 데이터 현황 파악부터 진단·설계·거버넌스·예산까지 AX 추진을 6단계 절차로 정리",
    "org": "과학기술정보통신부·NIA",
    "url": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99835&bcIdx=30351&parentSeq=30351"
+  },
+  {
+   "id": "adfaa1b4b62cab75",
+   "title": "예산브리핑 — e호조 예산(안)을 사업별로 넘겨 보며 보충 자료를 이어 보고 메모하는 무료 iOS 앱",
+   "org": "양산시(공직 개인 개발)",
+   "url": "https://apps.apple.com/kr/app/id6851523158"
+  },
+  {
+   "id": "1b4467aff55c78bb",
+   "title": "트윈 세종 — 2007~2035년 세종시의 과거와 미래를 공공데이터·도시계획으로 그린 3D 디오라마 (테스트판)",
+   "org": "공직 현장(개인 개발)",
+   "url": "https://twinsejong.pages.dev/"
+  },
+  {
+   "id": "3bcf5570db04be1a",
+   "title": "한 번의 신호 — 119 구조견의 몸짓을 읽고 산과 계곡에서 조난자를 찾는 브라우저 3D 훈련 게임",
+   "org": "개인 개발자(민간)",
+   "url": "https://signal-k9.vercel.app/"
+  },
+  {
+   "id": "03998aa859b4ed85",
+   "title": "갈기: 야생 질주 — 야생동물을 골라 사막 협곡 코스를 달리는 Claude 아티팩트 3D 레이싱 게임",
+   "org": "개인 개발자(민간)",
+   "url": "https://claude.ai/artifact/7MW9DPP7N36VmePY63XrXg"
   }
  ]
 }

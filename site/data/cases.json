@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T15:35:25+09:00",
+ "updated_at": "2027-01-01T23:36:56+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -25324,6 +25324,127 @@
    "date": "2026-12-31",
    "id": "e632d41d95775b87",
    "thumb_v": 1798785390
+  },
+  {
+   "collected_at": "2027-01-01",
+   "org": "양산시(공직 개인 개발)",
+   "title": "예산브리핑 — e호조 예산(안)을 사업별로 넘겨 보며 보충 자료를 이어 보고 메모하는 무료 iOS 앱",
+   "region": "경남",
+   "summary": "e호조에서 출력한 예산(안)을 기준으로 사업별 보충 자료를 한 번에 이어서 확인하고, 사업마다 메모를 남기며 페이지를 바로 이동하게 해 주는 무료 iOS 앱이다. 현재는 양산시 예산 기준으로 만들어졌고, 다른 시군의 개인·예산팀과 함께 넓혀 가겠다며 공개했다. 애플 앱스토어에서 내려받는다.",
+   "org_type": "공직 개인",
+   "date": "2027-01-01",
+   "case_class": "개인 개발",
+   "case_url": "https://apps.apple.com/kr/app/id6851523158",
+   "model_dependency": "없음(비LLM)",
+   "task_category": "회계·정산",
+   "network_req": "인터넷 필수",
+   "source": "threads",
+   "link": "https://www.threads.com/post/Dhp_bWzkqrX",
+   "runtime_env": "설치 필요",
+   "tags": [
+    "예산",
+    "e호조",
+    "iOS 앱",
+    "예산 심의"
+   ],
+   "id": "adfaa1b4b62cab75",
+   "thumb_v": 1798814287
+  },
+  {
+   "network_req": "인터넷 필수",
+   "date": "2027-01-01",
+   "org": "공직 현장(개인 개발)",
+   "source": "kakao",
+   "runtime_env": "MCP·CLI 설정",
+   "tags": [
+    "MCP",
+    "전망",
+    "정책",
+    "커넥터"
+   ],
+   "org_type": "공직 개인",
+   "title": "AI 2027 전망 MCP — Claude·ChatGPT 등에 주소 하나로 붙여 2027년 AI 전망 1,237건을 확률·근거·출처와 함께 묻는 읽기 전용 커넥터",
+   "case_class": "참고",
+   "model_dependency": "모델 중립(BYO)",
+   "task_category": "기획·정책",
+   "collected_at": "2027-01-01",
+   "link": "https://hollobit.github.io/AI2027/mcp/",
+   "summary": "AI 2027 전망 대시보드에 정리한 전망 1,237건을 MCP 서버로 열어, Claude·ChatGPT·Cursor·VS Code에 주소만 넣으면 대화로 확률과 근거, 출처를 찾아볼 수 있게 했다. 가입·로그인 없이 무료이며 전망을 읽기만 하는 주소라 보고서가 바뀌면 답도 따라 바뀐다. 앱별 연결 방법을 한 페이지에 정리했다.",
+   "id": "2dd76cef3aa0c9a4",
+   "license": "명시 없음",
+   "license_source": "github-pages",
+   "license_checked": "2027-01-01",
+   "thumb_v": 1798814290
+  },
+  {
+   "network_req": "인터넷 필수",
+   "date": "2027-01-01",
+   "org": "공직 현장(개인 개발)",
+   "source": "kakao",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "디지털트윈",
+    "3D 지도",
+    "세종",
+    "공공데이터"
+   ],
+   "org_type": "공직 개인",
+   "title": "트윈 세종 — 2007~2035년 세종시의 과거와 미래를 공공데이터·도시계획으로 그린 3D 디오라마 (테스트판)",
+   "case_class": "개인 개발",
+   "model_dependency": "없음(비LLM)",
+   "task_category": "데이터·통계",
+   "region": "세종",
+   "collected_at": "2027-01-01",
+   "link": "https://twinsejong.pages.dev/",
+   "summary": "공공데이터와 도시계획을 바탕으로 세종시의 2007년부터 2035년까지 변화를 3D 디오라마로 둘러보게 한 비공식 프로젝트다. 이응다리·호수공원·정부세종청사 같은 명소를 골라 보고, 연도·시각·계절과 실시간 날씨 예보를 바꿔 볼 수 있다. 제작자가 공무 AX를 고민하며 개인이 정성껏 만들면 어디까지 되는지 시험한 테스트판으로 공유했다.",
+   "id": "1b4467aff55c78bb",
+   "thumb_v": 1798814292
+  },
+  {
+   "network_req": "인터넷 필수",
+   "date": "2027-01-01",
+   "org": "개인 개발자(민간)",
+   "source": "kakao",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "게임",
+    "3D",
+    "구조견",
+    "재난안전"
+   ],
+   "org_type": "민간(참고)",
+   "title": "한 번의 신호 — 119 구조견의 몸짓을 읽고 산과 계곡에서 조난자를 찾는 브라우저 3D 훈련 게임",
+   "case_class": "참고",
+   "model_dependency": "없음(비LLM)",
+   "task_category": "공통·범용",
+   "collected_at": "2027-01-01",
+   "link": "https://signal-k9.vercel.app/",
+   "summary": "셰퍼드·래브라도·진돗개 중 구조견을 골라 교감한 뒤, 바람이 바뀌는 훈련장과 산·계곡에서 구조견의 눈·귀·몸짓을 관찰해 조난자를 찾는 브라우저 3D 게임이다. 실제 구조견 훈련 지침이 아닌 가상 훈련 게임이라고 밝히고 있다. 업무 기능은 없는 참고 자료로 오픈채팅에 링크로 공유됐다.",
+   "id": "3bcf5570db04be1a",
+   "thumb_v": 1798814378
+  },
+  {
+   "network_req": "인터넷 필수",
+   "date": "2027-01-01",
+   "org": "개인 개발자(민간)",
+   "source": "kakao",
+   "runtime_env": "브라우저만",
+   "tags": [
+    "게임",
+    "3D",
+    "Claude",
+    "아티팩트"
+   ],
+   "org_type": "민간(참고)",
+   "title": "갈기: 야생 질주 — 야생동물을 골라 사막 협곡 코스를 달리는 Claude 아티팩트 3D 레이싱 게임",
+   "case_class": "참고",
+   "model_dependency": "없음(비LLM)",
+   "task_category": "공통·범용",
+   "collected_at": "2027-01-01",
+   "link": "https://claude.ai/artifact/7MW9DPP7N36VmePY63XrXg",
+   "summary": "고양잇과 등 야생동물 가운데 주자를 골라 속도·가속 등 능력치와 고유 질주 기술을 확인하고 사막 협곡 코스를 달리는 3D 레이싱 게임이다. Claude 아티팩트로 만들어 브라우저에서 바로 실행된다. 업무 기능은 없는 참고 자료로 오픈채팅에서 Claude로 만든 게임이라며 공유됐다.",
+   "id": "03998aa859b4ed85",
+   "thumb_v": 1798814378
   }
  ]
 }
