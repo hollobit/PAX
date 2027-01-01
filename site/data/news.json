@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T22:37:22Z",
- "count": 2255,
+ "updated_at": "2027-01-01T06:36:15Z",
+ "count": 2260,
  "articles": [
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504419",
@@ -42,10 +42,36 @@
    ]
   },
   {
+   "url": "https://www.digitalfocus.news/news/articleView.html?idxno=27134",
+   "title": "클로드 데스크톱, 채팅 제목 원문을 외부 추적업체 Sift에 전송",
+   "outlet": "디지털포커스",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.bloter.net/news/articleView.html?idxno=683009",
    "title": "월가, 새해 증시 엇갈린 전망 제시…AI 수익성·금리·정치 변수",
    "outlet": "블로터",
    "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219077",
+   "title": "\"중국, 가중치 없이 AI 학습 기술만 훔쳐도 4개월 만에 미국 따라잡아\"",
+   "outlet": "AI타임스",
+   "published": "2026-12-31",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2027-01-01",
@@ -72,6 +98,45 @@
    "title": "카카오, AI 에이전트 안전 기준 강화...AI·기술윤리 보고서 발간",
    "outlet": "AI타임스",
    "published": "2026-12-31",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://v.daum.net/v/20270101090639393",
+   "title": "개발자가 된 공무원…‘바이브 코딩’이 부른 변화",
+   "outlet": "Daum | KBS",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8746771",
+   "title": "[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
+   "outlet": "KBS 뉴스",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2027-01-01",
+   "title": "네이버 AI ‘버드’에 말하면 매장 쿠폰도 발급해 줘요",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2027-01-01",

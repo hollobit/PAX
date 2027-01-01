@@ -254,7 +254,7 @@
  {
   "no": 80,
   "id": "000bb96831380931",
-  "org": "개발 커뮤니티",
+  "org": "한국농업기술진흥원(공직 개인 개발)",
   "title": "농식품분야 특허 AI 기술분석 서비스",
   "ax_prev": "AI-Enabled",
   "ax": "AI-Enabled",
@@ -22006,5 +22006,33 @@
   "id": "458e4dd19908e25e",
   "org": "공직 현장(교육행정 개인 개발)",
   "title": "교행노트 — 급여·세출·계약·교데통 등 교육행정 업무를 화면 따라하기 실습과 개념노트로 묶은 업무 바인더"
+ },
+ {
+  "m": "해당 없음",
+  "m_name": "비-MCP 사례",
+  "native_scope": "해당 없음",
+  "mcp_role": "Unknown/None",
+  "gate": "상위 관문 미충족/해당 없음",
+  "post_url": "",
+  "feedback": "미확인",
+  "ax_prev": "AI-Ready",
+  "ax": "AI-Ready",
+  "s": "S1",
+  "s_name": "Single tool",
+  "c": "C0",
+  "c_name": "기능 제공",
+  "status": "Published tool",
+  "scope": "External",
+  "risk": "R0 최소",
+  "human": "해당 없음",
+  "evidence": "E2 언론·기관 공식 확인",
+  "confidence": "높음",
+  "resilience": "미확인(1회성 데이터, 12월판)",
+  "service_url": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99835&bcIdx=30351&parentSeq=30351",
+  "rationale": "부처·전담기관이 공식 공지로 낸 공공기관 AX 실행 안내서라 근거는 기관 공식이다. 게시 페이지와 PDF 첨부를 확인했다. 도구가 아닌 문서라 같은 기관의 AI 데이터 구축·활용 가이드와 같은 기준으로 평가했다.",
+  "no": 859,
+  "id": "e632d41d95775b87",
+  "org": "과학기술정보통신부·NIA",
+  "title": "데이터에서 출발하는 공공기관 AX 실행 안내서 — 데이터 현황 파악부터 진단·설계·거버넌스·예산까지 AX 추진을 6단계 절차로 정리"
  }
 ]

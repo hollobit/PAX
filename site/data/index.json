@@ -2,25 +2,25 @@
  "generated_at": "2027-01-01",
  "quarter": "2027Q1",
  "sample_note": "오픈채팅·Threads 자기선택 표본 — 전국 공공부문을 대표하지 않음",
- "total_cases": 856,
+ "total_cases": 857,
  "total_champions": 312,
  "community": {
-  "members": 3355,
-  "kakao_week": 2149,
-  "kakao_total_observed": 93741,
+  "members": 3358,
+  "kakao_week": 2246,
+  "kakao_total_observed": 93838,
   "threads_observed": 500
  },
  "certified_champions": 5,
- "unattributed_cases": 256,
+ "unattributed_cases": 257,
  "ax_distribution": {
-  "AI-Ready": 534,
+  "AI-Ready": 535,
   "AI-Enabled": 273,
   "AX 단계 외": 44,
   "AI-First": 5
  },
  "c_axis_mean": 0.95,
  "p_distribution": {
-  "P0": 248,
+  "P0": 249,
   "P1": 574,
   "P2": 34
  },
@@ -30,7 +30,7 @@
   "해외 오픈웨이트(로컬)": 39,
   "혼합": 24,
   "해외 상용 API": 87,
-  "모델 중립(BYO)": 131,
+  "모델 중립(BYO)": 132,
   "국산 독자모델": 11,
   "미상": 56,
   "국산 오픈웨이트": 1
@@ -1199,7 +1199,7 @@
     "specified": 66
    },
    "모델 중립(BYO)": {
-    "n": 131,
+    "n": 132,
     "specified": 17
    },
    "국산 독자모델": {
@@ -2552,12 +2552,12 @@
  "license_tagged": 528,
  "license_stated_rate": 0.511,
  "gitlab_cases": 410,
- "gitlab_mirror_pairs": 50,
- "gitlab_open_rate": 0.122,
+ "gitlab_mirror_pairs": 51,
+ "gitlab_open_rate": 0.124,
  "mcp_cases": 117,
  "transition_funnel": {
   "기관 공식": 34,
-  "미확인": 774,
+  "미확인": 775,
   "부서 공유": 8,
   "타 기관 재사용": 2,
   "범정부 탑재": 1,
@@ -2667,12 +2667,12 @@
    ]
   },
   "github": {
-   "count": 229,
+   "count": 230,
    "starred": 224,
    "stars_sum": 1095101,
    "maintenance": {
     "정체": 66,
-    "활발": 139,
+    "활발": 140,
     "방치": 19
    },
    "top": [
@@ -2981,6 +2981,12 @@
    "title": "KIPRIS 특허 검색 MCP 공개",
    "github": "https://github.com/chrisryugj/korean-patent-mcp",
    "gitlab": "https://gitlab.aigov.go.kr/chrisryugj/korean-patent-mcp"
+  },
+  {
+   "id": "000bb96831380931",
+   "title": "농식품분야 특허 AI 기술분석 서비스",
+   "github": "https://github.com/kimjs3176-prog/patent-summary-wizard",
+   "gitlab": "https://gitlab.aigov.go.kr/kimjs1408/patent-summary-wizard"
   },
   {
    "id": "798f4e6bef72fc13",

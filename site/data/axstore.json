@@ -3,19 +3,19 @@
   "name": "AX혁신 스토어",
   "url": "https://axstore.aigov.go.kr/",
   "api": "https://axstore.aigov.go.kr/api/projects",
-  "store_synced_at": "2026-12-31T06:30:36.328Z",
+  "store_synced_at": "2027-01-01T06:30:37.416Z",
   "snapshot": "projects-2027-01-01.json",
   "note": "스토어 공개 조회 API 기준. 기관명은 스토어 등록 정보에서 기관 부분만 표시."
  },
  "repo_counts": {
-  "public": 836,
+  "public": 837,
   "internal": 167,
-  "private": 1550,
+  "private": 1549,
   "total": 2553
  },
- "listed": 838,
+ "listed": 840,
  "in_pax": 373,
- "not_in_pax": 465,
+ "not_in_pax": 467,
  "pax_with_axstore": 371,
  "pax_from_axstore": 82,
  "fields": [
@@ -61,17 +61,17 @@
   },
   {
    "field": "개인정보·보안",
-   "listed": 15,
+   "listed": 16,
    "in_pax": 12
   },
   {
-   "field": "데이터",
+   "field": "업무자동화",
    "listed": 3,
    "in_pax": 0
   },
   {
-   "field": "업무자동화",
-   "listed": 2,
+   "field": "데이터",
+   "listed": 3,
    "in_pax": 0
   },
   {
@@ -158,10 +158,11 @@
   }
  ],
  "status": {
-  "탐색중": 645,
+  "탐색중": 646,
   "인기": 181,
   "AI추천": 41,
-  "눈에띔": 8,
-  "검토중": 6
+  "검토중": 7,
+  "눈에띔": 6,
+  "신규": 1
  }
 }

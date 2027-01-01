@@ -1,7 +1,20 @@
 {
- "updated_at": "2026-12-31T14:36:27Z",
- "count": 231,
+ "updated_at": "2027-01-01T06:36:12Z",
+ "count": 232,
  "videos": [
+  {
+   "id": "NQ2CEgrHXlQ",
+   "title": "Ai 애니메이션을 만드는 3단계 (진짜 쉽게 알려드림)",
+   "channel": "혼잡스",
+   "url": "https://www.youtube.com/watch?v=NQ2CEgrHXlQ",
+   "thumb": "https://i.ytimg.com/vi/NQ2CEgrHXlQ/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "ut5drG4rH2o",
    "title": "[AI Agent 시연영상] 환자 맞춤형 수혈 적정성 판단 지원 시스템(T-SAFE)",

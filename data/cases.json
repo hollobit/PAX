@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T23:35:41+09:00",
+ "updated_at": "2027-01-01T15:35:25+09:00",
  "cases": [
   {
    "date": "2026-08-03",
@@ -2187,8 +2187,8 @@
   },
   {
    "date": "2026-08-11",
-   "org": "개발 커뮤니티",
-   "org_type": "커뮤니티",
+   "org": "한국농업기술진흥원(공직 개인 개발)",
+   "org_type": "공직 개인",
    "source": "kakao",
    "title": "농식품분야 특허 AI 기술분석 서비스",
    "collected_at": "2026-08-11",
@@ -2201,7 +2201,7 @@
    ],
    "summary": "농식품 분야 특허를 AI가 자동으로 분석해주는 기술분석 서비스가 공개됐다. 특허 문서를 바탕으로 농식품 기술 동향을 검토하려는 실무자가 분야 특화 분석 결과를 빠르게 받아볼 수 있도록 구성됐다.",
    "id": "000bb96831380931",
-   "case_class": "커뮤니티",
+   "case_class": "개인 개발",
    "region": null,
    "task_category": "문서·기안",
    "link_ok": true,
@@ -2212,7 +2212,8 @@
    "license_checked": "2026-09-18",
    "stars_gitlab": 1,
    "stars": 1,
-   "maintenance": "활발"
+   "maintenance": "활발",
+   "mirror_url": "https://github.com/kimjs3176-prog/patent-summary-wizard"
   },
   {
    "date": "2026-08-11",
@@ -24459,6 +24460,28 @@
    "source": "kakao",
    "case_class": "개인 개발",
    "id": "458e4dd19908e25e"
+  },
+  {
+   "source": "kakao",
+   "task_category": "기획·정책",
+   "network_req": "인터넷 필수",
+   "title": "데이터에서 출발하는 공공기관 AX 실행 안내서 — 데이터 현황 파악부터 진단·설계·거버넌스·예산까지 AX 추진을 6단계 절차로 정리",
+   "summary": "과기정통부와 NIA 공공AI전환지원센터가 공공기관이 기관 여건에 맞는 AX 추진 방향을 세우도록 낸 실행 안내서다. AI 도입을 넘어 데이터 현황 파악과 진단, 설계, 거버넌스, 예산 확보까지 AX 추진 전 과정을 6단계로 구조화해 단계별 절차를 제시한다. NIA 공지사항에서 PDF로 내려받을 수 있다.",
+   "collected_at": "2027-01-01",
+   "org_type": "중앙행정기관",
+   "org": "과학기술정보통신부·NIA",
+   "link": "https://nia.or.kr/site/nia_kor/ex/bbs/View.do?cbIdx=99835&bcIdx=30351&parentSeq=30351",
+   "case_class": "기관 공식",
+   "runtime_env": "브라우저만",
+   "model_dependency": "모델 중립(BYO)",
+   "tags": [
+    "공공기관 AX",
+    "실행 안내서",
+    "데이터 거버넌스",
+    "AX 추진 절차"
+   ],
+   "date": "2026-12-31",
+   "id": "e632d41d95775b87"
   }
  ]
 }
