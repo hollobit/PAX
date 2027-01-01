@@ -1,7 +1,124 @@
 {
- "updated_at": "2027-01-01T14:38:41Z",
- "count": 2268,
+ "updated_at": "2027-01-01T22:36:24Z",
+ "count": 2278,
  "articles": [
+  {
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67651",
+   "title": "최태원 SK 회장, 메모리 경쟁력 기반 AI 사업 확장 주문",
+   "outlet": "디일렉(THE ELEC)",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.news1.kr/local/gwangju-jeonnam/6402960",
+   "title": "[신년사] 김이강 전남광주 서구청장 \"첨단산업 기반·AI 행정·돌봄 강화\"",
+   "outlet": "뉴스1",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.etnews.com/20270101000046",
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+   "outlet": "미래를 보는 창 - 전자신문",
+   "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219093",
+   "title": "[신년사] 정재헌 SKT 대표 “따뜻한 패기로 통신 혁신·AI 사업화”",
+   "outlet": "AI타임스",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+   "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+   "outlet": "AI타임스",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219081",
+   "title": "'그록 5' 베타 출시...지능 25점 상승하며 \"AI 3강\" 진입",
+   "outlet": "AI타임스",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219041",
+   "title": "종이 민원서류도 AI가 판독…행안부, 1527억원 규모 지방행정시스템 구축",
+   "outlet": "AI타임스",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.2news.co.kr/news/articleView.html?idxno=35929",
+   "title": "탄광 유산이 AI로 영구 보존된다…티젠소프트, 태백시청 멀티미디어 아카이브 구축 완료",
+   "outlet": "에너지뉴스",
+   "published": "2027-01-01",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://news.jkn.co.kr/post/1205467",
+   "title": "클로드 앱, 기기 정보 136종 점검 기능 최신 버전서 제거",
+   "outlet": "재경일보",
+   "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=504419",
    "title": "라이트스피드 스튜디오, AI 기반 3D 모델 제작 효율 크게 향상",
@@ -150,6 +267,19 @@
    "title": "[단독] 고작 ‘F12’에 뚫린 현대카드…‘암호화’ 계좌번호도 풀렸다",
    "outlet": "KBS 뉴스",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-01",
+   "last_shared": "2027-01-01",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://brunch.co.kr/@ghidesigner/513",
+   "title": "AI 네이티브 기업 사례 : 잭 도시의 블록",
+   "outlet": "브런치",
+   "published": "2026-06-29",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2027-01-01",

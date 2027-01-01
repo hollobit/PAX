@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:38:42Z",
+ "updated_at": "2027-01-01T22:36:24Z",
  "note": "복원 = 지금 원장으로 되돌아본 값이라 그날 화면의 숫자와 다를 수 있다(나중에 지운 중복·고친 분류가 소급된다). 관측 = 그날 적어 둔 실측값.",
  "days": {
   "2026-08-07": {
@@ -1607,6 +1607,19 @@
    "gitlab_license_none_rate": 0.6659,
    "source": "관측",
    "members": 3361,
+   "total_champions": 312
+  },
+  "2027-01-02": {
+   "source": "관측",
+   "members": 3361,
+   "total_cases": 862,
+   "mcp_cases": 118,
+   "mcp_rate": 0.1369,
+   "domestic_model_rate": 0.0741,
+   "local_model_rate": 0.2469,
+   "gitlab_cases": 410,
+   "github_cases": 230,
+   "gitlab_license_none_rate": 0.6659,
    "total_champions": 312
   }
  }
