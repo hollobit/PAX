@@ -1,7 +1,33 @@
 {
- "updated_at": "2027-01-01T14:38:38Z",
- "count": 235,
+ "updated_at": "2027-01-02T06:35:23Z",
+ "count": 237,
  "videos": [
+  {
+   "id": "yKGr1SlT9fI",
+   "title": "실제 판교 IT 현황을 생생히 전달드립니다 | 김씨바 1화",
+   "channel": "AI스킬노트",
+   "url": "https://www.youtube.com/watch?v=yKGr1SlT9fI",
+   "thumb": "https://i.ytimg.com/vi/yKGr1SlT9fI/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "id": "T0vww5DKDYw",
+   "title": "[건썰다방] 실험 쥐에게 마약과 함께 친구와 음식도 줘봤다! 과연 쥐의 선택은? _Ep.28",
+   "channel": "건썰다방",
+   "url": "https://www.youtube.com/watch?v=T0vww5DKDYw",
+   "thumb": "https://i.ytimg.com/vi/T0vww5DKDYw/mqdefault.jpg",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
   {
    "id": "t5k7zNG66HE",
    "title": "동병상련",

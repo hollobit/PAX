@@ -3,7 +3,7 @@
   "name": "AX혁신 스토어",
   "url": "https://axstore.aigov.go.kr/",
   "api": "https://axstore.aigov.go.kr/api/projects",
-  "store_synced_at": "2027-01-01T06:30:37.416Z",
+  "store_synced_at": "2027-01-02T06:30:37.904Z",
   "snapshot": "projects-2027-01-02.json",
   "note": "스토어 공개 조회 API 기준. 기관명은 스토어 등록 정보에서 기관 부분만 표시."
  },
@@ -158,11 +158,11 @@
   }
  ],
  "status": {
-  "탐색중": 646,
+  "탐색중": 647,
   "인기": 181,
   "AI추천": 41,
   "검토중": 7,
-  "눈에띔": 6,
+  "눈에띔": 5,
   "신규": 1
  }
 }

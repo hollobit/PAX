@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T22:36:24Z",
- "count": 2278,
+ "updated_at": "2027-01-02T06:35:26Z",
+ "count": 2283,
  "articles": [
   {
    "url": "https://www.thelec.kr/news/articleView.html?idxno=67651",
@@ -29,10 +29,36 @@
    ]
   },
   {
+   "url": "https://www.munhwa.com/article/11642760",
+   "title": "이란 최고지도자 모즈타바는 어디에…트럼프 “모즈타바 사망확률 50~70%”",
+   "outlet": "문화일보",
+   "published": "2027-01-02",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
    "url": "https://www.etnews.com/20270101000046",
    "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
    "outlet": "미래를 보는 창 - 전자신문",
    "published": "",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://www.bain.com/insights/when-your-customer-sends-an-agent",
+   "title": "When Your Customer Sends an Agent",
+   "outlet": "Bain",
+   "published": "2026-11-10",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2027-01-02",
@@ -111,6 +137,45 @@
    "title": "클로드 앱, 기기 정보 136종 점검 기능 최신 버전서 제거",
    "outlet": "재경일보",
    "published": "2026-12-28",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://hbr.org/2025/09/ai-is-changing-the-structure-of-consulting-firms",
+   "title": "AI Is Changing the Structure of Consulting Firms",
+   "outlet": "Harvard Business Review",
+   "published": "2025-09-10",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://biz.chosun.com/site/data/html_dir/2020/10/19/2020101902287.html",
+   "title": "담배 민원에 北 김여정 고소까지…  ‘3년간 8895건’ 악성 민원인 구속",
+   "outlet": "조선비즈",
+   "published": "2021-03-16",
+   "kind": "기사",
+   "shares": 1,
+   "first_shared": "2027-01-02",
+   "last_shared": "2027-01-02",
+   "sources": [
+    "kakao"
+   ]
+  },
+  {
+   "url": "https://baeksang.dev/daily/2027-01-02",
+   "title": "AI에 자동차 가격 협상 맡겨 리스비 1,000달러 절약",
+   "outlet": "Mrbaeksang",
+   "published": "",
    "kind": "기사",
    "shares": 1,
    "first_shared": "2027-01-02",
